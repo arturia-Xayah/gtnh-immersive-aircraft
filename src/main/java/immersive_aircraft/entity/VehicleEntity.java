@@ -349,6 +349,7 @@ public abstract class VehicleEntity extends Entity {
     @Override
     public void setPositionAndRotation2(double x, double y, double z, float yaw, float pitch,
         int posRotationIncrements) {
+        if (isLocalBiplanePilot()) return;
         this.x = x;
         this.y = y;
         this.z = z;
@@ -424,23 +425,17 @@ public abstract class VehicleEntity extends Entity {
                 0.02,
                 0);
         }
-        if (worldObj.isRemote) {
+        boolean localPilot = isLocalBiplanePilot();
+        if (worldObj.isRemote && !localPilot) {
             onGround = dataManager.get(GROUNDED);
             movementX = dataManager.get(INPUT_X);
             movementY = dataManager.get(INPUT_Y);
             movementZ = dataManager.get(INPUT_Z);
             roll += MathHelper.wrapDegrees(dataManager.get(ROLL) - roll) * 0.35f;
-        } else if (!hasPilotControl()) {
+        } else if (!localPilot && !hasPilotControl()) {
             resetPilotControls();
         }
-        pressingInterpolatedY.update(movementY);
-        if (this instanceof BiplaneEntity) {
-            immersive_aircraft.backport.BiplaneInput.steer(pressingInterpolatedX, movementX);
-            immersive_aircraft.backport.BiplaneInput.steer(pressingInterpolatedZ, movementZ);
-        } else {
-            pressingInterpolatedX.update(movementX);
-            pressingInterpolatedZ.update(movementZ);
-        }
+        if (!(this instanceof BiplaneEntity)) updateAxes();
 
         // wobble
         if (getDamageWobbleTicks() > 0) {
@@ -456,28 +451,22 @@ public abstract class VehicleEntity extends Entity {
         handleClientSync();
 
         int boost = getBoost();
-        if (!worldObj.isRemote && boost > 0) {
+        if ((!worldObj.isRemote || localPilot) && boost > 0) {
             dataManager.set(BOOST, boost - 1);
         }
 
         // if it's the right side, update the velocity
         if (isLogicalSideForUpdatingMovement()) {
-            updateVelocity();
-
-            // boost
-            if (boost > 0) {
-                applyBoost();
+            advanceFlight(localPilot, boost);
+            if (!localPilot) {
+                dataManager.set(GROUNDED, onGround);
+                dataManager.set(ROLL, roll);
+                dataManager.set(INPUT_X, movementX);
+                dataManager.set(INPUT_Y, movementY);
+                dataManager.set(INPUT_Z, movementZ);
             }
-
-            if (hasPilotControl()) updateController();
-
-            moveEntity(motionX, motionY, motionZ);
-            dataManager.set(GROUNDED, onGround);
-            dataManager.set(ROLL, roll);
-            dataManager.set(INPUT_X, movementX);
-            dataManager.set(INPUT_Y, movementY);
-            dataManager.set(INPUT_Z, movementZ);
         }
+        if (this instanceof BiplaneEntity && !localPilot && worldObj.isRemote) updateAxes();
 
         // auto enter
         List<Entity> list = worldObj.getEntitiesWithinAABBExcludingEntity(this, boundingBox.expand(0.2f, -0.01f, 0.2f));
@@ -508,6 +497,15 @@ public abstract class VehicleEntity extends Entity {
             if (seat.isDead || seat.getVehicle() != this) seats.remove(seat);
             else seat.updateRiderPosition();
         }
+    }
+
+    void advanceFlight(boolean localPilot, int boost) {
+        updateVelocity();
+        if (boost > 0) applyBoost();
+        if (localPilot || hasPilotControl()) updateController();
+        if (localPilot) ((BiplaneEntity) this).flight.move();
+        else moveEntity(motionX, motionY, motionZ);
+        if (this instanceof BiplaneEntity) updateAxes();
     }
 
     private void handleClientSync() {
@@ -550,9 +548,41 @@ public abstract class VehicleEntity extends Entity {
         --interpolationSteps;
     }
 
-    /** The server owns all movement, collisions, fuel and throttle. */
+    public final boolean isLocalBiplanePilot() {
+        return worldObj.isRemote && this instanceof BiplaneEntity && ((BiplaneEntity) this).flight.local();
+    }
+
+    void beginLocalFlight() {
+        if (interpolationSteps > 0) {
+            setPosition(x, y, z);
+            if (biplaneRotationSteps > 0) {
+                setYaw((float) clientYaw);
+                setPitch((float) clientPitch);
+            }
+        }
+        interpolationSteps = biplaneRotationSteps = 0;
+        biplanePitchRate = 0;
+        onGround = dataManager.get(GROUNDED);
+        resetFlightAxes();
+    }
+
+    void resetFlightAxes() {
+        setInputs(0, 0, 0);
+        pressingInterpolatedX.reset();
+        pressingInterpolatedY.reset();
+        pressingInterpolatedZ.reset();
+        chill();
+    }
+
+    private void updateAxes() {
+        pressingInterpolatedX.update(movementX);
+        pressingInterpolatedY.update(movementY);
+        pressingInterpolatedZ.update(movementZ);
+    }
+
+    /** The pilot simulates locally, observers interpolate, the server independently resolves collisions. */
     public boolean isLogicalSideForUpdatingMovement() {
-        return !worldObj.isRemote;
+        return !worldObj.isRemote || isLocalBiplanePilot();
     }
 
     protected abstract void updateVelocity();
@@ -816,11 +846,10 @@ public abstract class VehicleEntity extends Entity {
                     position = position.add(0.0f, 0.0f, 0.2f);
                 }
 
-                position = position.add(0, passenger.getYOffset(), 0);
-
                 if (this instanceof BiplaneEntity) {
                     BiplaneSeat.place(this, passenger, position, worldObj.isRemote);
                 } else {
+                    position = position.add(0, passenger.getYOffset(), 0);
                     Vector4f worldPosition = transformPosition(
                         getVehicleTransform(),
                         (float) position.x,
@@ -1055,11 +1084,12 @@ public abstract class VehicleEntity extends Entity {
 
     private boolean hasPilotControl() {
         return inputPilot instanceof EntityPlayer && inputPilot == getControllingPassenger()
-            && ticksExisted - lastInputTick <= 20;
+            && (!(this instanceof BiplaneEntity) || inputPilot.isEntityAlive())
+            && ticksExisted - lastInputTick < (this instanceof BiplaneEntity ? 30 : 21);
     }
 
     public boolean isOnGroundForControls() {
-        return worldObj.isRemote ? dataManager.get(GROUNDED) : onGround;
+        return worldObj.isRemote && !isLocalBiplanePilot() ? dataManager.get(GROUNDED) : onGround;
     }
 
     public void acceptInputs(EntityPlayer player, float x, float y, float z) {

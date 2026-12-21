@@ -139,8 +139,7 @@ public class ClientProxy extends CommonProxy {
             if (player == vehicle.getControllingPassenger()) {
                 // Brake on the runway, but retain thrust when a screen opens in flight.
                 float throttle = biplane && vehicle.isOnGroundForControls() ? -1 : 0;
-                immersive_aircraft.cobalt.network.NetworkHandler
-                    .sendToServer(new immersive_aircraft.network.c2s.ControlMessage(0, throttle, 0));
+                sendControls(vehicle, player, 0, throttle, 0);
             }
             return;
         }
@@ -190,8 +189,17 @@ public class ClientProxy extends CommonProxy {
             y = axis(up, down);
             z = immersive_aircraft.client.MouseFlight.pitchInput(vehicle, axis(forward, backward));
         }
-        immersive_aircraft.cobalt.network.NetworkHandler
-            .sendToServer(new immersive_aircraft.network.c2s.ControlMessage(x, y, z));
+        sendControls(vehicle, player, x, y, z);
+    }
+
+    private static void sendControls(immersive_aircraft.entity.VehicleEntity vehicle, EntityPlayer pilot, float x,
+        float y, float z) {
+        if (vehicle instanceof BiplaneEntity) {
+            ((BiplaneEntity) vehicle).flight.input(pilot, x, y, z);
+        } else {
+            immersive_aircraft.cobalt.network.NetworkHandler
+                .sendToServer(new immersive_aircraft.network.c2s.ControlMessage(x, y, z));
+        }
     }
 
     @Override

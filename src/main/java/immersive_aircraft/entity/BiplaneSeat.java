@@ -21,12 +21,17 @@ final class BiplaneSeat {
         return result;
     }
 
+    /** 1.7 stores the player's entity origin above its feet. Express the mount relative to those feet. */
+    private static double getVehicleAttachmentPointY(Entity rider) {
+        return rider.yOffset - rider.getYOffset();
+    }
+
     static void place(VehicleEntity plane, Entity rider, Vec3d local, boolean client) {
         // Only the small seat offset belongs in the float matrix. Keep world coordinates as doubles.
         // RenderPlayer subtracts yOffset in world space before rotating the rider model.
         // Rotate only the seat-to-feet offset, then restore the vanilla entity origin vertically.
         double height = rider.yOffset;
-        Vec3d base = local.add(0, -height, 0);
+        Vec3d base = local.add(0, -getVehicleAttachmentPointY(rider), 0);
         Vec3f now = offset(base, plane.getYaw(), plane.getPitch(), plane.getRoll());
         rider.setPosition(plane.posX + now.getX(), plane.posY + now.getY() + height, plane.posZ + now.getZ());
         if (!client || plane.ticksExisted == 0) return;

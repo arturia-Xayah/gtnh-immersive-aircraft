@@ -168,7 +168,9 @@ public abstract class EngineAircraft extends AircraftEntity {
         }
 
         // adapt engine reaction time
-        enginePower.setSteps(getEngineReactionSpeed() / getTotalUpgrade(AircraftStat.ACCELERATION));
+        enginePower.setSteps(
+            getEngineReactionSpeed() / (this instanceof BiplaneEntity ? getProperties().get(AircraftStat.ACCELERATION)
+                : getTotalUpgrade(AircraftStat.ACCELERATION)));
 
         // spin up the engine
         enginePower.update(getEngineTarget() * (inWater && !worksUnderWater() ? 0.1f : 1.0f));
@@ -348,8 +350,8 @@ public abstract class EngineAircraft extends AircraftEntity {
     protected void updateVelocity() {
         super.updateVelocity();
 
-        // landing
-        if (onGround) {
+        // AircraftEntity already applies the biplane landing pitch once.
+        if (onGround && !(this instanceof BiplaneEntity)) {
             setPitch((getPitch() + getProperties().getGroundPitch()) * 0.9f - getProperties().getGroundPitch());
         }
     }

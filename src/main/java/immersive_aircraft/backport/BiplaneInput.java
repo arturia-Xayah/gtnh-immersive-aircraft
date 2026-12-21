@@ -7,12 +7,6 @@ public final class BiplaneInput {
     private int blocked;
     private boolean entering = true;
 
-    /** Respond promptly to release/reversal while easing into sustained turns. */
-    public static void steer(immersive_aircraft.util.InterpolatedFloat axis, float input) {
-        axis.setSteps(input == 0 || input * axis.getSmooth() < 0 ? 1.75f : 3.5f);
-        axis.update(input);
-    }
-
     public void reset() {
         entering = true;
     }
