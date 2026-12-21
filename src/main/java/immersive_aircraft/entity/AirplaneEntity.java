@@ -71,7 +71,8 @@ public abstract class AirplaneEntity extends EngineAircraft {
         if (movementY != 0) {
             setEngineTarget(Math.max(0.0f, Math.min(1.0f, getEngineTarget() + 0.1f * movementY)));
             if (movementY < 0) {
-                setVelocity(getVelocity().scale(getBrakeFactor()));
+                float brake = -movementY;
+                setVelocity(getVelocity().scale(1 + brake * (getBrakeFactor() - 1)));
             }
         }
 
@@ -84,7 +85,8 @@ public abstract class AirplaneEntity extends EngineAircraft {
         float maxSpeed = engineSpeed * 500;
         if (maxSpeed > 0) {
             double forwardSpeed = Math.max(0, getVelocity().dotProduct(direction)) * 20;
-            thrust *= Math.max(0, Math.min(1, (1 - forwardSpeed / maxSpeed) / 0.25));
+            double limiter = Math.max(0, Math.min(1, (1 - forwardSpeed / maxSpeed) / 0.25));
+            thrust *= (float) limiter;
         }
         if (onGround) thrust *= 0.75f;
         if (onGround && getEngineTarget() < 1)
@@ -93,7 +95,6 @@ public abstract class AirplaneEntity extends EngineAircraft {
                 * pressingInterpolatedZ.getSmooth()
                 * (1 - getEnginePower());
 
-        // accelerate
-        setVelocity(getVelocity().add(direction.scale(thrust)));
+        accelerate(direction, thrust);
     }
 }

@@ -85,9 +85,9 @@ public abstract class AircraftEntity extends InventoryVehicleEntity {
         if (worldObj.isRemote) recordTrails();
         // rolling interpolation
         prevRoll = roll;
-        if (!worldObj.isRemote && onGround) {
+        if (isLogicalSideForUpdatingMovement() && onGround) {
             roll *= 0.9;
-        } else if (!worldObj.isRemote) {
+        } else if (isLogicalSideForUpdatingMovement()) {
             roll = -pressingInterpolatedX.getSmooth() * getProperties().getRollFactor() * (1 - inWaterLevel);
         }
 
@@ -128,7 +128,8 @@ public abstract class AircraftEntity extends InventoryVehicleEntity {
     // Considers gravity and upgrades to modify decay
     protected float falloffGroundVelocityDecay(float original) {
         float gravity = Math.min(1.0f, Math.max(0.0f, getGravity() / (-0.04f)));
-        float upgrade = Math.min(1.0f, getTotalUpgrade(AircraftStat.ACCELERATION) * 0.5f);
+        float acceleration = getProperties().get(AircraftStat.ACCELERATION);
+        float upgrade = Math.min(1.0f, acceleration * 0.5f);
         return (original * gravity + (1.0f - gravity)) * (1.0f - upgrade) + upgrade;
     }
 
@@ -140,8 +141,31 @@ public abstract class AircraftEntity extends InventoryVehicleEntity {
         return getProperties().get(immersive_aircraft.item.upgrade.AircraftStat.ROTATION_DECAY);
     }
 
+    protected void accelerate(Vec3d direction, float thrust) {
+        setVelocity(
+            getVelocity()
+                .add((float) direction.x * thrust, (float) direction.y * thrust, (float) direction.z * thrust));
+    }
+
+    private void applyLift() {
+        // get direction
+        Vec3d direction = getDirection();
+
+        // glide
+        float diff = (float) (lastY - getY());
+        if (lastY != 0.0 && getProperties().getGlideFactor() > 0) {
+            setVelocity(getVelocity().add(direction.scale(getGlideAcceleration(direction, diff))));
+        }
+        lastY = (float) getY();
+
+        // convert power
+        convertPower(direction);
+    }
+
     @Override
     protected void updateVelocity() {
+        // Gravity and ground friction use the velocity after lift.
+        applyLift();
         float decay = 1.0f - getProperties().get(AircraftStat.FRICTION);
         float gravity = getGravity();
         if (handleLavaMovement()) {
@@ -158,20 +182,6 @@ public abstract class AircraftEntity extends InventoryVehicleEntity {
             }
         }
 
-        // get direction
-        Vec3d direction = getDirection();
-
-        // glide
-        double diff = lastY - getY();
-        if (lastY != 0.0 && getProperties().getGlideFactor() > 0) {
-            setVelocity(getVelocity().add(direction.scale(getGlideAcceleration(direction, diff))));
-        }
-        lastY = getY();
-
-        // convert power
-        convertPower(direction);
-
-        // friction
         Vec3d velocity = getVelocity();
         setMotion(
             velocity.x * decay * getHorizontalVelocityDelay(),
@@ -199,8 +209,9 @@ public abstract class AircraftEntity extends InventoryVehicleEntity {
 
     public float getWindStrength() {
         float sensitivity = getProperties().getWindSensitivity();
-        float thundering = worldObj.getWeightedThunderStrength(0.0f);
-        float raining = worldObj.getRainStrength(0.0f);
+        // The 1.21.1 aircraft calculation weights rain with the thunder coefficient.
+        float thundering = worldObj.getRainStrength(0.0f);
+        float raining = worldObj.getWeightedThunderStrength(0.0f);
         float weather = (float) ((Config.getInstance().windClearWeather + getVelocity().length())
             + thundering * Config.getInstance().windThunderWeather
             + raining * Config.getInstance().windRainWeather);
@@ -209,8 +220,9 @@ public abstract class AircraftEntity extends InventoryVehicleEntity {
 
     public Vec3f getWindEffect() {
         float wind = getWindStrength();
-        float nx = (float) (Utils.cosNoise(ticksExisted / 20.0 / getProperties().getMass()) * wind);
-        float nz = (float) (Utils.cosNoise(ticksExisted / 21.0 / getProperties().getMass()) * wind);
+        int age = isLocalPilot() ? ((EngineAircraft) this).flight.windAge() : ticksExisted;
+        float nx = (float) (Utils.cosNoise(age / 20.0 / getProperties().getMass()) * wind);
+        float nz = (float) (Utils.cosNoise(age / 21.0 / getProperties().getMass()) * wind);
         return new Vec3f(nx, 0.0f, nz);
     }
 }

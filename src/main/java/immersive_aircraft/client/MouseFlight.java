@@ -53,7 +53,8 @@ public final class MouseFlight {
         }
         if (aircraft == null) return;
         if (!KeyBindings.flightInputFocused()) return;
-        if (KeyBindings.mouseControl.wasPressed()) {
+        boolean toggle = AircraftKeys.takeToggle(aircraft);
+        if (toggle) {
             enabled = !enabled;
             freeLooking = false;
             player.rotationPitch = MathHelper.clamp(
@@ -90,20 +91,19 @@ public final class MouseFlight {
     public static float yawInput(VehicleEntity entity, float manual) {
         if (!isEnabled(entity) || manual != 0 || entity instanceof immersive_aircraft.entity.QuadrocopterEntity)
             return manual;
-        return steering(
-            -MathHelper.wrapDegrees(targetYaw - entity.getYaw()),
-            aircraft.getProperties()
-                .get(AircraftStat.YAW_SPEED),
-            entity.pressingInterpolatedX.getSmooth());
+        float speed = aircraft.getProperties()
+            .get(AircraftStat.YAW_SPEED);
+        float error = -MathHelper.wrapDegrees(targetYaw - entity.getYaw());
+        return steering(error, speed, entity.pressingInterpolatedX.getSmooth());
     }
 
     public static float pitchInput(VehicleEntity entity, float manual) {
         if (!isEnabled(entity) || manual != 0 || !(entity instanceof AirplaneEntity) || entity.onGround) return manual;
-        return steering(
-            targetPitch - entity.getPitch(),
-            aircraft.getProperties()
-                .get(AircraftStat.PITCH_SPEED),
-            entity.pressingInterpolatedZ.getSmooth());
+        float speed = aircraft.getProperties()
+            .get(AircraftStat.PITCH_SPEED);
+        float error = targetPitch - entity.getPitch();
+        error = MathHelper.wrapDegrees(error);
+        return steering(error, speed, entity.pressingInterpolatedZ.getSmooth());
     }
 
     public static void render(ScaledResolution resolution, float delta) {

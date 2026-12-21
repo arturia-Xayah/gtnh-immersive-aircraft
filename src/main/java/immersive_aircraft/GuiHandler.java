@@ -22,7 +22,8 @@ public class GuiHandler implements IGuiHandler {
     public Object getServerGuiElement(int id, EntityPlayer player, World worldObj, int x, int y, int z) {
         if (id == GUI_VEHICLE) {
             Entity entity = worldObj.getEntityByID(x);
-            if (entity instanceof InventoryVehicleEntity && ((InventoryVehicleEntity) entity).canOpenInventory(player)) {
+            if (entity instanceof InventoryVehicleEntity
+                && ((InventoryVehicleEntity) entity).canOpenInventory(player)) {
                 return new VehicleScreenHandler(player.inventory, (InventoryVehicleEntity) entity);
             }
         }

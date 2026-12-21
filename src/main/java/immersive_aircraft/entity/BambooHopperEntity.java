@@ -81,8 +81,6 @@ public class BambooHopperEntity extends AirplaneEntity {
         return immersive_aircraft.resources.AircraftData.of(this).mounts;
     }
 
-    private boolean wasInWater = false;
-
     public BambooHopperEntity(World worldObj) {
         super(worldObj);
         // 1.20.1 EntityType dimensions: 3.0 x 1.5, fire immune
@@ -156,7 +154,6 @@ public class BambooHopperEntity extends AirplaneEntity {
             }
         }
 
-        wasInWater = inWater;
     }
 
     private void emitSmokeParticle(Matrix4f transform, float x, float y, float z) {
@@ -235,7 +232,7 @@ public class BambooHopperEntity extends AirplaneEntity {
         super.updateVelocity();
 
         // Landing on water
-        if (wasInWater) {
+        if (inWater) {
             setPitch((getPitch() + getProperties().getGroundPitch()) * 0.9f - getProperties().getGroundPitch());
         }
     }

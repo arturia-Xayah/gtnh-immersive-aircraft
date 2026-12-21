@@ -37,8 +37,8 @@ public final class SeatSelection {
         if (!(root instanceof VehicleEntity) || !((VehicleEntity) root).isPassenger(client.thePlayer)) return false;
         consumedKeys |= mask;
         VehicleEntity vehicle = (VehicleEntity) root;
-        if (seat < vehicle.getSeatCount())
-            NetworkHandler.sendToServer(new SeatChangeMessage(vehicle.getEntityId(), seat));
+        if (seat < vehicle.getSeatCount()) NetworkHandler
+            .sendToServer(new SeatChangeMessage(vehicle.getEntityId(), seat).from(vehicle, client.thePlayer));
         return true;
     }
 }

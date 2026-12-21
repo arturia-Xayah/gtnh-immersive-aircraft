@@ -148,8 +148,10 @@ public abstract class InventoryVehicleEntity extends VehicleEntity {
     }
 
     public boolean canOpenInventory(EntityPlayer player) {
-        return isEntityAlive() && player.isEntityAlive() && worldObj == player.worldObj
-            && worldObj.getEntityByID(getEntityId()) == this && getDistanceSqToEntity(player) < 64.0
+        return isEntityAlive() && player.isEntityAlive()
+            && worldObj == player.worldObj
+            && worldObj.getEntityByID(getEntityId()) == this
+            && getDistanceSqToEntity(player) < 64.0
             && getInventory().isUseableByPlayer(player);
     }
 

@@ -156,3 +156,13 @@ entity.immersive_aircraft.warship.name=Warship
 entity.immersive_aircraft.bamboo_hopper.name=Bamboo Hopper
 option.immersive_aircraft.onlyPlayerCanDestroyAircraft=Only player can destroy aircraft.
 immersive_aircraft.upgrade.strength=%s%% engine power
+
+# Forge 1.7.10 prefixes the registered name with the mod id.
+entity.immersive_aircraft.immersive_aircraft.biplane.name=Biplane
+entity.immersive_aircraft.immersive_aircraft.airship.name=Airship
+entity.immersive_aircraft.immersive_aircraft.cargo_airship.name=Cargo Airship
+entity.immersive_aircraft.immersive_aircraft.gyrodyne.name=Gyrodyne
+entity.immersive_aircraft.immersive_aircraft.quadrocopter.name=Quadrocopter
+entity.immersive_aircraft.immersive_aircraft.warship.name=Warship
+entity.immersive_aircraft.immersive_aircraft.bamboo_hopper.name=Bamboo Hopper
+container.immersive_aircraft.vehicle=Vehicle inventory

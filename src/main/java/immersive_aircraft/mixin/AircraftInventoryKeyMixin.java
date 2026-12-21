@@ -21,11 +21,14 @@ public class AircraftInventoryKeyMixin {
     @Inject(method = "displayGuiScreen", at = @At("HEAD"), cancellable = true)
     private void immersiveAircraft$inventory(GuiScreen screen, CallbackInfo ci) {
         Minecraft client = (Minecraft) (Object) this;
-        if (screen instanceof GuiInventory && client.thePlayer != null
-            && (client.thePlayer.ridingEntity instanceof immersive_aircraft.entity.SeatEntity
-                || VehicleEntity.rootVehicle(client.thePlayer) instanceof InventoryVehicleEntity)) {
-            NetworkHandler
-                .sendToServer(new CommandMessage(CommandMessage.Key.INVENTORY, immersive_aircraft.backport.Vec3d.ZERO));
+        if (screen instanceof GuiInventory && client.thePlayer != null) {
+            // Leave the vanilla inventory available until both ends of the seat attachment agree.
+            net.minecraft.entity.Entity root = VehicleEntity.rootVehicle(client.thePlayer);
+            if (!(root instanceof InventoryVehicleEntity) || !((VehicleEntity) root).isPassenger(client.thePlayer))
+                return;
+            NetworkHandler.sendToServer(
+                new CommandMessage(CommandMessage.Key.INVENTORY, immersive_aircraft.backport.Vec3d.ZERO)
+                    .from((VehicleEntity) root, client.thePlayer));
             ci.cancel();
         }
     }

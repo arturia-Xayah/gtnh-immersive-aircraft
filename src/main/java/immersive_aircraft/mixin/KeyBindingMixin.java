@@ -26,8 +26,10 @@ public abstract class KeyBindingMixin {
         }
         net.minecraft.client.Minecraft client = net.minecraft.client.Minecraft.getMinecraft();
         if (client != null && client.thePlayer != null
-            && client.thePlayer.ridingEntity instanceof immersive_aircraft.entity.SeatEntity)
-            immersive_aircraft.client.KeyBindings.recordTap(key);
+            && client.thePlayer.ridingEntity instanceof immersive_aircraft.entity.SeatEntity) {
+            if (immersive_aircraft.client.AircraftKeys.press(key)) ci.cancel();
+            else immersive_aircraft.client.KeyBindings.recordTap(key);
+        }
     }
 
     @Inject(method = "setKeyBindState", at = @At("HEAD"))

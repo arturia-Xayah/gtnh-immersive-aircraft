@@ -19,5 +19,6 @@ public class Messages {
         NetworkHandler.registerMessage(immersive_aircraft.network.s2c.ServerSettingsMessage.class, Side.CLIENT);
         NetworkHandler.registerMessage(immersive_aircraft.network.s2c.FireResponse.class, Side.CLIENT);
         NetworkHandler.registerMessage(immersive_aircraft.network.c2s.SeatChangeMessage.class, Side.SERVER);
+        NetworkHandler.registerMessage(immersive_aircraft.entity.AircraftFlight.State.class, Side.CLIENT);
     }
 }

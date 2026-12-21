@@ -10,6 +10,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import immersive_aircraft.backport.client.GlStateManager;
 import immersive_aircraft.entity.AircraftEntity;
+import immersive_aircraft.entity.VehicleEntity;
 
 /**
  * Port of the 1.16 {@code LivingEntityRendererMixin}: a passenger is rendered banked and pitched
@@ -22,11 +23,17 @@ public abstract class RenderLivingBaseMixin<T extends EntityLivingBase> {
     @Inject(method = "rotateCorpse", at = @At("TAIL"))
     private void immersiveAircraft$rotateWithAircraft(T entity, float ageInTicks, float rotationYaw, float partialTicks,
         CallbackInfo ci) {
-        if (immersive_aircraft.entity.VehicleEntity.rootVehicle(entity) != entity
-            && immersive_aircraft.entity.VehicleEntity.rootVehicle(entity) instanceof AircraftEntity) {
-            AircraftEntity aircraft = (AircraftEntity) immersive_aircraft.entity.VehicleEntity.rootVehicle(entity);
+        net.minecraft.entity.Entity root = VehicleEntity.rootVehicle(entity);
+        if (root instanceof AircraftEntity) {
+            AircraftEntity aircraft = (AircraftEntity) root;
+            // Vanilla has already rotated into the rider's body axes. Tilt in the plane's
+            // axes even when the player looks sideways or the body yaw is a frame behind.
+            float relativeYaw = immersive_aircraft.backport.MathHelper
+                .wrapDegrees(rotationYaw - aircraft.getYaw(partialTicks));
+            if (relativeYaw != 0) GlStateManager.rotate(relativeYaw, 0, 1, 0);
             GlStateManager.rotate(-aircraft.getPitch(partialTicks), 1.0f, 0.0f, 0.0f);
             GlStateManager.rotate(-aircraft.getRoll(partialTicks), 0.0f, 0.0f, 1.0f);
+            if (relativeYaw != 0) GlStateManager.rotate(-relativeYaw, 0, 1, 0);
         }
     }
 }
