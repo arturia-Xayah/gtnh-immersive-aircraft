@@ -12,6 +12,7 @@ import immersive_aircraft.backport.MathHelper;
 import immersive_aircraft.backport.Vec3d;
 import immersive_aircraft.entity.AircraftEntity;
 import immersive_aircraft.entity.AirplaneEntity;
+import immersive_aircraft.entity.BiplaneEntity;
 import immersive_aircraft.entity.VehicleEntity;
 import immersive_aircraft.item.upgrade.AircraftStat;
 
@@ -53,7 +54,7 @@ public final class MouseFlight {
         }
         if (aircraft == null) return;
         if (!KeyBindings.flightInputFocused()) return;
-        boolean toggle = aircraft instanceof immersive_aircraft.entity.BiplaneEntity ? BiplaneKeys.takeToggle(aircraft)
+        boolean toggle = aircraft instanceof BiplaneEntity ? BiplaneKeys.takeToggle(aircraft)
             : KeyBindings.mouseControl.wasPressed();
         if (toggle) {
             enabled = !enabled;
@@ -89,25 +90,33 @@ public final class MouseFlight {
         return MathHelper.clamp((error - input * speed * 8) / 20, -1, 1);
     }
 
+    private static float biplaneSteering(float error, float turn, float speed) {
+        // The replicated control input is several ticks old. Lead with the observed angular
+        // velocity instead and settle within half a tracker angle step (360 / 256 degrees).
+        float remaining = error - 4 * MathHelper.wrapDegrees(turn);
+        if (Math.abs(error) < 0.8f && Math.abs(remaining) < 1.5f) return 0;
+        return MathHelper.clamp(remaining / Math.max(1, 6 * speed), -1, 1);
+    }
+
     public static float yawInput(VehicleEntity entity, float manual) {
         if (!isEnabled(entity) || manual != 0 || entity instanceof immersive_aircraft.entity.QuadrocopterEntity)
             return manual;
-        return steering(
-            -MathHelper.wrapDegrees(targetYaw - entity.getYaw()),
-            aircraft.getProperties()
-                .get(AircraftStat.YAW_SPEED),
-            entity.pressingInterpolatedX.getSmooth());
+        float speed = aircraft.getProperties()
+            .get(AircraftStat.YAW_SPEED);
+        float error = -MathHelper.wrapDegrees(targetYaw - entity.getYaw());
+        if (entity instanceof BiplaneEntity)
+            return biplaneSteering(error, entity.prevRotationYaw - entity.getYaw(), speed);
+        return steering(error, speed, entity.pressingInterpolatedX.getSmooth());
     }
 
     public static float pitchInput(VehicleEntity entity, float manual) {
         if (!isEnabled(entity) || manual != 0 || !(entity instanceof AirplaneEntity) || entity.onGround) return manual;
-        return steering(
-            entity instanceof immersive_aircraft.entity.BiplaneEntity
-                ? MathHelper.wrapDegrees(targetPitch - entity.getPitch())
-                : targetPitch - entity.getPitch(),
-            aircraft.getProperties()
-                .get(AircraftStat.PITCH_SPEED),
-            entity.pressingInterpolatedZ.getSmooth());
+        float speed = aircraft.getProperties()
+            .get(AircraftStat.PITCH_SPEED);
+        float error = targetPitch - entity.getPitch();
+        if (entity instanceof BiplaneEntity)
+            return biplaneSteering(MathHelper.wrapDegrees(error), entity.getPitch() - entity.prevRotationPitch, speed);
+        return steering(error, speed, entity.pressingInterpolatedZ.getSmooth());
     }
 
     public static void render(ScaledResolution resolution, float delta) {

@@ -27,7 +27,15 @@ public final class BiplaneKeys {
             return false;
         boolean exitKey = code == KeyBindings.dismount.getKeyCode();
         boolean boostKey = code == KeyBindings.boost.getKeyCode();
-        if (!exitKey && !boostKey && code != KeyBindings.mouseControl.getKeyCode()) return false;
+        if (!exitKey && !boostKey && code != KeyBindings.mouseControl.getKeyCode()) {
+            if (code < 0 || !Keyboard.isRepeatEvent()) {
+                queueDirection(KeyBindings.left, code);
+                queueDirection(KeyBindings.right, code);
+                queueDirection(KeyBindings.push, code);
+                queueDirection(KeyBindings.pull, code);
+            }
+            return false;
+        }
         if (code > 0 && Keyboard.isRepeatEvent()) return true;
         if (owner != root) clear();
         owner = root;
@@ -36,6 +44,14 @@ public final class BiplaneKeys {
         else if (boostKey) boost = true;
         else toggle = true;
         return true;
+    }
+
+    private static void queueDirection(AircraftKeyBinding key, int code) {
+        if (key instanceof MultiKeyBinding && key.getKeyCode() == code) ((MultiKeyBinding) key).queuePress();
+    }
+
+    public static boolean tapped(AircraftKeyBinding key) {
+        return key instanceof MultiKeyBinding && key.wasPressed();
     }
 
     public static void clear() {

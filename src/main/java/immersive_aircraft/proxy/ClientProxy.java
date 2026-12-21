@@ -173,7 +173,13 @@ public class ClientProxy extends CommonProxy {
         // Opposing held keys cancel numerically but do not count as released.
         boolean released = !(left || right || up || down || forward || backward);
         if (biplane) {
-            int keys = biplaneInput.sample(left, right, up, forward, backward);
+            // Retain short steering taps without synthesizing throttle or repeating held inputs.
+            int keys = biplaneInput.sample(
+                left || BiplaneKeys.tapped(KeyBindings.left),
+                right || BiplaneKeys.tapped(KeyBindings.right),
+                up,
+                forward || BiplaneKeys.tapped(KeyBindings.push),
+                backward || BiplaneKeys.tapped(KeyBindings.pull));
             x = immersive_aircraft.client.MouseFlight
                 .yawInput(vehicle, axis((keys & BiplaneInput.LEFT) != 0, (keys & BiplaneInput.RIGHT) != 0));
             y = down ? -1 : (keys & BiplaneInput.UP) != 0 ? 1 : 0;

@@ -425,9 +425,14 @@ public abstract class VehicleEntity extends Entity {
         } else if (!hasPilotControl()) {
             resetPilotControls();
         }
-        pressingInterpolatedX.update(movementX);
         pressingInterpolatedY.update(movementY);
-        pressingInterpolatedZ.update(movementZ);
+        if (this instanceof BiplaneEntity) {
+            immersive_aircraft.backport.BiplaneInput.steer(pressingInterpolatedX, movementX);
+            immersive_aircraft.backport.BiplaneInput.steer(pressingInterpolatedZ, movementZ);
+        } else {
+            pressingInterpolatedX.update(movementX);
+            pressingInterpolatedZ.update(movementZ);
+        }
 
         // wobble
         if (getDamageWobbleTicks() > 0) {
@@ -835,6 +840,19 @@ public abstract class VehicleEntity extends Entity {
     protected void copyEntityData(Entity entity) {
         if (entity instanceof EntityLivingBase) {
             ((EntityLivingBase) entity).renderYawOffset = getYaw();
+        }
+        if (this instanceof BiplaneEntity && entity instanceof EntityPlayer && getControllingPassenger() == entity) {
+            // Limit the head model only. The player can look all the way back over the tail.
+            setHeadYaw(
+                entity,
+                getYaw() + MathHelper.clamp(MathHelper.wrapDegrees(entity.rotationYaw - getYaw()), -85, 85));
+            if (worldObj.isRemote && entity == immersive_aircraft.Main.proxy.getClientPlayer()
+                && !immersive_aircraft.Main.proxy.isMouseFlightEnabled(this)) {
+                // Vanilla may snapshot the rider after the seat turned. Rebuild the same yaw
+                // interval as the aircraft, preserving the player's mouse offset on both ends.
+                entity.prevRotationYaw = entity.rotationYaw - MathHelper.wrapDegrees(getYaw() - prevRotationYaw);
+            }
+            return;
         }
         if (worldObj.isRemote && immersive_aircraft.Main.proxy.isMouseFlightEnabled(this)
             && getControllingPassenger() == entity) {
