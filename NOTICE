@@ -1,4 +1,4 @@
-Immersive Aircraft GTNH — development port for Minecraft 1.7.10 / GTNH 2.9.1
+Immersive Aircraft GTNH — unofficial port for GT New Horizons (Minecraft 1.7.10)
 
 Original Immersive Aircraft: Luke100000 / conczin and contributors.
 https://github.com/Luke100000/ImmersiveAircraft
@@ -23,7 +23,7 @@ The README and upstream file headers were checked on 2026-12-02.
 Dyeable vehicle logic in the Legacy snapshot credits Cibernet; that attribution
 is preserved here. Additional model, sound and localization contributions are
 covered by the pinned upstream repository notices, which are preserved here.
-A per-contributor asset authorship audit is not complete; publication is not authorized.
+A per-contributor asset authorship audit is not complete.
 
 Runtime integrations use Minecraft Forge, UniMixins, and GTNH's Et Futurum APIs.
 Their binaries, Minecraft assets and Et Futurum banner textures are not bundled
