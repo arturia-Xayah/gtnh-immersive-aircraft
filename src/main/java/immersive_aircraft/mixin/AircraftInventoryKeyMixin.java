@@ -24,6 +24,10 @@ public class AircraftInventoryKeyMixin {
         if (screen instanceof GuiInventory && client.thePlayer != null
             && (client.thePlayer.ridingEntity instanceof immersive_aircraft.entity.SeatEntity
                 || VehicleEntity.rootVehicle(client.thePlayer) instanceof InventoryVehicleEntity)) {
+            // During a one-sided mount the server can reject the request. Leave the player's inventory usable.
+            net.minecraft.entity.Entity root = VehicleEntity.rootVehicle(client.thePlayer);
+            if (root instanceof immersive_aircraft.entity.BiplaneEntity
+                && !((VehicleEntity) root).isPassenger(client.thePlayer)) return;
             NetworkHandler
                 .sendToServer(new CommandMessage(CommandMessage.Key.INVENTORY, immersive_aircraft.backport.Vec3d.ZERO));
             ci.cancel();

@@ -53,7 +53,9 @@ public final class MouseFlight {
         }
         if (aircraft == null) return;
         if (!KeyBindings.flightInputFocused()) return;
-        if (KeyBindings.mouseControl.wasPressed()) {
+        boolean toggle = aircraft instanceof immersive_aircraft.entity.BiplaneEntity ? BiplaneKeys.takeToggle(aircraft)
+            : KeyBindings.mouseControl.wasPressed();
+        if (toggle) {
             enabled = !enabled;
             freeLooking = false;
             player.rotationPitch = MathHelper.clamp(
@@ -100,7 +102,9 @@ public final class MouseFlight {
     public static float pitchInput(VehicleEntity entity, float manual) {
         if (!isEnabled(entity) || manual != 0 || !(entity instanceof AirplaneEntity) || entity.onGround) return manual;
         return steering(
-            targetPitch - entity.getPitch(),
+            entity instanceof immersive_aircraft.entity.BiplaneEntity
+                ? MathHelper.wrapDegrees(targetPitch - entity.getPitch())
+                : targetPitch - entity.getPitch(),
             aircraft.getProperties()
                 .get(AircraftStat.PITCH_SPEED),
             entity.pressingInterpolatedZ.getSmooth());

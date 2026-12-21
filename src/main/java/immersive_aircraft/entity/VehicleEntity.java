@@ -349,7 +349,7 @@ public abstract class VehicleEntity extends Entity {
         this.z = z;
         clientYaw = yaw;
         clientPitch = pitch;
-        this.interpolationSteps = 10;
+        this.interpolationSteps = this instanceof BiplaneEntity ? Math.max(1, Math.min(10, posRotationIncrements)) : 10;
     }
 
     private static float getMovementMultiplier(boolean positive, boolean negative) {
@@ -505,7 +505,9 @@ public abstract class VehicleEntity extends Entity {
         double interpolatedZ = posZ + (z - posZ) / (double) interpolationSteps;
         double interpolatedYaw = MathHelper.wrapDegrees(clientYaw - getYaw());
         setYaw(getYaw() + (float) interpolatedYaw / (float) interpolationSteps);
-        setPitch(getPitch() + (float) (clientPitch - (double) getPitch()) / (float) interpolationSteps);
+        double pitchDelta = clientPitch - (double) getPitch();
+        if (this instanceof BiplaneEntity) pitchDelta = MathHelper.wrapDegrees(pitchDelta);
+        setPitch(getPitch() + (float) pitchDelta / (float) interpolationSteps);
 
         setPosition(interpolatedX, interpolatedY, interpolatedZ);
         setRotation(getYaw(), getPitch());
