@@ -321,6 +321,9 @@ public abstract class VehicleEntity extends Entity {
     @Override
     public void applyEntityCollision(Entity entity) {
         if (isDead || entity.isDead) return;
+        // The rider's own collision scan calls us too. Vanilla only excludes direct mounts,
+        // but here the player rides a SeatEntity behind the aircraft's centre.
+        if (this instanceof BiplaneEntity && rootVehicle(entity) == this) return;
         if (entity instanceof AircraftEntity) {
             if (entity.boundingBox.minY < boundingBox.maxY) {
                 super.applyEntityCollision(entity);
@@ -349,7 +352,8 @@ public abstract class VehicleEntity extends Entity {
         this.z = z;
         clientYaw = yaw;
         clientPitch = pitch;
-        this.interpolationSteps = this instanceof BiplaneEntity ? Math.max(1, Math.min(10, posRotationIncrements)) : 10;
+        // Leave two ticks of headroom for uneven delivery of the normal three-tick updates.
+        this.interpolationSteps = this instanceof BiplaneEntity ? Math.max(5, Math.min(10, posRotationIncrements)) : 10;
     }
 
     private static float getMovementMultiplier(boolean positive, boolean negative) {
@@ -511,6 +515,10 @@ public abstract class VehicleEntity extends Entity {
 
         setPosition(interpolatedX, interpolatedY, interpolatedZ);
         setRotation(getYaw(), getPitch());
+        if (this instanceof BiplaneEntity) {
+            prevRotationYaw = getYaw() - MathHelper.wrapDegrees(getYaw() - prevRotationYaw);
+            prevRotationPitch = getPitch() - MathHelper.wrapDegrees(getPitch() - prevRotationPitch);
+        }
 
         --interpolationSteps;
     }
@@ -763,8 +771,6 @@ public abstract class VehicleEntity extends Entity {
             return;
         }
 
-        Matrix4f transform = getVehicleTransform();
-
         int size = seats.stream()
             .filter(seat -> seat.getRider(this) != null)
             .mapToInt(SeatEntity::getSeatOrder)
@@ -785,13 +791,16 @@ public abstract class VehicleEntity extends Entity {
 
                 position = position.add(0, passenger.getYOffset(), 0);
 
-                Vector4f worldPosition = transformPosition(
-                    transform,
-                    (float) position.x,
-                    (float) position.y,
-                    (float) position.z);
-
-                passenger.setPosition(worldPosition.getX(), worldPosition.getY(), worldPosition.getZ());
+                if (this instanceof BiplaneEntity) {
+                    BiplaneSeat.place(this, passenger, position, worldObj.isRemote);
+                } else {
+                    Vector4f worldPosition = transformPosition(
+                        getVehicleTransform(),
+                        (float) position.x,
+                        (float) position.y,
+                        (float) position.z);
+                    passenger.setPosition(worldPosition.getX(), worldPosition.getY(), worldPosition.getZ());
+                }
 
                 float turn = ((SeatEntity) passenger.ridingEntity).consumeYawDelta(getYaw());
                 if (!adaptsPassengerRotation()
