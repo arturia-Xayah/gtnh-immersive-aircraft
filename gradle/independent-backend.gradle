@@ -1,0 +1,38 @@
+// Opt-in, separately packaged test mod. Never included in the player artifact.
+import com.gtnewhorizons.retrofuturagradle.mcp.ReobfuscatedJar
+
+sourceSets {
+ independentBackend {
+  java.srcDirs = ['independent-tests/server/src/main/java', 'independent-tests/binding/src/main/java']
+  resources.srcDirs = ['independent-tests/server/src/main/resources']
+  compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+  runtimeClasspath += output + compileClasspath
+ }
+}
+tasks.named('compileIndependentBackendJava', JavaCompile) {
+ options.release = 8
+ javaCompiler = tasks.named('compileJava', JavaCompile).get().javaCompiler
+}
+def testJar = tasks.register('independentBackendDevJar', Jar) {
+ dependsOn tasks.named('independentBackendClasses')
+ from sourceSets.independentBackend.output
+ from(project.files('LICENSE', 'NOTICE')) { into('META-INF') }
+ archiveBaseName = 'ia-independent-backend-tests'
+ archiveVersion = '1'
+ archiveClassifier = 'dev'
+ destinationDirectory = layout.buildDirectory.dir('independent-tests')
+}
+tasks.register('independentBackendJar', ReobfuscatedJar) {
+ setInputJarFromTask(testJar)
+ archiveClassifier = ''
+ def base = tasks.named('reobfJar', ReobfuscatedJar).get()
+ mcVersion.set(base.mcVersion)
+ srg.set(base.srg)
+ fieldCsv.set(base.fieldCsv)
+ methodCsv.set(base.methodCsv)
+ exceptorCfg.set(base.exceptorCfg)
+ recompMcJar.set(base.recompMcJar)
+ extraSrgEntries.set(base.extraSrgEntries)
+ extraSrgFiles.from(base.extraSrgFiles)
+ referenceClasspath.from(sourceSets.independentBackend.compileClasspath)
+}

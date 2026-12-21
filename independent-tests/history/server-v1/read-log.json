@@ -1,0 +1,1419 @@
+{
+  "schema": 1,
+  "policy": "Only authorized official/, target-api/, AGENTS.md, input-manifest.json and own output/ were read. Source hash reads are distinguished from semantic review.",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "mode": "full_read_and_checksum",
+      "sha256": "5de2033b29ca47a1f06db95c0af252ea1968c8aeb50569b85d798e2334153a61"
+    },
+    {
+      "path": "input-manifest.json",
+      "mode": "full_read_and_checksum",
+      "sha256": "720579d2019f307e737984cf8465e85b0bcf8e98a2693353c23ffbcde5862ba9"
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/AircraftStats.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "6dfaeb7932d3615fa8372617d83eb721bd6fed9c167a01eb4543ede18fd75cb1",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/ClientMain.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "b737e31b10346abecc077e9d832c257de596fb33e2032b64e373f30c04e03156",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/CompatUtil.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "eee840ff57d8b445a453dc193c6ad9e5a1e2a911729d9c00868e213c8e973748",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/DataLoaders.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "3aae4e1dfc046af489b7014ca8454b72a38fe497067edabb9a997b50c913dc1d",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/Entities.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "a2de6e4eb1c51b036660f7326968c22524fd74576d01397edccee0bd9f77e50a",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/ItemColors.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "fbcb14fd5506e5b085a5eee32e40b40166c5489516ae2893b859764bf1e85860",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/ItemGroups.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "c3dd3ea2bf9081b53ec287ca84b9512771b08deb5cb7ceff7f33b3e2e0c7f82a",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/Items.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "7ab179541a5a8b6342a7425aef724f3c7abfa944d55f860bd87d8b10f842165b",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/Main.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "9240fb6a42218020229caca95207eac778bd06c718323d6aca07533099736397",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/Messages.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "a3c5a112fb497e1c7d55b9910304428b9c69ea97ecb8f0bde5825b0cc5d0cbf6",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/Renderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "ccd0ee68d4499c73490ac126c135e2d0cd5f0bb2f3b5b814a38713b110fd9a6d",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/Sounds.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "9a6bb6e29896a2ab9f076245fbb07bea09986e1472b506a86f493b2a5bae213d",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/WeaponRegistry.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "5d03a879df0b6ab46543b0edf27f1125f1b03faca9ed4b29b98df9ef6706b431",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/WeaponRendererRegistry.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "728828c160873ad9305a6359f11144e8f09156ee8d9a723a1225293f8a90b1d9",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/AircraftInput.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "a888c9bc92c5100e047763237934d60c7af9d8a2e04163d2c7b892d40227e40d",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/ColorUtils.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "aeee106617efc7729b19c3dde29e2e2b18a50f7d1874ac1a4ef0f042f4e737c7",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/ControllerInput.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "b151c417f361dcb0b055b0a6fade2e9335a5a8c961db947481ff30f920fd3e75",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/FallbackKeyMapping.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "2b0ba26f7fb3cf358dffe0906bd3b98fc3e8e05a0b7999768ab633aff9aabaa0",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/KeyBindings.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "8cb40c69871bb93fa9b71031466a950697d7281dfc45baecfe639aafac035001",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/MouseFlight.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "20bb171481f1fc628089da80ca058c2fd6097c59b4fdc3a4a912e2863f82b163",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/MultiKeyBinding.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/MultiKeyMapping.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "b3d976c8e1f9d59eaee896613e66ceb8e1628d6c08aef2534050fbcac6f44f51",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/OverlayRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "066968a488b69290a83f4bd1d261ac9ecc3794f60d96e9fae994279f79283106",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/compat/AircraftGuide.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "c814b513bc34069f9aa47ce486a71808ffec67c5c3a258359d068dd7c5f7ff12",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/compat/ControlifyGuide.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "bf0b333d6a9caa4f8da28f294a3aa81d8ffaf7229a1a8bb4a1d7d9a225f123a7",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/compat/ControlifyInput.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "85e0eb79b4f87686c9b8675d7ceb8eb40af40d1c8517989491210d2416e9de14",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/compat/ControllableInput.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "2241054a335795f0fdfee6c77eb4de3f498baf0bb817bd57ec602de040941f3d",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/compat/MidnightControlsInput.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "110daa585feb5aca204096830b4309a535c82c192f0421517ecf7db70b0d515d",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/gui/SlotRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "ed449c61288670c7915fa4d334ce690529736d69c026ad96b92d1caccc6aa11b",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/gui/VehicleScreen.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "8ec6f3380acb12b92034259210b29dc5385ebd7ab9b60f661ba189628b41a107",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/gui/VehicleScreenRegistry.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "dde83c7e5bd2b462c1e4cd8a28a80d3b33927d29b7ffdc7b00d649f9f9afca23",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/hud/AltIndicator.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "949a87f8e8bc30b97458908cccdd115d3341073ad814dc838f9320953250321f",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/hud/AttitudeIndicator.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "e06e3269efbfaed09c39527a06e5852e0153aa2e03f5b8510120a3d7243462fb",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/hud/AzimuthIndicator.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "51d20af7f3ff6f98a98079081eff970f427f007b68e7b6f6aa149cb8758666d0",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/hud/Colors.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "e693a94428ca6a018c9125c4e8b66e22bee5919706baedecbea41802d52593f0",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/hud/Indicator.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "3748d1e35fdac8e1cca4ddbc99f7b2129bc99b1abdb66e9174db1532961b3411",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/hud/SpeedIndicator.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "efe4fe765d19af9231e106d9a00b18f267ca198b2b7c664a18cd81e5d51b7c76",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/hud/StringDrawer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "7356bab19adc07872e2671c4e40a561e84b8e006e04ad5f5ed361b8a6f3fa8c8",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/hud/VectorIndicator.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "cded32b5a3d245f322971a21cbb70f0d2ac9f58946590085e8fec8e913920538",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/hud/WarningIndicator.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "a5379fbacba3c00e7f092a9e3d86aea7bbe58a08d927571646e863e74a245e59",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/AircraftEntityRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "61c8dd61c662c47aa14762b5043956c9c4425c617f2c9bb11629a098de4f2aa1",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/AirshipEntityRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "54fad77d1fd9be9c64fa2173059df470ccbe71dfbe3f38297121e1dcf2ed7f34",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/BambooHopperEntityRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "9dcd4da73cd5537bd8b9c9aa5f85c4a0581d72d127d80ef818cc58f1be192b78",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/BiplaneEntityRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "e5d6e725ce7a6d4949f1642cc959fc09f7085b26aa86e7f1fbe4c39b2ba69946",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/CargoAirshipEntityRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "d70a5e4b8cdcba132b2335320190e4ce50dce0f3121f704230ae7849f213b01e",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/DyeableVehicleEntityRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "167ffebfef22dd4e2ef1f73dcbaec95df348c7824a9e530ab21920583048da7a",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/GyrodyneEntityRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "b738c97f00589b81a526e1c1aaa168d92aa929936b08856b97a7e5a22d4d1cde",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/InventoryVehicleRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "6f9ca27f18f1c007ffb8d9e6274174789a1e663ecfab65556dcbcfca96d3a93e",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/QuadrocopterEntityRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "92887ce05e131b7ead29e7655640251124f822f4d7430ebde282416178859b5a",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/TrailRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "9f5ce156b29fcfa0c69a05cef9fd99b32ca4cfa1a126bf2241c7a8921269d9c5",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/VehicleEntityRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "bb2f5dfae83618ecc75dee02167d01a36c18aa0df789c65a8c80e3805df9c06b",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/WarshipEntityRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "52b9eec7d589f8f27424bf80994e9d8561fe0c1c9c90f49a4a62c4ee4b4ef30e",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/bullet/BulletEntityRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "db804889a0a0be1528f429de56ccfb92e383d9827b7904b507ade026690d3564",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/bullet/TinyTNTRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "23b3e5c8b2dd9160d4e66d0138a35849f84e77ec3d27cb52e2cc28228a0600db",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/utils/BBModelRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "1d3f6f025938d79e14a9f1c8589254c76a0f2a4568c0db5a01d69f9435de6d3f",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/utils/ModelPartRenderHandler.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "afa5a5ea0c88b101ce6bcfe6705b1e0ee834468525fa5ded35b9f77c84b0ebac",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/renderer/utils/ModelPartRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "1a630a5a036529516e3aac7954ee174e8e252c3ebb5bf69acf8605faffe8e785",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/weaponRenderer/SimpleWeaponRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "35a312437930ac37d2122272c1fb0771cdc71327a7ed26489d157d5cb0066e38",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/client/render/entity/weaponRenderer/WeaponRenderer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "3bf664971cc7470c6643a1816366778f2b6ddfe0cc48c1dd00a9fc30b76b3c45",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/cobalt/network/Message.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "d9037cb1fbf4d98c38872eb97c468c2e499fa08c43de2fc200a3723ecf015b7d",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/cobalt/network/NetworkHandler.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "9d7f2766d24cd6124fed6cd1adf4c69d597a402a2fe90f13aff073becd2734d5",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/cobalt/registration/CobaltFuelRegistry.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "bd0dc4afca1053f0e48f7510fe465eca15c0d557909d283ad19e70239e157f54",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/cobalt/registration/Registration.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "ddba13beba0981abe52f3e3495d6bf37e2df6dea299d76f99a72cb135ed0f179",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/combat/CombatUtils.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "8bd1add63bb7e63acad862915876fcb147a196137bc6f1caf763822351e12601",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/combat/JEICCombat.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "b868c1ba090e8f2eae0317c403596a1cf1cc4d8eaabffad2b07a3861336bc8a7",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/combat/REICombat.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "40cc8dc16ba008bf6b0dbfa4616adfb319382ac98e8f419a71afb67dc792ad2c",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/config/AutoEnterRules.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "685d7dcb740cf57c1e76b62f1045142e12a52b3baac6f549281421e474821884",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/config/Config.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "9379c1c15887eaef192a7562e382c1fa6111d22e576624aa4b860263704a7cc2",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/config/ConfigScreen.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "ba072debabecabf2e7b493ed13090e61e26de2d006f6ff5532ce8c89a3a53b0b",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/config/JsonConfig.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "4fefde5b3445ea7805559ac30abbd12517c6b20f486d39bc4045ecae402dce05",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/config/ModMenuIntegration.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "20d1e664a12e49fb596eb9545b7fa4e47998f8cdebe3cd32ecfc1f14fc331e7a",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/config/configEntries/BooleanConfigEntry.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "07099e19a00ea654f68524d9c650cc5eb5bbab9bbc4ef43b8a078b52dfcc6fbd",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/config/configEntries/FloatConfigEntry.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "766f996a9a5af6ff46fe30d32ff2f244c3d335724b2700345714d232fe24b79f",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/config/configEntries/IntegerConfigEntry.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "5a83a8b8dc1b23a16065cfef468b1217dc9228b3a33b930888d9c3341d0dbd0d",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/data/UpgradeDataLoader.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "8349da17ae00f8bd6eb3a37c9404788de35b112670c42441845c3ce741a7ea39",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/data/VehicleDataLoader.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "e08bea3bbc3225847d32980c304dc33387ce39b53d510b0332fa7247fef800de",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/AircraftEntity.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "b22788e19bef7f4df849d58ea16208793761138e3a91d912560ca2c3e460321d",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/AirplaneEntity.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "b8c272665352d8a7a8be29c3000728b7b28a9036c46d2c470b1582f962b8328d",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/AirshipEntity.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "22cb214a678ed86932cce63392d7a479ee3f0b5e3bced2f411859761827ba295",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/BambooHopperEntity.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "699249f9f71f8325e2f37420de9ea1ce384289d539a7b84d2c0cbc8c8ecf3000",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/BiplaneEntity.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "254eabf26b5ef5ca56a7fea0ae83baf2058cd05f7720a1c48b9a28d74e95dceb",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/CargoAirshipEntity.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "091a3baa0ad0cce4201e34021fe16da180f9fea052d3dd9bf86f2bb48ea5ca9f",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/DyeableVehicleEntity.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "55c736be4e2873313c2fe656a7fe95bb66ca376f70d2e4be4a5d6b82e9177d2b",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/EngineVehicle.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "691973857f676cefacea4649c6a770ccc47a006d7eeb025a397e662421e8e103",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/GyrodyneEntity.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "9c3760341db603199830e4e1060a311b3f33b6e65af8348fedaba8cf4cd5d755",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/InventoryVehicleEntity.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "401e5b4de46cc8c2678cb7b53ace6678275f3eba894f118986f675088065caea",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/PassengerPosture.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "c75d5fdbc7c83e26fb650d6e70da2d6b938d3569308dfa36bdae98ccbc4ce567",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/PilotInput.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "212ca0c231ca29cff538f53748b5b9dc8a0868fc9467c5910ac61876dfb3f24e",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/QuadrocopterEntity.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "788bd9f96784f73da3991ff37d94c9926757c877de70d73913b0baaec5d61041",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/Rotorcraft.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "783ab5b5751c7bb4f6d88877fec803c4ac7c3bef994c69c9500231c6a830939b",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/VehicleEntity.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "a60bcb96b84fd092ac7f0789864db610f8b66f36de411ef2e6685a012283193c",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/WarshipEntity.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "5bfb8b91f5cd53cd9a31b64ff0519b7939f884d0cbcf0a48b912b03aa264df1c",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/bullet/BulletEntity.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "8d2697039b33651919e67e9a0758a1b8304e9cfd4dc1c6622f300fdf11bb6550",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/bullet/TinyTNT.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "358ac631e36748a16be95b007eebd0f6f9f7a9726b05e8b6d0bcc8e0185ba153",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/inventory/SparseSimpleInventory.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "53c7628e977d0d7597dc267e88828af80a411c41444046fc0a160fdbebe4d26b",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/inventory/VehicleInventoryDescription.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "61f161946168bb419018570359a783b50629ade88d4ecd2b46e010c7bce951dd",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/inventory/slots/FuelSlotDescription.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "818cc82c1d7bfd8f6652dc66ffb9d6e7a99e3407b6b62f04b98b01828b3a5fbd",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/inventory/slots/IngredientSlotDescription.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "391eab04fcdaf938c6f6ba0fd7f954aa0a69becdbe9f1fac60935663902293ea",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/inventory/slots/SlotDescription.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "08125a703388a7b0e880c4a94aab9a69dedfac26b7d437cda7920cb92d1b87c5",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/inventory/slots/TooltippedSlotDescription.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "d74b8060178bb88957c07a66a26679797d4114a8c75529450dabc72632a9569a",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/inventory/slots/TypedSlotDescription.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "7c6ed3e39cc4e69c717685c5392755a3e63d9223ee18f56d51b52a722b5da5e5",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/inventory/slots/UpgradeSlotDescription.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "8875214a0f208d513b660bc72379800dbfe6bdcb3c15dc99e51c5cdbee58b3dd",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/misc/BoundingBoxDescriptor.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "799b6ef7e95e20a2ce4d9846554b2fd148c3e80e0866a38f12dd0edc966c2f5a",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/misc/PassengerPositionDescriptor.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "94958f30857e83b213bb50a02a5f05c53652cc7f7810a3f20cda1be15bfaf4ae",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/misc/PositionDescriptor.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "acb5b04591e3d2d3a12c23d86c968a0a4aec82fc0ab306fb136a79cecf1c55c2",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/misc/Trail.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "5988532a8fbf35d47073b2a072e4fa4629b3fdf92a48470dd7e2cc0f9c7aec8e",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/misc/TrailDescriptor.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "861a82caa9c565f2613d64baba1f2c65a434f8e19895f0abb605939a3d828820",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/misc/VehicleData.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "11afcea3e148c2f8277fbcde689f5c60d18f399d86f29d9c960c15dd8b62a652",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/misc/VehicleProperties.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "f84e4395d648070856945f35709aeaa920e5cf782f0fb8207530d918a4468b70",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/misc/WeaponMount.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "7833e08148b4786bd3ca54c465329d5c1b4147c76e93224490878cffc67426e8",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/weapon/BombBay.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "8d7b6d345ee0ac0a6fafc0f90d544ce4e7ac017091168ef3950c78317032f82d",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/weapon/BulletWeapon.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "ff9d6a57c8fb311667f5b04e1492999534fa177dc34426e4561b61fdee941e46",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/weapon/HeavyCrossbow.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "b1c7706c3806d042d49d5a2b06736a5f9a130d97f1b3430b44ed23b4bf3cadf5",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/weapon/RotaryCannon.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "ff9802d595f136041bb93271a64a16e54af4bfb879dcd96e1ccc65dc34ac4c78",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/weapon/RotationalManager.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "a9df04126bbaba74f293f1ff7a9f8c1b47a81ef6f67dd9ecd740ef5249d31b5e",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/weapon/Telescope.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "14728dd47662c02b9f9696cb870004b6299f63caaf151cbffc99bb3daaddce77",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/entity/weapon/Weapon.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "b7f14cf619fa03be30fa744891ddcf519ed4c3c44bc246292c9e8b097aa06ea6",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/item/AircraftItem.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "c5ef29b13c8077401a87774ce29316efbeb04afae6d5c6c7c75cf0084272df1c",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/item/DescriptionItem.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "380f28abfae2b46252ef238d63350d72766edd9f524bbb183216bdb02075cc68",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/item/DyeableAircraftItem.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "8d718bf7fc3b48b2cea216ae789bfc968ae37f4301cd3f9a813271f1a2503c2c",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/item/VehicleItem.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "8140e472abf83efdfa490ba1360efc51e504a72210061f899a46ff2307c32d1a",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/item/WeaponItem.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "0a240297d5195b798e0298aa783cd3abf294bcab3b380309c706e48e2bbdc880",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/item/upgrade/VehicleStat.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "4c8d625a38b5bbb8e065229eae6dab274de3311d92b5897af2b67ce7d1abe349",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/item/upgrade/VehicleUpgrade.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "b16c6a3a40311fe3d020321637cf278e1cb7d5a04e88c52c79e87c8f037f2c6f",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/item/upgrade/VehicleUpgradeRegistry.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "83f028622ee77976c4a040e275ad0255474db46c64fa91cdaf68cda6fb38ef2e",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/PlayerEntityMixin.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "876e9ee361b22fca529f070d6b0cf84e99697d5def97ab647e263eca1edbcf77",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/ProjectileUtilMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "72fd5239955c8c4e2d9885c6cd71d09343afde4151e889dbb7cb60dd9d294418",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/ServerGamePacketListenerImplMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "75a3d1d78ee676c95b26089833be4ff4ec52fe3feb945ae982342eefd8e48129",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/ServerPlayerEntityMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "db0da90b6dd81d1742c2df7f22beb37a514e42c3ef9480f914290d8377ca8007",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/AbstractClientPlayerMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "333b07033e8da5d54da8eac418f4f2d7d7510517b37dacb71e2075a9bd674040",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/AircraftControlsMixin.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "8f245b44460f81418c5854582763056a835ac823fc8404a4454c0b9905e8fc7f",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/CameraMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "3ea8efa638418ae43e2de3d2582a13c3bc7da32ef6dd10678bd449d502c51b39",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/ClientPlayNetworkHandlerMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "dff3f6905d95ac526f0b4b8cc09d78e2cf222dd85b523b4cc14eb672c1159fbd",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/ClientPlayerEntityMixin.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "4c22e73e15910c39c4d218c7c8317831f2219ce9821bffc44278312ba73de1ac",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/ClientPlayerInteractionManagerMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "41657cec56341f7a86316626d5c1ba60d3e1f0b92776ad5f7c036a4eb3c1f582",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/ControllableHintsMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "27ae462da37ed460400a46aba298dad24f86095d86d3ce3e6df6ae50f70903c4",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/EntityRenderDispatcherMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "49207168d47f417cbe1d0ff7420c5101d1a894638555f9fff37cd199a3836b90",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/GameRendererAccessorMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "dd53739a8d07b63ed33884f5e57c7e3996059d32a1fc29892d1a1e7448bfdd6b",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/GuiMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "9007a4b79ff4a1e0358ec2029c1cd8341dbebe9f8700f4d018b1af9e6be11488",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/HumanoidModelMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "57b07482e9db3ad922333dd2e9e6ff8b0a06c5db10c1f81f104173a787125ee2",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/KeyMappingAccessorMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "6fc86a3075289db85b208ef8c12da5838384c9589015f75bba0fb8a0b37d8115",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/KeyMappingMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "84621c580fddf8a6a94e0ad81b37a97b415f231394dbbec7d5ccc77c7a4cf93a",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/KeyboardHandlerMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "ba9b3ea7e1e12035a36c3758f0f5a93434882ab84688999d4f550c0c2859973e",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/LivingEntityRendererMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "5b5ebdeb029f0d1c40850f9c215ff07ae3ee8fd5bf64e6e97b44f02e0d927624",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/MidnightControlsHintsMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "3d5edbbb70798784c331bd8a1ee2c3e0b264552b86df53fd80b39cc234198420",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/mixin/client/PlayerEntityRendererMixin.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "82b59641b74cae939fdd80fc7dea2203ffa25f15daee2a1d5591268b775ba2cc",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/network/ClientMessageHandler.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "7ddde7f9933bf2bcc1234ccbf06be9c3714a1c668d01d7f43a47c8ce3592c847",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/network/MessageHandler.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "228650bf52771b1a7e8a1ea751225bc63e7317c73e95efe6ae5ef3431170b864",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/network/c2s/CollisionMessage.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "04b1a75a1d1f39021b9875c2a713a222532d165666d320f765ad2118fce53483",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/network/c2s/CommandMessage.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "a77b5664577d3248a09ee2bb60e32d90b928d8aa61b6b11eed7361b565145c77",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/network/c2s/EnginePowerMessage.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "b17ce60d7959f9ed144858ac3a6b1108c2b589b24c6aaea0a55c0805aabbbe7c",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/network/c2s/FireMessage.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "2d7453d155db2f6bfe9240b8c46370c54836b3f6782682ca5bc811749b17fe68",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/network/c2s/InventoryRequest.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "0c44bb41b1261a2ccc59524bd878bbb9d22608c387c733488b97e314cbf73359",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/network/c2s/PilotInputMessage.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "5495bb1162800777edaf5368e88275d4543819f6597653e43296892157cbe053",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/network/c2s/SeatChangeMessage.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "25f6b0f0c8d9535465b68bec8aa0fc72bf68c020d4ca73519c1b863de1fac0e8",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/network/s2c/AircraftDataMessage.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "867e9d2a64ed5589a9412bde0aa437b0b3c9eda8cd77c20f779c1fd11eadb9e0",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/network/s2c/FireResponse.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "09c62b9a23961f83c473a238d76e17a2a4bd58ee833ced86475d51c5921f6b45",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/network/s2c/InventoryUpdateMessage.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "43dbfb72cc416d724f3e5c2d6a80eee9310893b063e574d1451d1581c8e6723f",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/network/s2c/OpenGuiRequest.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "d53b1a34e5ba34d3c82bff1568bcaa071a8442d6ba8584b94ef481b26d7d377b",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/network/s2c/VehicleUpgradesMessage.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "3326cbcd6d5e38a09b3afa63113a42841b783cbc6bda378efb940c01ae6d7b67",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/resources/BBModelLoader.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "d513dce8ed77989c772f66852692cdc826a14801382264c4f8978f739c03855d",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/resources/bbmodel/BBAnimation.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "c1030e065223227e3a0edba17362edacdea5c52c70c12a3be966390e8b386c3c",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/resources/bbmodel/BBAnimationVariables.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "bbe30cff86a17b7cfb7708ac3adc91dfa438b4a504f61986ce48959f833b58d6",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/resources/bbmodel/BBAnimator.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "3fbb4d578cabdefe18dd7a9a3479254c6b6dfaea8342ea0872d778f3ce84f7b9",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/resources/bbmodel/BBBone.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "ede227796524e5041456af988785b29be55d936d8a8a5240bbd3e22fa206bd07",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/resources/bbmodel/BBCube.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "137f73b716d8ccd8815d5006e72081efa8b683379393799794275d9bbd8d5f50",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/resources/bbmodel/BBFace.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "ec9ba5682f2fe5213412419782246c6fae82bbe7c2cd4ecbce25ba5cac4aa00c",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/resources/bbmodel/BBFaceContainer.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "a2275de145281e9ea51000e88d62b41ce22b427df78fde7e17b2c9761d0af883",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/resources/bbmodel/BBKeyframe.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "e045bda55999cc70b7d26a4d4ebd876172237401d95f72db3da691a934b41e27",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/resources/bbmodel/BBMesh.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "0d55f756928bebb698fd0730bacd6f2f77577ec8968a07e68b774853b1d178f3",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/resources/bbmodel/BBMeta.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "f56650343ea0255d180566589f01338cc811ae3a2a2176414ea261ad908abba8",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/resources/bbmodel/BBModel.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "8002b404053514444c84446cd394100a2e1fbc8b4050805719354993c7871581",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/resources/bbmodel/BBObject.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "076549331f667315bb85fc55b7681160911db2afdf58163fb507a327403e5267",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/resources/bbmodel/BBTexture.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "38dddca67fd3df1e0906c9582df9c3801ca20b1061815dc3430bd9e77a399f8e",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/screen/VehicleScreenHandler.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "6b4ef56dc1c83e87faa24d825f7999f5f13ab7839d81245633229bbe1544f6e6",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/screen/slot/FuelSlot.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "6bb2bf0bfd2d3ccfa7e853c0622155fc61d311d52a727e65fe338c0836f48e1d",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/screen/slot/IngredientSlot.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "c4adfcde2f5febfefec643c731eba96456c70a9f6f5b172bb48c8f3b07017449",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/screen/slot/TypedSlot.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "392e2adf36dd3f67a0a8681361dae534c84ea2e272dd57b8c109b46bfdaa9f16",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/screen/slot/UpgradeSlot.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "f0faf31a69b22c6f992581271ade1d91750b3160ad0824b1f77711cd06cf5bbd",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/util/FlowingText.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "cb5cf9ea4bf41e1ae65f5bada3827a2306ddfdade67f0a5c105742cc647cfb47",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/util/InterpolatedFloat.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "e46a589037ef81f22348a92603c17c12fe43c29d483fbe893bb4f95a375de436",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/util/Rect2iCommon.java",
+      "mode": "content_search_and_checksum",
+      "sha256": "c3e6a42f5013bca775cb66c29269862df5df5413eb41ecbb05d68e67c69a26c7",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/java/immersive_aircraft/util/Utils.java",
+      "mode": "semantic_source_excerpt_or_full_read_and_checksum",
+      "sha256": "a4d9345927616e2b974cdf164470a6913582485d53b443a3e4a4c38ed2051685",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/resources/data/immersive_aircraft/aircraft/airship.json",
+      "mode": "full_read_and_checksum",
+      "sha256": "8672091936b6191dd0b9e228b0d9be64980b4ac3b764efd66c668a6a23f4f5cb",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/resources/data/immersive_aircraft/aircraft/bamboo_hopper.json",
+      "mode": "full_read_and_checksum",
+      "sha256": "48806f1cd021dfe901e72225ae08f1efbf0f8a2e6931ec414eeb5937b4bf8bed",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/resources/data/immersive_aircraft/aircraft/biplane.json",
+      "mode": "full_read_and_checksum",
+      "sha256": "af21a92f6e886096d0a4f4a30537a3526b0ba0594ac3bb0fc17b4a1671301cda",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/resources/data/immersive_aircraft/aircraft/cargo_airship.json",
+      "mode": "full_read_and_checksum",
+      "sha256": "8b2e14e31118811f292c82273f1a2d238472c67a222d90f2d77e239ca8344d04",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/resources/data/immersive_aircraft/aircraft/gyrodyne.json",
+      "mode": "full_read_and_checksum",
+      "sha256": "3ed8a176bac922512a65d4462bf1998ad7b7baff51107d6ea31972826e4590cc",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/resources/data/immersive_aircraft/aircraft/quadrocopter.json",
+      "mode": "full_read_and_checksum",
+      "sha256": "d5e0b26ad5861b9a5de7ffff0461647601e558869a8373cb3cf43d860faf907b",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/resources/data/immersive_aircraft/aircraft/warship.json",
+      "mode": "full_read_and_checksum",
+      "sha256": "1b4ca2b4b19a2b351c4bdce513908a830c7abd432ab00fed86e5bd3a07f6273f",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "official/common/src/main/resources/data/immersive_aircraft/aircraft_upgrades/enhanced_propeller.json",
+      "mode": "full_read_and_checksum",
+      "sha256": "69b4926bf13ac45924026df1647b57db9cd0530c523f65964b77708fd4ca7fb4",
+      "matches_input_manifest": true
+    },
+    {
+      "path": "target-api/manifest.json",
+      "mode": "full_read_and_checksum",
+      "sha256": "935ac59b06eb74df64d4a9eb78a40b146a20448baad7100f3311e5d4aa99813f"
+    },
+    {
+      "path": "target-api/native/cpw/mods/fml/common/FMLCommonHandler.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "e5d3d21d9dec67b6860acae73ad035cd1b29a72fb91c6b2866c2a54cd2024917"
+    },
+    {
+      "path": "target-api/native/cpw/mods/fml/common/event/FMLServerStartingEvent.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "7e6bc370e8d3a16e536fa4cbc6f8a522b89badc84e5eb2ef95bf78f7d1e871f5"
+    },
+    {
+      "path": "target-api/native/cpw/mods/fml/common/gameevent/TickEvent.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "614b096a38e8456c9506322b9c6b6d8709ad383805a46210ef80b5647ac9dbb3"
+    },
+    {
+      "path": "target-api/native/cpw/mods/fml/common/network/FMLOutboundHandler.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "282051f0e3f39d6fde93c84e416bb4988465d5afaf0d929b455fcbdf17934cba"
+    },
+    {
+      "path": "target-api/native/cpw/mods/fml/common/network/IGuiHandler.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "bed8ddf0f027fbdde052e40e21eb27f3491d4ca4a222c378ae2f48257bc7f2ec"
+    },
+    {
+      "path": "target-api/native/cpw/mods/fml/common/network/NetworkRegistry.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "2b6d7b0a6a488c3777c1afb1ea594d89c36709dc99a01d23727e017beec64fb6"
+    },
+    {
+      "path": "target-api/native/cpw/mods/fml/common/network/handshake/NetworkDispatcher.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "d4d615814837307903379bbae47f18b81f0005bf81b0cd72c54e63c7ef42217f"
+    },
+    {
+      "path": "target-api/native/cpw/mods/fml/common/network/internal/FMLNetworkHandler.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "ee4b7819e20f3267235309132d1205aceb30bfa3e96518eb168accb4a8d42ca6"
+    },
+    {
+      "path": "target-api/native/cpw/mods/fml/common/network/simpleimpl/IMessageHandler.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "9c7d03c60c956033c83d0ddd9654ad10001e5c2990afb1adbc45601812997108"
+    },
+    {
+      "path": "target-api/native/cpw/mods/fml/common/network/simpleimpl/SimpleChannelHandlerWrapper.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "5e5332df3024003050fd38fdb3dd68e13234c937c3d719b2ebd44f474872fd8a"
+    },
+    {
+      "path": "target-api/native/cpw/mods/fml/common/network/simpleimpl/SimpleNetworkWrapper.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "5942072593313871828d6ddcea011cb40a5ea8bd8f762f227f5985a83f868747"
+    },
+    {
+      "path": "target-api/native/net/minecraft/client/Minecraft.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "ac94b8a912c58775033275967a8dd2e9f264c7081ed5f99db565d494805bf1b9"
+    },
+    {
+      "path": "target-api/native/net/minecraft/client/entity/EntityClientPlayerMP.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "76fa1d6ed9c6f04fec18ddf5c9d94e9ff3b2309f464a4cdf76d48988f0a91c87"
+    },
+    {
+      "path": "target-api/native/net/minecraft/client/network/NetHandlerPlayClient.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "353aca52429bd6ab3d3249e2680cc98ed906590a86fa849b4d5edd3ece0ec655"
+    },
+    {
+      "path": "target-api/native/net/minecraft/command/CommandBase.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "42394b617b5ea8a5cce35ff97fb97b59983701921b069fa61571f5c4b50cab1b"
+    },
+    {
+      "path": "target-api/native/net/minecraft/command/ICommand.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "59a8402470cf11aadf8f5c483829790bff20d517415859bcb712d852a0fbf700"
+    },
+    {
+      "path": "target-api/native/net/minecraft/command/ICommandSender.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "a85af3a5961b797a47b283d81009976c56e1dd3a25b82cd7c3ff07cb5629d1f7"
+    },
+    {
+      "path": "target-api/native/net/minecraft/entity/Entity.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "b057f5a474f7c1e88e6263b4ec00fea9406793a810f2f447c9a704a1d00abc9b"
+    },
+    {
+      "path": "target-api/native/net/minecraft/entity/EntityList.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "c9e719015ed25ecd648c62b8726e6864f67519d92d737af9817168b77868c649"
+    },
+    {
+      "path": "target-api/native/net/minecraft/entity/player/EntityPlayer.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "aa9e23ef30db142e1e190866c107e7b24b790fa3d37f6294c87c2e0428650521"
+    },
+    {
+      "path": "target-api/native/net/minecraft/entity/player/EntityPlayerMP.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "9b84504b7102e7f58cc486939976726c7e56b9cc29139e88d9ec12cab6163d9f"
+    },
+    {
+      "path": "target-api/native/net/minecraft/entity/player/InventoryPlayer.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "cb2243ef7688229f0e9c0d27673b9f14b766fffc2c6feaf8163346ae0e10ceef"
+    },
+    {
+      "path": "target-api/native/net/minecraft/inventory/Container.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "af35a492c04d9486bdf50fa651b180d6c2e6134ef418bbef8b4b086e79b99150"
+    },
+    {
+      "path": "target-api/native/net/minecraft/inventory/IInventory.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "25d134311806286d9eb5bd9547d1d66d7d2e8e6c32d221c500423a470de17007"
+    },
+    {
+      "path": "target-api/native/net/minecraft/inventory/Slot.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "27b46e44101dd60f8da512e7193444a0effbd76e5dbd6f0dfaa5d79eb2530229"
+    },
+    {
+      "path": "target-api/native/net/minecraft/item/ItemStack.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "504d51268c3af0773c0d5c60fa58d81c670617f834ee9943ad24ed9f47142c7e"
+    },
+    {
+      "path": "target-api/native/net/minecraft/network/NetHandlerPlayServer.java",
+      "mode": "targeted_content_search_or_source_excerpt_and_checksum",
+      "sha256": "f1e80ac7d739a09e83abb9d53e5aaf023fd728166607519a7d903666305f81d1"
+    },
+    {
+      "path": "target-api/native/net/minecraft/network/NetworkManager.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "2bf8f8c760f2095b0722e38b7c1ec8bf85a17963033fd5ead3ed8435e7942dfc"
+    },
+    {
+      "path": "target-api/native/net/minecraft/util/FoodStats.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "03c412242f99460932433112a7bdb027cda787b83c5dd70b2c094d6711d5574d"
+    },
+    {
+      "path": "target-api/native/net/minecraft/world/World.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "a8f53415eb51afbb46de0219da4bc20e219b2dc27ab2228f8998088ab06334a5"
+    },
+    {
+      "path": "target-api/native/net/minecraft/world/WorldProvider.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "64aee2cfaa0d5cd2f9e531fc73ea5e61bf21cd65b8c04775fd5ddad86c363d43"
+    },
+    {
+      "path": "target-api/native/net/minecraft/world/WorldProviderSurface.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "80e3de576f4fe846456fdc4bdbef787096014fe51cda028c1f7ce03dd4ee6e2d"
+    },
+    {
+      "path": "target-api/native/net/minecraft/world/WorldServer.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "a66cf10bd24bbd1eaac5925664957b3b0b625a7e5283446ed0d832eb92a4e3bc"
+    },
+    {
+      "path": "target-api/native/net/minecraft/world/gen/ChunkProviderFlat.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "d90348a086849008667f36e4ee7ed436428ae14c4241450a0bf096e30a9284fb"
+    },
+    {
+      "path": "target-api/native/net/minecraft/world/gen/ChunkProviderServer.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "07531bc24a85d3ea2126310cad7807e3fd4fd3a9599f533afd002e6ee8757b9c"
+    },
+    {
+      "path": "target-api/native/net/minecraft/world/gen/FlatGeneratorInfo.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "890e422f43013588204884c3f8b89aa2fe54fe980e4a4b6bb6fa72564e3e2176"
+    },
+    {
+      "path": "target-api/native/net/minecraftforge/common/DimensionManager.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "61718fe42d9df22bbe67f7e29889b8e6351c46b1500453901b3d7b0df9ab07a4"
+    },
+    {
+      "path": "target-api/native/net/minecraftforge/common/util/FakePlayer.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "83504a7ca0baaca1dfc7f83f388fe4e470a4bb59dcdfc0283e89b67e3bcb4264"
+    },
+    {
+      "path": "target-api/native/net/minecraftforge/common/util/FakePlayerFactory.java",
+      "mode": "v2_native_API_content_search_or_source_excerpt_and_checksum",
+      "sha256": "bc395f7e6fbf59d14900afb80033026b34fbed11a4016922abd47e549580e38b"
+    }
+  ],
+  "semantic_official_java_files": [
+    "official/common/src/main/java/immersive_aircraft/entity/VehicleEntity.java",
+    "official/common/src/main/java/immersive_aircraft/entity/InventoryVehicleEntity.java",
+    "official/common/src/main/java/immersive_aircraft/entity/AircraftEntity.java",
+    "official/common/src/main/java/immersive_aircraft/entity/AirplaneEntity.java",
+    "official/common/src/main/java/immersive_aircraft/entity/AirshipEntity.java",
+    "official/common/src/main/java/immersive_aircraft/entity/BiplaneEntity.java",
+    "official/common/src/main/java/immersive_aircraft/entity/CargoAirshipEntity.java",
+    "official/common/src/main/java/immersive_aircraft/entity/WarshipEntity.java",
+    "official/common/src/main/java/immersive_aircraft/entity/GyrodyneEntity.java",
+    "official/common/src/main/java/immersive_aircraft/entity/QuadrocopterEntity.java",
+    "official/common/src/main/java/immersive_aircraft/entity/BambooHopperEntity.java",
+    "official/common/src/main/java/immersive_aircraft/entity/Rotorcraft.java",
+    "official/common/src/main/java/immersive_aircraft/entity/EngineVehicle.java",
+    "official/common/src/main/java/immersive_aircraft/entity/PilotInput.java",
+    "official/common/src/main/java/immersive_aircraft/entity/inventory/VehicleInventoryDescription.java",
+    "official/common/src/main/java/immersive_aircraft/entity/inventory/SparseSimpleInventory.java",
+    "official/common/src/main/java/immersive_aircraft/entity/inventory/slots/SlotDescription.java",
+    "official/common/src/main/java/immersive_aircraft/entity/inventory/slots/UpgradeSlotDescription.java",
+    "official/common/src/main/java/immersive_aircraft/screen/VehicleScreenHandler.java",
+    "official/common/src/main/java/immersive_aircraft/screen/slot/FuelSlot.java",
+    "official/common/src/main/java/immersive_aircraft/screen/slot/UpgradeSlot.java",
+    "official/common/src/main/java/immersive_aircraft/screen/slot/TypedSlot.java",
+    "official/common/src/main/java/immersive_aircraft/client/AircraftInput.java",
+    "official/common/src/main/java/immersive_aircraft/client/KeyBindings.java",
+    "official/common/src/main/java/immersive_aircraft/client/MouseFlight.java",
+    "official/common/src/main/java/immersive_aircraft/client/gui/VehicleScreen.java",
+    "official/common/src/main/java/immersive_aircraft/client/gui/VehicleScreenRegistry.java",
+    "official/common/src/main/java/immersive_aircraft/network/c2s/CommandMessage.java",
+    "official/common/src/main/java/immersive_aircraft/network/c2s/InventoryRequest.java",
+    "official/common/src/main/java/immersive_aircraft/network/c2s/SeatChangeMessage.java",
+    "official/common/src/main/java/immersive_aircraft/network/c2s/PilotInputMessage.java",
+    "official/common/src/main/java/immersive_aircraft/network/c2s/EnginePowerMessage.java",
+    "official/common/src/main/java/immersive_aircraft/network/s2c/OpenGuiRequest.java",
+    "official/common/src/main/java/immersive_aircraft/network/ClientMessageHandler.java",
+    "official/common/src/main/java/immersive_aircraft/mixin/client/ClientPlayerEntityMixin.java",
+    "official/common/src/main/java/immersive_aircraft/mixin/client/AircraftControlsMixin.java",
+    "official/common/src/main/java/immersive_aircraft/mixin/PlayerEntityMixin.java",
+    "official/common/src/main/java/immersive_aircraft/config/Config.java",
+    "official/common/src/main/java/immersive_aircraft/entity/misc/VehicleData.java",
+    "official/common/src/main/java/immersive_aircraft/util/InterpolatedFloat.java",
+    "official/common/src/main/java/immersive_aircraft/util/Utils.java",
+    "official/common/src/main/java/immersive_aircraft/item/upgrade/VehicleStat.java",
+    "official/common/src/main/java/immersive_aircraft/item/upgrade/VehicleUpgradeRegistry.java",
+    "official/common/src/main/java/immersive_aircraft/Items.java"
+  ],
+  "path_enumeration_only": [
+    "official/**",
+    "target-api/native/**"
+  ],
+  "failed_read_attempts": [
+    "target-api/native/cpw/mods/fml/common/network/FMLNetworkHandler.java (missing; corrected to network/internal/FMLNetworkHandler.java)"
+  ],
+  "runtime_jars_opened": [],
+  "source_hash_mismatches": [],
+  "own_output_reads": "Authored output files were read during generation, lint, self-tests and SHA256 freeze; listed in SHA256SUMS.json.",
+  "v2_note": "Additional native APIs read solely for actual independent server test Mod. No target implementation or prior tests/results read. Main agent reported compilation success; no game run yet."
+}

@@ -1,0 +1,878 @@
+{
+  "official": {
+    "counts": {
+      "identical": 77,
+      "different": 0,
+      "missing": 0
+    },
+    "assets": [
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/objects/airship.bbmodel",
+        "source_sha256": "c2c02526b9fd7c6ab61452c99108774da63d409ad77be515120f7f237b1244c8",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/airship.bbmodel",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/objects/bamboo_hopper.bbmodel",
+        "source_sha256": "d9d3c3f93ce3c97e7fce9be0ac01fa3c421d0d8cc627d43099f363c387c38621",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/bamboo_hopper.bbmodel",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/objects/biplane.bbmodel",
+        "source_sha256": "15f6440caec57a9862072a460e13c5efb98e4d00735913ef6590faedd8498ce6",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/biplane.bbmodel",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/objects/bomb_bay.bbmodel",
+        "source_sha256": "69bcff8a5346594d06b65eb385d91551faaaff2ada9e4fb4e3840bff33badb26",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/bomb_bay.bbmodel",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/objects/cargo_airship.bbmodel",
+        "source_sha256": "1fb27947f10c59374a5e90d86f4c06b3282e640e4703d091fd71d862a8aadb69",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/cargo_airship.bbmodel",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/objects/gyrodyne.bbmodel",
+        "source_sha256": "7d5ebba35fbe5e6c15d13fb961cad4c5d61545ee8fc4a544138d02fce1a6ff8b",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/gyrodyne.bbmodel",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/objects/heavy_crossbow.bbmodel",
+        "source_sha256": "6d9a43e0fa0c3d39aed50b5c518b2cfeb9486671ec399f9696ecda93651da606",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/heavy_crossbow.bbmodel",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/objects/quadrocopter.bbmodel",
+        "source_sha256": "80bb7a682719bd88ea9fab8a625dc0ab400af53f2b10366b89644e12e6609cd9",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/quadrocopter.bbmodel",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/objects/rotary_cannon.bbmodel",
+        "source_sha256": "c7da280dcd887f3e1b16b78c8a9a79926c7217fef37e902407a994c6f332ac04",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/rotary_cannon.bbmodel",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/objects/telescope.bbmodel",
+        "source_sha256": "6daa68bdc08141ea0f17f852ecc7c63023e40f5b51ef89e4791978299b6e4f35",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/telescope.bbmodel",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/objects/warship.bbmodel",
+        "source_sha256": "2fa9f00d11ddf6ac11e60e18d5a4aec98dd1a38f2c14468aeea6de432c8ce99b",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/warship.bbmodel",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/sounds/cannon.ogg",
+        "source_sha256": "69548def2a3e8a02f28b398b3a36619c3cc30eff598bdfe28951cd30408ff59d",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/cannon.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/sounds/engine_start.ogg",
+        "source_sha256": "a8e2aa4ffd4c7ef50d0f4ca165684cf4939cecf5586f573658eb5037293ee7e7",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/engine_start.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/sounds/engine_start_bamboo_hopper.ogg",
+        "source_sha256": "b20d958e6adac6520ffcda8e4a91ff90f8ce8257f057a3b4a723c192807876f5",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/engine_start_bamboo_hopper.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/sounds/engine_start_warship.ogg",
+        "source_sha256": "2007cd33362931301cdec7728db6e0a72dfaf1f573e80a30c7134d42473f9c92",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/engine_start_warship.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/sounds/propeller.ogg",
+        "source_sha256": "19f4abbb22ebc8c31d60813770d70cd8f9de29b3c8d4cee36a3efb2b673b5d27",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/propeller.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/sounds/propeller_bamboo_hopper.ogg",
+        "source_sha256": "ef56d576dec6e58bdf4b61c0c76f805e0b1f01a559f5b19085afc5e65eeb8885",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/propeller_bamboo_hopper.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/sounds/propeller_small.ogg",
+        "source_sha256": "d3689bdd28d54fdce7d1ee4e05c2f7a26c667422db490f96ace3851e85694926",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/propeller_small.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/sounds/propeller_tiny.ogg",
+        "source_sha256": "2841a259f93e34eb7a849ad79c3d649556c108df3455defffde77729616ff6b0",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/propeller_tiny.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/sounds/repair_0.ogg",
+        "source_sha256": "e7471357b6a9f0f02d067488e265c35bc7aca63e6141cbd45577c0a15f3abeb2",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/repair_0.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/sounds/repair_1.ogg",
+        "source_sha256": "ec3da592d8a2744caad2e77c6ca2981ff4da0551225746f9a1e4cc7eca4f6373",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/repair_1.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/sounds/repair_2.ogg",
+        "source_sha256": "82f22ef31353403716caae70a963b4b41089984cc49d2d437b795179128bce31",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/repair_2.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/sounds/repair_3.ogg",
+        "source_sha256": "7b8a7188adef72f55233d4058bf7037152411c2f0a6a9dbfedf10eed3169a33f",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/repair_3.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/sounds/repair_4.ogg",
+        "source_sha256": "e0c0bad7cd18146582c3598e79b73fb0ccbfa7d9ca0aeff7c8c571e7910d6bd3",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/repair_4.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/sounds/repair_5.ogg",
+        "source_sha256": "1798626bee5d972dcda9633b5b66329b6132fa0b96e2315fa3a3009c01c902b0",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/repair_5.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/sounds/warship.ogg",
+        "source_sha256": "3f14fea680623a7e3d6965ad658c711569dad24c7ae5f2f2e81e4449817e4cbc",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/warship.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/sounds/woosh.ogg",
+        "source_sha256": "0c8fb797b4329f413d9b43c2922ea4795029f996f709d3d45753fc3a3573172e",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/woosh.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/entity/airship.png",
+        "source_sha256": "b94f00a9b89e29365f733fa2001cd56ffa293e5208cdfe5ca41f653f93fe9527",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/airship.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/entity/airship_color.png",
+        "source_sha256": "136a1bf6b4f2f3aad144644b7d96e35f1a97db812c566162dc2748561412e33e",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/airship_color.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/entity/bamboo_hopper.png",
+        "source_sha256": "34ce2c18cdf86ff5dc9ed792f29cd8ad8aa8b5f081ad535c79554a9d83ae7417",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/bamboo_hopper.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/entity/biplane.png",
+        "source_sha256": "a68ba4ba3785a6df64f84d44a6484eb57d8aa79f74dcff0fcc9d04ccee27024b",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/biplane.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/entity/bomb_bay.png",
+        "source_sha256": "fab0301967a6a7514675c54bca290de573b2c4c5fcac6a0868a30cccf136c1e8",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/bomb_bay.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/entity/bullet.png",
+        "source_sha256": "47ce24c6f3f4ff13bbc901c7bbb4e0cc8de8051992cdfce90fd3e43d71cf8ab0",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/bullet.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/entity/cargo_airship.png",
+        "source_sha256": "fa71206859d44a861f3c42a2051a156114071478daf72536c445b6f5a81c8c0f",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/cargo_airship.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/entity/gyrodyne.png",
+        "source_sha256": "ad15c01bb511e224e100674888fc284f28e6d82fb3c235f5a54b22e4cd604741",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/gyrodyne.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/entity/heavy_crossbow.png",
+        "source_sha256": "628beec48b590982b74a949df76c5fccb21231c1f20bc625f5692c851c9cb738",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/heavy_crossbow.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/entity/quadrocopter.png",
+        "source_sha256": "e2b7ef1be72b8ee05b2ba83482c45aa0265afde0fa0a8067fa7d0ddfd9729749",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/quadrocopter.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/entity/rotary_cannon.png",
+        "source_sha256": "4ad6c7a46c90a0dac4def88db368fd9c90bcccbdb6f6ae4d8b9178c60b206bf7",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/rotary_cannon.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/entity/telescope.png",
+        "source_sha256": "b8dbb8cdb7c7105804817e02096591ab1039e9ac568ba79c19e621351ee4155f",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/telescope.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/entity/trail.png",
+        "source_sha256": "0c4fc6012a49dcc9ddf3881faa13eb038508d52f1ca14ae36c81ffe21900c310",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/trail.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/entity/warship.png",
+        "source_sha256": "3635dc587deb6aac38bfc231e1bda54862ec52c199c7c93818513e9fccbe0a8f",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/warship.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/entity/warship_color.png",
+        "source_sha256": "12d242a41d57a817ea6a5b1fb52d8398739c90fc2e95e7766ff14d8828f9821a",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/warship_color.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/gui/container/inventory.png",
+        "source_sha256": "418344d645fa6e55dcd74feee2c29d0d22b452bf870bebbf31cfe0091916d395",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/gui/container/inventory.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/gui/engine.png",
+        "source_sha256": "edaef655bd811f54842e6897c8edff89f366fd2d3aef0b7cdc67b6b1e3705303",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/gui/engine.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/gui/icons.png",
+        "source_sha256": "25e24e824b30f4e5c1ecadb08009565705dc07b3d84ff943f730d08f2cdbeaa8",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/gui/icons.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/gui/power.png",
+        "source_sha256": "e426aa4aa64535aa7f9394c6a79ce4fcb94cdfdeaa7d8094f3c42a72c2fcb699",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/gui/power.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/gui/sprites/hud/flight_nose.png",
+        "source_sha256": "94d938c8a626b855a127cda28b9350d81b5469e90303186cbe22847f1136ad0c",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/gui/sprites/hud/flight_nose.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/airship.png",
+        "source_sha256": "f79fc7e5366a73a9ff552751f9373055b25ccba2439866dbff4f600e6b52f263",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/airship.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/airship_color.png",
+        "source_sha256": "df6cc4a746823d530269fb03797b8fcc6f6843a59051bf0c99e2454fe1bcf398",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/airship_color.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/bamboo_hopper.png",
+        "source_sha256": "760db1576b2217d1c7fcb6784afc093905215426e41b763d05047147533de265",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/bamboo_hopper.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/biplane.png",
+        "source_sha256": "3653572d6931008ec2cd9a9033ecc7476e8fa49e25d80dd74a55199b93dbf17f",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/biplane.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/boiler.png",
+        "source_sha256": "950bc2a0eeab6f2d10d87e052c072f32da76f2a95d98528cb0ef5fa5dbdce12d",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/boiler.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/bomb_bay.png",
+        "source_sha256": "dd98655d1552529c8456f36cb93dbafff2f6003378db99d4fdd8d1a4d448b9b1",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/bomb_bay.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/cargo_airship.png",
+        "source_sha256": "1035a2541b4992dcbe8d6ceb4c3a7aabb57fd1be9fec099831920f7a34f7db0a",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/cargo_airship.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/cargo_airship_color.png",
+        "source_sha256": "505463f9a2350e4d2ed8cb697d313a895f60b4e337b5fbb46619b1b2a096b6c6",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/cargo_airship_color.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/eco_engine.png",
+        "source_sha256": "a24d24103d4066bf6cf2689cf0df722cf515fb01bbeca8a2535f8493009582e0",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/eco_engine.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/engine.png",
+        "source_sha256": "9d5038b83b0b3c3eb408c784c87ee1821d84694a204e2b59940b2d21a920cc3c",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/engine.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/enhanced_propeller.png",
+        "source_sha256": "ed86e0c9e2664de4fbc4afea7854b6e9f45d588b32a81d0aea696ff047f3a61e",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/enhanced_propeller.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/gyrodyne.png",
+        "source_sha256": "e8382bd12c43e1dc74bdcec060bce4833e3f41fcfa4eac1ef19a105bf752e890",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/gyrodyne.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/gyroscope.png",
+        "source_sha256": "b96349d252b482249c361a7189ff4ab5fb76e09a67a91364b7d78e6b53a05a9c",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/gyroscope.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/gyroscope_dials.png",
+        "source_sha256": "10da6867bda64e415503b75de8fb1d369e61ce956dc2517f518d14e2b381b66d",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/gyroscope_dials.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/gyroscope_hud.png",
+        "source_sha256": "f3de6ebe2a5a9e7cc782136a2d6545b44854864df7fa2b3885cfc513c2f48cd4",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/gyroscope_hud.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/heavy_crossbow.png",
+        "source_sha256": "1a4bdbe84cd5789330f9560b250a84b07807ea51ff881dba030eaa0a3012db39",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/heavy_crossbow.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/hull.png",
+        "source_sha256": "c90f42f4d505b500a4b057e70c70274477460c8a8d2fc52cddc6a640daec1261",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/hull.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/hull_reinforcement.png",
+        "source_sha256": "9749022e0cfb0c5eb6330f77d124dfec120c9993786ddb168a1496dd7f5defb9",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/hull_reinforcement.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/improved_landing_gear.png",
+        "source_sha256": "6bbdc7d4c9be769349ed01cebcc6e56c839fe3f7f8fc7f2a393a39d36b789dfb",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/improved_landing_gear.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/industrial_gears.png",
+        "source_sha256": "629fcd6f532cc0c4a79955525e596a93355245b3dea684c3ee897050790a0b52",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/industrial_gears.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/nether_engine.png",
+        "source_sha256": "08f04d9b1c774937d7b321b14bc275f92f0ae5c3a5c7d73be14949f8ae781ccc",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/nether_engine.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/propeller.png",
+        "source_sha256": "a9ce7d2e9ba9d7bba254fdf1a01a7a2bc248bdd30cff2faf9e5005f1c95449ab",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/propeller.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/quadrocopter.png",
+        "source_sha256": "b7a4f8d6149a8ea5bf04124784cd287b928e725e142b69c6161eeba0c0814501",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/quadrocopter.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/rotary_cannon.png",
+        "source_sha256": "257b38cb5490bc8f69e61c08e0c29a99e98e3578bdf4db371310d01ad4036244",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/rotary_cannon.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/sail.png",
+        "source_sha256": "082f549788f1777a8e60933823e452ad4d2f12f68c7010fe2accf7475a9358b5",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/sail.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/steel_boiler.png",
+        "source_sha256": "3186c0ea2168f2c974384c7791fbb711edfbc3b1fe3f76ce0e599592b1e83641",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/steel_boiler.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/sturdy_pipes.png",
+        "source_sha256": "61971ced5b40dd5e2775f46655dc985086d13418306b5c75c143438084401f6f",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/sturdy_pipes.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/telescope.png",
+        "source_sha256": "7369d191baf25e445c69d73b40d3dc53dddebcee98a16f4290a87b7bc915d20c",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/telescope.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/warship.png",
+        "source_sha256": "2d338d2e09ab42cac4cec9de15a5f750795a79c30d1850e76e9aae2958a50956",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/warship.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/official/common/src/main/resources/assets/immersive_aircraft/textures/item/warship_color.png",
+        "source_sha256": "efff429b527930885038fa8efbb717c9fd0823ee5008ad0fbee8154f1ac6d32b",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/warship_color.png",
+        "status": "identical"
+      }
+    ]
+  },
+  "legacy": {
+    "counts": {
+      "identical": 46,
+      "different": 20,
+      "missing": 0
+    },
+    "assets": [
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/objects/airship.obj",
+        "source_sha256": "853763f117bcce87b7d5c4049a3410289a70935feaf9d1ba7c03e3c530997a3d",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/airship.obj",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/objects/bamboo_hopper.bbmodel",
+        "source_sha256": "4586dad291a7e9ef89ca4ded9a86c19cad86fab7350c001843af807a2926e2f8",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/bamboo_hopper.bbmodel",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/objects/biplane.obj",
+        "source_sha256": "060f9626994a6b3468ca2d5f70473a557bea4d94d23000d75290df07f01fc3e0",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/biplane.obj",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/objects/bomb_bay.bbmodel",
+        "source_sha256": "69bcff8a5346594d06b65eb385d91551faaaff2ada9e4fb4e3840bff33badb26",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/bomb_bay.bbmodel",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/objects/cargo_airship.obj",
+        "source_sha256": "493e1ce3c6df4e6c21fa2cf6cd8ce71948fd65130db3597e2af17b3ba1962625",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/cargo_airship.obj",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/objects/gyrodyne.obj",
+        "source_sha256": "4a889eb610660d36a787bcc3eda3799a88f24737ee4e2a102aae2fe584bd3c15",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/gyrodyne.obj",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/objects/heavy_crossbow.bbmodel",
+        "source_sha256": "6d9a43e0fa0c3d39aed50b5c518b2cfeb9486671ec399f9696ecda93651da606",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/heavy_crossbow.bbmodel",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/objects/quadrocopter.obj",
+        "source_sha256": "ef94eb506704b8896bcdb53a665f44e32142555c6747c4fad9fce1de1aba8f16",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/quadrocopter.obj",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/objects/rotary_cannon.bbmodel",
+        "source_sha256": "c7da280dcd887f3e1b16b78c8a9a79926c7217fef37e902407a994c6f332ac04",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/rotary_cannon.bbmodel",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/objects/telescope.bbmodel",
+        "source_sha256": "6daa68bdc08141ea0f17f852ecc7c63023e40f5b51ef89e4791978299b6e4f35",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/telescope.bbmodel",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/objects/warship.bbmodel",
+        "source_sha256": "2fa9f00d11ddf6ac11e60e18d5a4aec98dd1a38f2c14468aeea6de432c8ce99b",
+        "runtime": "src/main/resources/assets/immersive_aircraft/objects/warship.bbmodel",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/sounds/cannon.ogg",
+        "source_sha256": "69548def2a3e8a02f28b398b3a36619c3cc30eff598bdfe28951cd30408ff59d",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/cannon.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/sounds/engine_start.ogg",
+        "source_sha256": "a8e2aa4ffd4c7ef50d0f4ca165684cf4939cecf5586f573658eb5037293ee7e7",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/engine_start.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/sounds/engine_start_bamboo_hopper.ogg",
+        "source_sha256": "b20d958e6adac6520ffcda8e4a91ff90f8ce8257f057a3b4a723c192807876f5",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/engine_start_bamboo_hopper.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/sounds/engine_start_warship.ogg",
+        "source_sha256": "2007cd33362931301cdec7728db6e0a72dfaf1f573e80a30c7134d42473f9c92",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/engine_start_warship.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/sounds/propeller.ogg",
+        "source_sha256": "19f4abbb22ebc8c31d60813770d70cd8f9de29b3c8d4cee36a3efb2b673b5d27",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/propeller.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/sounds/propeller_bamboo_hopper.ogg",
+        "source_sha256": "ef56d576dec6e58bdf4b61c0c76f805e0b1f01a559f5b19085afc5e65eeb8885",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/propeller_bamboo_hopper.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/sounds/propeller_small.ogg",
+        "source_sha256": "d3689bdd28d54fdce7d1ee4e05c2f7a26c667422db490f96ace3851e85694926",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/propeller_small.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/sounds/propeller_tiny.ogg",
+        "source_sha256": "2841a259f93e34eb7a849ad79c3d649556c108df3455defffde77729616ff6b0",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/propeller_tiny.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/sounds/warship.ogg",
+        "source_sha256": "3f14fea680623a7e3d6965ad658c711569dad24c7ae5f2f2e81e4449817e4cbc",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/warship.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/sounds/woosh.ogg",
+        "source_sha256": "0c8fb797b4329f413d9b43c2922ea4795029f996f709d3d45753fc3a3573172e",
+        "runtime": "src/main/resources/assets/immersive_aircraft/sounds/woosh.ogg",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/engine.png",
+        "source_sha256": "edaef655bd811f54842e6897c8edff89f366fd2d3aef0b7cdc67b6b1e3705303",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/engine.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/entity/airship.png",
+        "source_sha256": "f789cf3df1ed9e12c6dff8c2c5dc6f561a30cbee0429ae7cec134a2070b7eeb8",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/airship.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/entity/bamboo_hopper.png",
+        "source_sha256": "34ce2c18cdf86ff5dc9ed792f29cd8ad8aa8b5f081ad535c79554a9d83ae7417",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/bamboo_hopper.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/entity/biplane.png",
+        "source_sha256": "a68ba4ba3785a6df64f84d44a6484eb57d8aa79f74dcff0fcc9d04ccee27024b",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/biplane.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/entity/bomb_bay.png",
+        "source_sha256": "fab0301967a6a7514675c54bca290de573b2c4c5fcac6a0868a30cccf136c1e8",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/bomb_bay.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/entity/bullet.png",
+        "source_sha256": "47ce24c6f3f4ff13bbc901c7bbb4e0cc8de8051992cdfce90fd3e43d71cf8ab0",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/bullet.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/entity/cargo_airship.png",
+        "source_sha256": "fa71206859d44a861f3c42a2051a156114071478daf72536c445b6f5a81c8c0f",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/cargo_airship.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/entity/gyrodyne.png",
+        "source_sha256": "ad15c01bb511e224e100674888fc284f28e6d82fb3c235f5a54b22e4cd604741",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/gyrodyne.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/entity/heavy_crossbow.png",
+        "source_sha256": "628beec48b590982b74a949df76c5fccb21231c1f20bc625f5692c851c9cb738",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/heavy_crossbow.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/entity/quadrocopter.png",
+        "source_sha256": "6c2ceb3c2a974a8a260a8f7f7e66a98bf8a12d78e5429061ec78d120c5d5da49",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/quadrocopter.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/entity/rotary_cannon.png",
+        "source_sha256": "4ad6c7a46c90a0dac4def88db368fd9c90bcccbdb6f6ae4d8b9178c60b206bf7",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/rotary_cannon.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/entity/telescope.png",
+        "source_sha256": "b8dbb8cdb7c7105804817e02096591ab1039e9ac568ba79c19e621351ee4155f",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/telescope.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/entity/trail.png",
+        "source_sha256": "0c4fc6012a49dcc9ddf3881faa13eb038508d52f1ca14ae36c81ffe21900c310",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/trail.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/entity/warship.png",
+        "source_sha256": "3635dc587deb6aac38bfc231e1bda54862ec52c199c7c93818513e9fccbe0a8f",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/warship.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/entity/warship_color.png",
+        "source_sha256": "12d242a41d57a817ea6a5b1fb52d8398739c90fc2e95e7766ff14d8828f9821a",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/entity/warship_color.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/gui/container/inventory.png",
+        "source_sha256": "418344d645fa6e55dcd74feee2c29d0d22b452bf870bebbf31cfe0091916d395",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/gui/container/inventory.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/airship.png",
+        "source_sha256": "b8aabafca5f5a98f27dde8e2b16b487da9990fe5191aab78132da829d0917283",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/airship.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/bamboo_hopper.png",
+        "source_sha256": "760db1576b2217d1c7fcb6784afc093905215426e41b763d05047147533de265",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/bamboo_hopper.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/biplane.png",
+        "source_sha256": "a0060e7eaa75a67f4ad5cca5bd9782c113a4ad8571c28a814845d3603c75665e",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/biplane.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/boiler.png",
+        "source_sha256": "0c8ff4455c4a27729fe100db823400b45209ed288fb8f6385a6a343edbecdd0d",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/boiler.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/bomb_bay.png",
+        "source_sha256": "dd98655d1552529c8456f36cb93dbafff2f6003378db99d4fdd8d1a4d448b9b1",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/bomb_bay.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/cargo_airship.png",
+        "source_sha256": "b53ea870535cf1ed1050a72759ed9a66e1bc026ddc9cc09668158e111c4ef37f",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/cargo_airship.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/eco_engine.png",
+        "source_sha256": "33c6efef29a7ca5b0341c3c9b014427af25b296e6428a7d88a8e2eb5276cf59d",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/eco_engine.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/engine.png",
+        "source_sha256": "42d5828aceaebb48143c8fccb10a3bee75e1f398016c403bad3f1f83fdc1086f",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/engine.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/enhanced_propeller.png",
+        "source_sha256": "b5a095593fa630ddacaf36fd063bb3673fab1264c118056b42b5dbd2c645e51a",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/enhanced_propeller.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/gyrodyne.png",
+        "source_sha256": "b53dc27291268e2e24282f8c6d45968cb3a6134f17696a15524df0f6f9334828",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/gyrodyne.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/gyroscope.png",
+        "source_sha256": "beb868890f08c0eb07bb940e63e3eec0e1eb3eeba98e727063013a97e06a82e6",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/gyroscope.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/gyroscope_dials.png",
+        "source_sha256": "10da6867bda64e415503b75de8fb1d369e61ce956dc2517f518d14e2b381b66d",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/gyroscope_dials.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/gyroscope_hud.png",
+        "source_sha256": "f3de6ebe2a5a9e7cc782136a2d6545b44854864df7fa2b3885cfc513c2f48cd4",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/gyroscope_hud.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/heavy_crossbow.png",
+        "source_sha256": "1a4bdbe84cd5789330f9560b250a84b07807ea51ff881dba030eaa0a3012db39",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/heavy_crossbow.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/hull.png",
+        "source_sha256": "25e5d21ec02ae3434de430c6b3516b7fe9ebcb2b424cf200f892d8967380b55f",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/hull.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/hull_reinforcement.png",
+        "source_sha256": "e7f1f93148a7c2b0608b2d234aecaa7dc9d4ba3ca59c6a8bed16fd46a229dc63",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/hull_reinforcement.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/improved_landing_gear.png",
+        "source_sha256": "bafe923c37a5efc58e88c3c917cfa5676449facce0911084df1f2bf6f3d4b9e3",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/improved_landing_gear.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/industrial_gears.png",
+        "source_sha256": "58c70f70336cca606b277746795467af72314f88af3ef4e782bb39f050259a49",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/industrial_gears.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/nether_engine.png",
+        "source_sha256": "6b798c68fe63bf65b374cd6f1615847f44b7de11c26e14870db5e65b65af1b4b",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/nether_engine.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/propeller.png",
+        "source_sha256": "3bf65154d836a269acafd54f913b62e9e61a766c10dd42a59790ad6b0796d60a",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/propeller.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/quadrocopter.png",
+        "source_sha256": "b7a4f8d6149a8ea5bf04124784cd287b928e725e142b69c6161eeba0c0814501",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/quadrocopter.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/rotary_cannon.png",
+        "source_sha256": "257b38cb5490bc8f69e61c08e0c29a99e98e3578bdf4db371310d01ad4036244",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/rotary_cannon.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/sail.png",
+        "source_sha256": "082f549788f1777a8e60933823e452ad4d2f12f68c7010fe2accf7475a9358b5",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/sail.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/steel_boiler.png",
+        "source_sha256": "154659de0fb474cbf3179a74a8de503e0fbb2c31da12e33868a42eb00698387d",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/steel_boiler.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/sturdy_pipes.png",
+        "source_sha256": "9fbd6240cc906df81ca56fb33482898734fd3c8e977e7b5f9b3557d04b71489f",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/sturdy_pipes.png",
+        "status": "different"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/telescope.png",
+        "source_sha256": "7369d191baf25e445c69d73b40d3dc53dddebcee98a16f4290a87b7bc915d20c",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/telescope.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/warship.png",
+        "source_sha256": "2d338d2e09ab42cac4cec9de15a5f750795a79c30d1850e76e9aae2958a50956",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/warship.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/item/warship_color.png",
+        "source_sha256": "efff429b527930885038fa8efbb717c9fd0823ee5008ad0fbee8154f1ac6d32b",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/items/warship_color.png",
+        "status": "identical"
+      },
+      {
+        "source": "upstream/legacy/src/main/resources/assets/immersive_aircraft/textures/power.png",
+        "source_sha256": "e426aa4aa64535aa7f9394c6a79ce4fcb94cdfdeaa7d8094f3c42a72c2fcb699",
+        "runtime": "src/main/resources/assets/immersive_aircraft/textures/power.png",
+        "status": "identical"
+      }
+    ]
+  }
+}

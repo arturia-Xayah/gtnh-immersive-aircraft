@@ -1,0 +1,98 @@
+{
+  "suite_version": "server-v1.1-abi1",
+  "suite_freeze_sha256": "83c6cdac54ae1c9fadef48d1ea4f9248837e8d3e2f56cc63a2ea5e17d89f2611",
+  "models": {
+    "airship": {
+      "PASS": 11,
+      "UNSUPPORTED": 2
+    },
+    "biplane": {
+      "PASS": 9,
+      "UNSUPPORTED": 2
+    },
+    "cargo_airship": {
+      "PASS": 11,
+      "UNSUPPORTED": 2
+    },
+    "gyrodyne": {
+      "PASS": 11,
+      "UNSUPPORTED": 2
+    },
+    "quadrocopter": {
+      "PASS": 10,
+      "UNSUPPORTED": 2
+    },
+    "warship": {
+      "PASS": 11,
+      "UNSUPPORTED": 2
+    },
+    "bamboo_hopper": {
+      "PASS": 10,
+      "UNSUPPORTED": 2
+    }
+  },
+  "limits": [
+    "FakePlayer only; no real clients or keyboard/window acceptance",
+    "In-process FML codec/handler plus natural queue; no socket transport test",
+    "Engine/fuel and wind fixture settings; not normal fuel consumption or exact upstream trajectories",
+    "Container/NBT logic; not actual window exchange or shutdown/restart save test"
+  ],
+  "unsupported": [
+    {
+      "case": "airship.seat_request_permissions",
+      "reason": "ia.independent.server.BackendAdapter$Unsupported: No production server seat-change command is implemented"
+    },
+    {
+      "case": "airship.client_input_window_visual",
+      "reason": "ia.independent.server.BackendAdapter$Unsupported: Dedicated-server FakePlayer cannot validate real keyboard/focus, client double-press R, real GUI window, packet transport, rendering or sound."
+    },
+    {
+      "case": "biplane.seat_request_permissions",
+      "reason": "ia.independent.server.BackendAdapter$Unsupported: No production server seat-change command is implemented"
+    },
+    {
+      "case": "biplane.client_input_window_visual",
+      "reason": "ia.independent.server.BackendAdapter$Unsupported: Dedicated-server FakePlayer cannot validate real keyboard/focus, client double-press R, real GUI window, packet transport, rendering or sound."
+    },
+    {
+      "case": "cargo_airship.seat_request_permissions",
+      "reason": "ia.independent.server.BackendAdapter$Unsupported: No production server seat-change command is implemented"
+    },
+    {
+      "case": "cargo_airship.client_input_window_visual",
+      "reason": "ia.independent.server.BackendAdapter$Unsupported: Dedicated-server FakePlayer cannot validate real keyboard/focus, client double-press R, real GUI window, packet transport, rendering or sound."
+    },
+    {
+      "case": "gyrodyne.seat_request_permissions",
+      "reason": "ia.independent.server.BackendAdapter$Unsupported: No production server seat-change command is implemented"
+    },
+    {
+      "case": "gyrodyne.client_input_window_visual",
+      "reason": "ia.independent.server.BackendAdapter$Unsupported: Dedicated-server FakePlayer cannot validate real keyboard/focus, client double-press R, real GUI window, packet transport, rendering or sound."
+    },
+    {
+      "case": "quadrocopter.seat_request_permissions",
+      "reason": "ia.independent.server.BackendAdapter$Unsupported: No production server seat-change command is implemented"
+    },
+    {
+      "case": "quadrocopter.client_input_window_visual",
+      "reason": "ia.independent.server.BackendAdapter$Unsupported: Dedicated-server FakePlayer cannot validate real keyboard/focus, client double-press R, real GUI window, packet transport, rendering or sound."
+    },
+    {
+      "case": "warship.seat_request_permissions",
+      "reason": "ia.independent.server.BackendAdapter$Unsupported: No production server seat-change command is implemented"
+    },
+    {
+      "case": "warship.client_input_window_visual",
+      "reason": "ia.independent.server.BackendAdapter$Unsupported: Dedicated-server FakePlayer cannot validate real keyboard/focus, client double-press R, real GUI window, packet transport, rendering or sound."
+    },
+    {
+      "case": "bamboo_hopper.seat_request_permissions",
+      "reason": "ia.independent.server.BackendAdapter$Unsupported: No production server seat-change command is implemented"
+    },
+    {
+      "case": "bamboo_hopper.client_input_window_visual",
+      "reason": "ia.independent.server.BackendAdapter$Unsupported: Dedicated-server FakePlayer cannot validate real keyboard/focus, client double-press R, real GUI window, packet transport, rendering or sound."
+    }
+  ]
+}

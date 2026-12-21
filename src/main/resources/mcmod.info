@@ -1,0 +1,20 @@
+[
+  {
+    "modid": "immersive_aircraft",
+    "name": "Immersive Aircraft GTNH",
+    "description": "Work-in-progress GTNH 2.9.1 port of Immersive Aircraft.",
+    "version": "${modVersion}",
+    "mcversion": "${minecraftVersion}",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/immersive-aircraft",
+    "updateUrl": "",
+    "authorList": [
+      "Luke100000 / conczin (original)",
+      "CelestialD / Vendetta1871 (Legacy)",
+      "GTNH port contributors"
+    ],
+    "credits": "Original mod: Immersive Aircraft by conczin, Luke100000",
+    "logoFile": "icon.png",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

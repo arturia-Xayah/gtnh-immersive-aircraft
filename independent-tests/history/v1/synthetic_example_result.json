@@ -1,0 +1,8 @@
+{
+  "case_id": "biplane.control_left",
+  "model": "biplane",
+  "passed": true,
+  "evidence": "synthetic",
+  "scope": "synthetic validator self-test only",
+  "failures": []
+}

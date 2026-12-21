@@ -1,0 +1,18 @@
+{
+  "passed": false,
+  "failure": "java.lang.AssertionError: registered FML pipeline delivers throttle and steering",
+  "checks": [
+    "spawn metadata resolves pilot before first seat tick",
+    "wire fixture boards creative biplane pilot",
+    "creative boarding without input leaves biplane engine off"
+  ],
+  "graphical_client_started": false,
+  "scope": "GTNH 2.9.1 dedicated-server command; fake players, not networked clients",
+  "tested_jar_sha256": "77e3e47134a1e866e49c9ec9606b4911b1117b5ae7ee0088ceff76655c04a623",
+  "started_at_utc": "2026-12-03T02:18:59.449916+00:00",
+  "active_processor_count": 2,
+  "port": 25581,
+  "status": "completed",
+  "server_exit_code": 0,
+  "server_stopped": true
+}

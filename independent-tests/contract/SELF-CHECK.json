@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "official_commit": "7690eb782e8ca3d652a628c8ef74018722f64b0e",
+  "models": 7,
+  "fixed_cases": 266,
+  "unittest_count": 20,
+  "unittest_exit": 0,
+  "synthetic_cli_exit": 0,
+  "official_input_hash_mismatches": [],
+  "read_log_source_files": 211,
+  "game_runs": 0,
+  "game_status": "NOT_EXECUTED",
+  "tests_command": "python3 -m unittest discover -s output -p 'test_*.py' -v",
+  "persistent_tests_command": "python3 -m unittest discover -s independent-tests/contract -p 'test_*.py' -v",
+  "portable_rebuild": "python3 independent-tests/contract/build_contract.py --input-root independent-tests/.inputs",
+  "scope": "Only synthetic validator tests and source reference/hash checks. No game or runtime patch verification."
+}

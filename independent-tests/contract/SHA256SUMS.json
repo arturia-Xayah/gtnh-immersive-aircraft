@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "policy": "SHA256 of all contract artifacts except this self-referential manifest. Freeze expectations before any driver is implemented.",
+  "files": {
+    "ADAPTER-CONTRACT.md": "a50bc43193e880c5ff0efbb2cac89435e0f4448ec7766b802793be82a425f32f",
+    "CHANGELOG.md": "690dedba227c51d7599517a1ef73b6d78d552194df21c3dbfeecc710f360f0f8",
+    "CONTRACT.md": "2f07042b471d39a4670557c65d485a0e00edf3ad3f889ffedd2dce6f498f061c",
+    "MEMORY.md": "7daf2c60a507177c3058ac297fde880a60ae213d42fe84c3d28adb371fb14566",
+    "SELF-CHECK.json": "89ac6e4ad276d39f62a9a342476179caad8bb59faec01a3cb3f269b4848144d0",
+    "SELF-TEST.log": "a0c9d5e5009237cc305f5c1c491bd24a269e235c60dd96bddf9463540f4637e2",
+    "TRACE-FORMAT.md": "92f400502e39371f39f666495df3ba50353e45863fa0faef4cd39bcb11815147",
+    "build_contract.py": "e0dc88b4a782b5a3c5bc645d5330b722f57442de50ef2472a55deba0cc3da34c",
+    "cases.json": "d11c129958e7fb4c3ed5e52f82d9bbc8267cf31a8a813523e85f7af6f7dd21cf",
+    "read-log.json": "1b711d015ae9089215bd6503d6bc7a8cc632e764b6bb4277ce100b8f58f23216",
+    "synthetic_example.json": "71833a826621de726abf715b9226cbbe0314d55fa3d8fb533c67ff8b8501d322",
+    "synthetic_example_result.json": "b53a4990b6e183cc352ba92ea6186abc4f9117823b7e82506d0f38780a1ef1c2",
+    "test_verify_trace.py": "e3768c2cc8370a132f546d3aa45443582a78430d4074ae2d3c1de7b1a3499b1e",
+    "verify_trace.py": "9e305a2ef894f2d3f2f90be1846deebc6e6072db0ebd9b70b87f9f7d6758b82c"
+  }
+}

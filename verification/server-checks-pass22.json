@@ -1,0 +1,14 @@
+{
+  "passed": false,
+  "failure": "java.lang.IllegalArgumentException: handlers is empty.",
+  "checks": [],
+  "graphical_client_started": false,
+  "scope": "GTNH 2.9.1 dedicated-server command; fake players, not networked clients",
+  "tested_jar_sha256": "5843c27e95545bc2d4ddb97a44ccb94b29321c816f297728eab96c8c42dd07e3",
+  "started_at_utc": "2026-12-03T02:22:57.581904+00:00",
+  "active_processor_count": 2,
+  "port": 25581,
+  "status": "completed",
+  "server_exit_code": 0,
+  "server_stopped": true
+}

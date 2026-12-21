@@ -1,0 +1,22 @@
+{
+  "artifact": "build/libs/immersive-aircraft-gtnh-0.1.4-dev.jar",
+  "size": 2231487,
+  "sha256": "dcfa98067c92e96a2918b83d8964df1dc8902c0ad5153614b5c19ebef3e1ce3d",
+  "mod": "immersive_aircraft",
+  "version": "0.1.4-dev",
+  "minecraft": "1.7.10",
+  "class_versions": {
+    "52": 237
+  },
+  "resources": {
+    ".png": 53,
+    ".ogg": 16,
+    ".bbmodel": 11
+  },
+  "main_version": true,
+  "licenses": [
+    "META-INF/LICENSE",
+    "META-INF/NOTICE"
+  ],
+  "bad_zip_entry": null
+}

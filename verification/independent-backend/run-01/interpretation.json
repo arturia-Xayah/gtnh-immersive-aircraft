@@ -1,0 +1,11 @@
+{
+  "suite_freeze_sha256": "c3fa4da0500479ec0b57c77f999baacafadc9e4a2219368d3f15487310bed4d6",
+  "suite_freeze": "../../../independent-tests/history/server-v1/server/SERVER-FREEZE.json",
+  "classification": "fixture failed before valid aircraft behavior observations",
+  "details": [
+    "FoodStats client-only setter absent on dedicated server",
+    "spawn rejection followed; fixed chunk lease absent in v1 fixture"
+  ],
+  "raw_report_retained": true,
+  "player_acceptance": false
+}

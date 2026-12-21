@@ -1,0 +1,47 @@
+{
+  "mutation": "ControlMessage.receive immediately returns; controls discarded",
+  "source_sha256": "73f0e14b6d98f4850af915fe67ce44b37e3910b27dd45a1df34a1bf87ac87873",
+  "mutant_sha256": "d7e910cd4b846201f79c83591543e85a9af3c56e50e02b7b2a023dc2ba2d987d",
+  "changed_zip_entries": [
+    "immersive_aircraft/network/c2s/ControlMessage.class"
+  ],
+  "player_artifact_unchanged": true,
+  "suite_freeze_sha256": "83c6cdac54ae1c9fadef48d1ea4f9248837e8d3e2f56cc63a2ea5e17d89f2611",
+  "test_mod_sha256": "02243721122acd50c5a81b2c1b69fa4931ae3509c08b08cd61b16eedc70192d6",
+  "normal_counts": {
+    "PASS": 73,
+    "UNSUPPORTED": 14
+  },
+  "mutant_counts": {
+    "FAIL": 19,
+    "PASS": 54,
+    "UNSUPPORTED": 14
+  },
+  "normal_report": "run-02/results.json",
+  "mutant_report": "mutation-no-controls/results.json",
+  "new_failure_case_ids": [
+    "airship.motion_horizontal",
+    "airship.motion_forward",
+    "airship.motion_vertical",
+    "biplane.motion_horizontal",
+    "biplane.motion_forward",
+    "cargo_airship.motion_horizontal",
+    "cargo_airship.motion_forward",
+    "cargo_airship.motion_vertical",
+    "gyrodyne.motion_horizontal",
+    "gyrodyne.motion_forward",
+    "gyrodyne.motion_vertical",
+    "quadrocopter.motion_horizontal",
+    "quadrocopter.motion_forward",
+    "quadrocopter.motion_vertical",
+    "warship.motion_horizontal",
+    "warship.motion_forward",
+    "warship.motion_vertical",
+    "bamboo_hopper.motion_horizontal",
+    "bamboo_hopper.motion_forward"
+  ],
+  "mutation_detected": true,
+  "both_servers_stopped": true,
+  "normal_jar_restored": true,
+  "test_mod_removed": true
+}

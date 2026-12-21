@@ -1,0 +1,14 @@
+{
+  "official": {
+    "url": "https://github.com/Luke100000/ImmersiveAircraft",
+    "commit": "7690eb782e8ca3d652a628c8ef74018722f64b0e",
+    "license": "GPL-3.0",
+    "branch": "1.21.1"
+  },
+  "legacy": {
+    "url": "https://github.com/Vendetta1871/ImmersiveAircraft-1.12.2",
+    "commit": "55d34fa36c7031b5105e55565d79836bd220015e",
+    "license": "GPL-3.0",
+    "branch": "1.12.2"
+  }
+}

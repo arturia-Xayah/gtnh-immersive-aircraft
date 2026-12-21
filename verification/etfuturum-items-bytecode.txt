@@ -1,0 +1,2462 @@
+Compiled from "ModItems.java"
+public final class ganymedes01.etfuturum.ModItems extends java.lang.Enum<ganymedes01.etfuturum.ModItems> {
+  public static final ganymedes01.etfuturum.ModItems MUTTON_RAW;
+
+  public static final ganymedes01.etfuturum.ModItems MUTTON_COOKED;
+
+  public static final ganymedes01.etfuturum.ModItems PRISMARINE_SHARD;
+
+  public static final ganymedes01.etfuturum.ModItems PRISMARINE_CRYSTALS;
+
+  public static final ganymedes01.etfuturum.ModItems WOODEN_ARMORSTAND;
+
+  public static final ganymedes01.etfuturum.ModItems RABBIT_RAW;
+
+  public static final ganymedes01.etfuturum.ModItems RABBIT_COOKED;
+
+  public static final ganymedes01.etfuturum.ModItems RABBIT_FOOT;
+
+  public static final ganymedes01.etfuturum.ModItems RABBIT_HIDE;
+
+  public static final ganymedes01.etfuturum.ModItems RABBIT_STEW;
+
+  public static final ganymedes01.etfuturum.ModItems BEETROOT;
+
+  public static final ganymedes01.etfuturum.ModItems BEETROOT_SEEDS;
+
+  public static final ganymedes01.etfuturum.ModItems BEETROOT_SOUP;
+
+  public static final ganymedes01.etfuturum.ModItems CHORUS_FRUIT;
+
+  public static final ganymedes01.etfuturum.ModItems CHORUS_FRUIT_POPPED;
+
+  public static final ganymedes01.etfuturum.ModItems TIPPED_ARROW;
+
+  public static final ganymedes01.etfuturum.ModItems LINGERING_POTION;
+
+  public static final ganymedes01.etfuturum.ModItems DRAGON_BREATH;
+
+  public static final ganymedes01.etfuturum.ModItems ELYTRA;
+
+  public static final ganymedes01.etfuturum.ModItems END_CRYSTAL;
+
+  public static final ganymedes01.etfuturum.ModItems NUGGET_IRON;
+
+  public static final ganymedes01.etfuturum.ModItems RAW_ORE;
+
+  public static final ganymedes01.etfuturum.ModItems NETHERITE_SCRAP;
+
+  public static final ganymedes01.etfuturum.ModItems NETHERITE_INGOT;
+
+  public static final ganymedes01.etfuturum.ModItems NETHERITE_HELMET;
+
+  public static final ganymedes01.etfuturum.ModItems NETHERITE_CHESTPLATE;
+
+  public static final ganymedes01.etfuturum.ModItems NETHERITE_LEGGINGS;
+
+  public static final ganymedes01.etfuturum.ModItems NETHERITE_BOOTS;
+
+  public static final ganymedes01.etfuturum.ModItems NETHERITE_PICKAXE;
+
+  public static final ganymedes01.etfuturum.ModItems NETHERITE_SPADE;
+
+  public static final ganymedes01.etfuturum.ModItems NETHERITE_AXE;
+
+  public static final ganymedes01.etfuturum.ModItems NETHERITE_HOE;
+
+  public static final ganymedes01.etfuturum.ModItems NETHERITE_SWORD;
+
+  public static final ganymedes01.etfuturum.ModItems TOTEM_OF_UNDYING;
+
+  public static final ganymedes01.etfuturum.ModItems DYE;
+
+  public static final ganymedes01.etfuturum.ModItems COPPER_INGOT;
+
+  public static final ganymedes01.etfuturum.ModItems SUSPICIOUS_STEW;
+
+  public static final ganymedes01.etfuturum.ModItems SWEET_BERRIES;
+
+  public static final ganymedes01.etfuturum.ModItems GLOW_BERRIES_ITEM;
+
+  public static final ganymedes01.etfuturum.ModItems SHULKER_SHELL;
+
+  public static final ganymedes01.etfuturum.ModItems PIGSTEP_RECORD;
+
+  public static final ganymedes01.etfuturum.ModItems OTHERSIDE_RECORD;
+
+  public static final ganymedes01.etfuturum.ModItems PRECIPICE_RECORD;
+
+  public static final ganymedes01.etfuturum.ModItems CREATOR_MUSIC_BOX_RECORD;
+
+  public static final ganymedes01.etfuturum.ModItems CREATOR_RECORD;
+
+  public static final ganymedes01.etfuturum.ModItems TEARS_RECORD;
+
+  public static final ganymedes01.etfuturum.ModItems LAVA_CHICKEN_RECORD;
+
+  public static final ganymedes01.etfuturum.ModItems FIVE_RECORD;
+
+  public static final ganymedes01.etfuturum.ModItems DISC_FRAGMENT_5;
+
+  public static final ganymedes01.etfuturum.ModItems AMETHYST_SHARD;
+
+  public static final ganymedes01.etfuturum.ModItems SHULKER_BOX_UPGRADE;
+
+  public static final ganymedes01.etfuturum.ModItems BARREL_UPGRADE;
+
+  public static final ganymedes01.etfuturum.ModItems COOPERS_MALLET;
+
+  public static final ganymedes01.etfuturum.ModItems HONEYCOMB;
+
+  public static final ganymedes01.etfuturum.ModItems HONEY_BOTTLE;
+
+  public static final ganymedes01.etfuturum.ModItems BAMBOO;
+
+  public static final ganymedes01.etfuturum.ModItems OAK_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems OAK_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems SPRUCE_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems SPRUCE_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BIRCH_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BIRCH_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems JUNGLE_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems JUNGLE_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems ACACIA_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems ACACIA_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems DARK_OAK_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems DARK_OAK_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems MANGROVE_OAK_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems MANGROVE_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems CHERRY_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems CHERRY_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BAMBOO_RAFT;
+
+  public static final ganymedes01.etfuturum.ModItems BAMBOO_CHEST_RAFT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_SACREDOAK_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_SACREDOAK_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_CHERRY_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_CHERRY_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_DARK_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_DARK_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_FIR_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_FIR_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_ETHEREAL_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_ETHEREAL_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_MAGIC_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_MAGIC_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_MANGROVE_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_MANGROVE_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_PALM_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_PALM_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_REDWOOD_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_REDWOOD_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_WILLOW_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_WILLOW_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_BAMBOO_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_BAMBOO_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_PINE_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_PINE_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_HELLBARK_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_HELLBARK_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_JACARANDA_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_JACARANDA_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_MAHOGANY_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems BOP_MAHOGANY_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems WITCHERY_ROWAN_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems WITCHERY_ROWAN_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems WITCHERY_ALDER_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems WITCHERY_ALDER_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems WITCHERY_HAWTHORN_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems WITCHERY_HAWTHORN_CHEST_BOAT;
+
+  public static final ganymedes01.etfuturum.ModItems ITEM_SIGN_SPRUCE;
+
+  public static final ganymedes01.etfuturum.ModItems ITEM_SIGN_BIRCH;
+
+  public static final ganymedes01.etfuturum.ModItems ITEM_SIGN_JUNGLE;
+
+  public static final ganymedes01.etfuturum.ModItems ITEM_SIGN_ACACIA;
+
+  public static final ganymedes01.etfuturum.ModItems ITEM_SIGN_DARK_OAK;
+
+  public static final ganymedes01.etfuturum.ModItems MODDED_RAW_ORE;
+
+  public static final ganymedes01.etfuturum.ModItems RAW_ADAMANTIUM;
+
+  public static final ganymedes01.etfuturum.ModItems DEBUGGING_TOOL;
+
+  public static final ganymedes01.etfuturum.ModItems[] CHEST_BOATS;
+
+  public static final ganymedes01.etfuturum.ModItems[] BOATS;
+
+  public static final ganymedes01.etfuturum.ModItems[] OLD_SIGN_ITEMS;
+
+  public static final net.minecraft.item.Item sweet_berries;
+
+  public static final ganymedes01.etfuturum.ModItems[] VALUES;
+
+  public static ganymedes01.etfuturum.ModItems[] values();
+    Code:
+         0: getstatic     #156                // Field $VALUES:[Lganymedes01/etfuturum/ModItems;
+         3: invokevirtual #161                // Method "[Lganymedes01/etfuturum/ModItems;".clone:()Ljava/lang/Object;
+         6: checkcast     #157                // class "[Lganymedes01/etfuturum/ModItems;"
+         9: areturn
+
+  public static ganymedes01.etfuturum.ModItems valueOf(java.lang.String);
+    Code:
+         0: ldc           #2                  // class ganymedes01/etfuturum/ModItems
+         2: aload_0
+         3: invokestatic  #166                // Method java/lang/Enum.valueOf:(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+         6: checkcast     #2                  // class ganymedes01/etfuturum/ModItems
+         9: areturn
+
+  public static void init();
+    Code:
+         0: getstatic     #172                // Field VALUES:[Lganymedes01/etfuturum/ModItems;
+         3: astore_0
+         4: aload_0
+         5: arraylength
+         6: istore_1
+         7: iconst_0
+         8: istore_2
+         9: iload_2
+        10: iload_1
+        11: if_icmpge     45
+        14: aload_0
+        15: iload_2
+        16: aaload
+        17: astore_3
+        18: aload_3
+        19: invokevirtual #175                // Method isEnabled:()Z
+        22: ifeq          39
+        25: aload_3
+        26: invokevirtual #179                // Method get:()Lnet/minecraft/item/Item;
+        29: aload_3
+        30: invokevirtual #182                // Method name:()Ljava/lang/String;
+        33: invokevirtual #187                // Method java/lang/String.toLowerCase:()Ljava/lang/String;
+        36: invokestatic  #193                // Method cpw/mods/fml/common/registry/GameRegistry.registerItem:(Lnet/minecraft/item/Item;Ljava/lang/String;)V
+        39: iinc          2, 1
+        42: goto          9
+        45: return
+
+  public boolean isEnabled();
+    Code:
+         0: aload_0
+         1: getfield      #202                // Field isEnabled:Z
+         4: ireturn
+
+  public net.minecraft.item.Item get();
+    Code:
+         0: aload_0
+         1: getfield      #204                // Field theItem:Lnet/minecraft/item/Item;
+         4: areturn
+
+  public net.minecraft.item.ItemStack newItemStack();
+    Code:
+         0: aload_0
+         1: iconst_1
+         2: invokevirtual #211                // Method newItemStack:(I)Lnet/minecraft/item/ItemStack;
+         5: areturn
+
+  public net.minecraft.item.ItemStack newItemStack(int);
+    Code:
+         0: aload_0
+         1: iload_1
+         2: iconst_0
+         3: invokevirtual #214                // Method newItemStack:(II)Lnet/minecraft/item/ItemStack;
+         6: areturn
+
+  public net.minecraft.item.ItemStack newItemStack(int, int);
+    Code:
+         0: new           #218                // class net/minecraft/item/ItemStack
+         3: dup
+         4: aload_0
+         5: invokevirtual #179                // Method get:()Lnet/minecraft/item/Item;
+         8: iload_1
+         9: iload_2
+        10: invokespecial #221                // Method net/minecraft/item/ItemStack."<init>":(Lnet/minecraft/item/Item;II)V
+        13: areturn
+
+  static {};
+    Code:
+         0: new           #2                  // class ganymedes01/etfuturum/ModItems
+         3: dup
+         4: ldc_w         #531                // String MUTTON_RAW
+         7: iconst_0
+         8: getstatic     #536                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableMutton:Z
+        11: new           #538                // class ganymedes01/etfuturum/items/BaseFood
+        14: dup
+        15: iconst_2
+        16: ldc_w         #539                // float 0.3f
+        19: iconst_1
+        20: invokespecial #542                // Method ganymedes01/etfuturum/items/BaseFood."<init>":(IFZ)V
+        23: ldc_w         #544                // String mutton
+        26: invokevirtual #548                // Method ganymedes01/etfuturum/items/BaseFood.setNames:(Ljava/lang/String;)Lganymedes01/etfuturum/items/BaseFood;
+        29: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+        32: putstatic     #295                // Field MUTTON_RAW:Lganymedes01/etfuturum/ModItems;
+        35: new           #2                  // class ganymedes01/etfuturum/ModItems
+        38: dup
+        39: ldc_w         #551                // String MUTTON_COOKED
+        42: iconst_1
+        43: getstatic     #536                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableMutton:Z
+        46: new           #538                // class ganymedes01/etfuturum/items/BaseFood
+        49: dup
+        50: bipush        6
+        52: ldc_w         #552                // float 0.8f
+        55: iconst_1
+        56: invokespecial #542                // Method ganymedes01/etfuturum/items/BaseFood."<init>":(IFZ)V
+        59: ldc_w         #554                // String cooked_mutton
+        62: invokevirtual #548                // Method ganymedes01/etfuturum/items/BaseFood.setNames:(Ljava/lang/String;)Lganymedes01/etfuturum/items/BaseFood;
+        65: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+        68: putstatic     #297                // Field MUTTON_COOKED:Lganymedes01/etfuturum/ModItems;
+        71: new           #2                  // class ganymedes01/etfuturum/ModItems
+        74: dup
+        75: ldc_w         #555                // String PRISMARINE_SHARD
+        78: iconst_2
+        79: getstatic     #558                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enablePrismarine:Z
+        82: new           #560                // class ganymedes01/etfuturum/items/BaseItem
+        85: dup
+        86: ldc_w         #562                // String prismarine_shard
+        89: invokespecial #565                // Method ganymedes01/etfuturum/items/BaseItem."<init>":(Ljava/lang/String;)V
+        92: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+        95: putstatic     #299                // Field PRISMARINE_SHARD:Lganymedes01/etfuturum/ModItems;
+        98: new           #2                  // class ganymedes01/etfuturum/ModItems
+       101: dup
+       102: ldc_w         #566                // String PRISMARINE_CRYSTALS
+       105: iconst_3
+       106: getstatic     #558                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enablePrismarine:Z
+       109: new           #560                // class ganymedes01/etfuturum/items/BaseItem
+       112: dup
+       113: ldc_w         #568                // String prismarine_crystals
+       116: invokespecial #565                // Method ganymedes01/etfuturum/items/BaseItem."<init>":(Ljava/lang/String;)V
+       119: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       122: putstatic     #301                // Field PRISMARINE_CRYSTALS:Lganymedes01/etfuturum/ModItems;
+       125: new           #2                  // class ganymedes01/etfuturum/ModItems
+       128: dup
+       129: ldc_w         #569                // String WOODEN_ARMORSTAND
+       132: iconst_4
+       133: getstatic     #572                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableArmourStand:Z
+       136: new           #574                // class ganymedes01/etfuturum/items/ItemArmorStand
+       139: dup
+       140: invokespecial #576                // Method ganymedes01/etfuturum/items/ItemArmorStand."<init>":()V
+       143: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       146: putstatic     #303                // Field WOODEN_ARMORSTAND:Lganymedes01/etfuturum/ModItems;
+       149: new           #2                  // class ganymedes01/etfuturum/ModItems
+       152: dup
+       153: ldc_w         #577                // String RABBIT_RAW
+       156: iconst_5
+       157: getstatic     #582                // Field ganymedes01/etfuturum/configuration/configs/ConfigEntities.enableRabbit:Z
+       160: new           #538                // class ganymedes01/etfuturum/items/BaseFood
+       163: dup
+       164: iconst_3
+       165: ldc_w         #539                // float 0.3f
+       168: iconst_1
+       169: invokespecial #542                // Method ganymedes01/etfuturum/items/BaseFood."<init>":(IFZ)V
+       172: ldc_w         #584                // String rabbit
+       175: invokevirtual #548                // Method ganymedes01/etfuturum/items/BaseFood.setNames:(Ljava/lang/String;)Lganymedes01/etfuturum/items/BaseFood;
+       178: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       181: putstatic     #305                // Field RABBIT_RAW:Lganymedes01/etfuturum/ModItems;
+       184: new           #2                  // class ganymedes01/etfuturum/ModItems
+       187: dup
+       188: ldc_w         #585                // String RABBIT_COOKED
+       191: bipush        6
+       193: getstatic     #582                // Field ganymedes01/etfuturum/configuration/configs/ConfigEntities.enableRabbit:Z
+       196: new           #538                // class ganymedes01/etfuturum/items/BaseFood
+       199: dup
+       200: iconst_5
+       201: ldc_w         #586                // float 0.6f
+       204: iconst_1
+       205: invokespecial #542                // Method ganymedes01/etfuturum/items/BaseFood."<init>":(IFZ)V
+       208: ldc_w         #588                // String cooked_rabbit
+       211: invokevirtual #548                // Method ganymedes01/etfuturum/items/BaseFood.setNames:(Ljava/lang/String;)Lganymedes01/etfuturum/items/BaseFood;
+       214: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       217: putstatic     #307                // Field RABBIT_COOKED:Lganymedes01/etfuturum/ModItems;
+       220: new           #2                  // class ganymedes01/etfuturum/ModItems
+       223: dup
+       224: ldc_w         #589                // String RABBIT_FOOT
+       227: bipush        7
+       229: getstatic     #582                // Field ganymedes01/etfuturum/configuration/configs/ConfigEntities.enableRabbit:Z
+       232: new           #560                // class ganymedes01/etfuturum/items/BaseItem
+       235: dup
+       236: ldc_w         #591                // String rabbit_foot
+       239: invokespecial #565                // Method ganymedes01/etfuturum/items/BaseItem."<init>":(Ljava/lang/String;)V
+       242: ldc_w         #593                // String +0+1-2+3&4-4+13
+       245: invokevirtual #597                // Method ganymedes01/etfuturum/items/BaseItem.func_77631_c:(Ljava/lang/String;)Lnet/minecraft/item/Item;
+       248: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       251: putstatic     #309                // Field RABBIT_FOOT:Lganymedes01/etfuturum/ModItems;
+       254: new           #2                  // class ganymedes01/etfuturum/ModItems
+       257: dup
+       258: ldc_w         #598                // String RABBIT_HIDE
+       261: bipush        8
+       263: getstatic     #582                // Field ganymedes01/etfuturum/configuration/configs/ConfigEntities.enableRabbit:Z
+       266: new           #560                // class ganymedes01/etfuturum/items/BaseItem
+       269: dup
+       270: ldc_w         #600                // String rabbit_hide
+       273: invokespecial #565                // Method ganymedes01/etfuturum/items/BaseItem."<init>":(Ljava/lang/String;)V
+       276: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       279: putstatic     #311                // Field RABBIT_HIDE:Lganymedes01/etfuturum/ModItems;
+       282: new           #2                  // class ganymedes01/etfuturum/ModItems
+       285: dup
+       286: ldc_w         #601                // String RABBIT_STEW
+       289: bipush        9
+       291: getstatic     #582                // Field ganymedes01/etfuturum/configuration/configs/ConfigEntities.enableRabbit:Z
+       294: new           #603                // class ganymedes01/etfuturum/items/ItemRabbitStew
+       297: dup
+       298: invokespecial #604                // Method ganymedes01/etfuturum/items/ItemRabbitStew."<init>":()V
+       301: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       304: putstatic     #313                // Field RABBIT_STEW:Lganymedes01/etfuturum/ModItems;
+       307: new           #2                  // class ganymedes01/etfuturum/ModItems
+       310: dup
+       311: ldc_w         #605                // String BEETROOT
+       314: bipush        10
+       316: getstatic     #608                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableBeetroot:Z
+       319: new           #538                // class ganymedes01/etfuturum/items/BaseFood
+       322: dup
+       323: iconst_1
+       324: ldc_w         #586                // float 0.6f
+       327: iconst_0
+       328: invokespecial #542                // Method ganymedes01/etfuturum/items/BaseFood."<init>":(IFZ)V
+       331: ldc_w         #610                // String beetroot
+       334: invokevirtual #548                // Method ganymedes01/etfuturum/items/BaseFood.setNames:(Ljava/lang/String;)Lganymedes01/etfuturum/items/BaseFood;
+       337: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       340: putstatic     #315                // Field BEETROOT:Lganymedes01/etfuturum/ModItems;
+       343: new           #2                  // class ganymedes01/etfuturum/ModItems
+       346: dup
+       347: ldc_w         #611                // String BEETROOT_SEEDS
+       350: bipush        11
+       352: getstatic     #608                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableBeetroot:Z
+       355: new           #613                // class ganymedes01/etfuturum/items/ItemBeetrootSeeds
+       358: dup
+       359: invokespecial #614                // Method ganymedes01/etfuturum/items/ItemBeetrootSeeds."<init>":()V
+       362: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       365: putstatic     #317                // Field BEETROOT_SEEDS:Lganymedes01/etfuturum/ModItems;
+       368: new           #2                  // class ganymedes01/etfuturum/ModItems
+       371: dup
+       372: ldc_w         #615                // String BEETROOT_SOUP
+       375: bipush        12
+       377: getstatic     #608                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableBeetroot:Z
+       380: new           #617                // class ganymedes01/etfuturum/items/ItemBeetrootSoup
+       383: dup
+       384: invokespecial #618                // Method ganymedes01/etfuturum/items/ItemBeetrootSoup."<init>":()V
+       387: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       390: putstatic     #319                // Field BEETROOT_SOUP:Lganymedes01/etfuturum/ModItems;
+       393: new           #2                  // class ganymedes01/etfuturum/ModItems
+       396: dup
+       397: ldc_w         #619                // String CHORUS_FRUIT
+       400: bipush        13
+       402: getstatic     #622                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableChorusFruit:Z
+       405: new           #624                // class ganymedes01/etfuturum/items/ItemChorusFruit
+       408: dup
+       409: invokespecial #625                // Method ganymedes01/etfuturum/items/ItemChorusFruit."<init>":()V
+       412: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       415: putstatic     #321                // Field CHORUS_FRUIT:Lganymedes01/etfuturum/ModItems;
+       418: new           #2                  // class ganymedes01/etfuturum/ModItems
+       421: dup
+       422: ldc_w         #626                // String CHORUS_FRUIT_POPPED
+       425: bipush        14
+       427: getstatic     #622                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableChorusFruit:Z
+       430: new           #560                // class ganymedes01/etfuturum/items/BaseItem
+       433: dup
+       434: ldc_w         #628                // String popped_chorus_fruit
+       437: invokespecial #565                // Method ganymedes01/etfuturum/items/BaseItem."<init>":(Ljava/lang/String;)V
+       440: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       443: putstatic     #323                // Field CHORUS_FRUIT_POPPED:Lganymedes01/etfuturum/ModItems;
+       446: new           #2                  // class ganymedes01/etfuturum/ModItems
+       449: dup
+       450: ldc_w         #629                // String TIPPED_ARROW
+       453: bipush        15
+       455: getstatic     #632                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableTippedArrows:Z
+       458: new           #634                // class ganymedes01/etfuturum/items/ItemArrowTipped
+       461: dup
+       462: invokespecial #635                // Method ganymedes01/etfuturum/items/ItemArrowTipped."<init>":()V
+       465: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       468: putstatic     #325                // Field TIPPED_ARROW:Lganymedes01/etfuturum/ModItems;
+       471: new           #2                  // class ganymedes01/etfuturum/ModItems
+       474: dup
+       475: ldc_w         #636                // String LINGERING_POTION
+       478: bipush        16
+       480: getstatic     #639                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableLingeringPotions:Z
+       483: new           #641                // class ganymedes01/etfuturum/items/ItemLingeringPotion
+       486: dup
+       487: invokespecial #642                // Method ganymedes01/etfuturum/items/ItemLingeringPotion."<init>":()V
+       490: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       493: putstatic     #327                // Field LINGERING_POTION:Lganymedes01/etfuturum/ModItems;
+       496: new           #2                  // class ganymedes01/etfuturum/ModItems
+       499: dup
+       500: ldc_w         #643                // String DRAGON_BREATH
+       503: bipush        17
+       505: getstatic     #639                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableLingeringPotions:Z
+       508: new           #560                // class ganymedes01/etfuturum/items/BaseItem
+       511: dup
+       512: ldc_w         #645                // String dragon_breath
+       515: invokespecial #565                // Method ganymedes01/etfuturum/items/BaseItem."<init>":(Ljava/lang/String;)V
+       518: getstatic     #650                // Field net/minecraft/init/Items.field_151069_bo:Lnet/minecraft/item/Item;
+       521: invokevirtual #654                // Method ganymedes01/etfuturum/items/BaseItem.func_77642_a:(Lnet/minecraft/item/Item;)Lnet/minecraft/item/Item;
+       524: ldc_w         #656                // String -14+13
+       527: invokevirtual #657                // Method net/minecraft/item/Item.func_77631_c:(Ljava/lang/String;)Lnet/minecraft/item/Item;
+       530: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       533: putstatic     #329                // Field DRAGON_BREATH:Lganymedes01/etfuturum/ModItems;
+       536: new           #2                  // class ganymedes01/etfuturum/ModItems
+       539: dup
+       540: ldc_w         #658                // String ELYTRA
+       543: bipush        18
+       545: getstatic     #663                // Field ganymedes01/etfuturum/configuration/configs/ConfigMixins.enableElytra:Z
+       548: new           #665                // class ganymedes01/etfuturum/items/equipment/ItemArmorElytra
+       551: dup
+       552: invokespecial #666                // Method ganymedes01/etfuturum/items/equipment/ItemArmorElytra."<init>":()V
+       555: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       558: putstatic     #331                // Field ELYTRA:Lganymedes01/etfuturum/ModItems;
+       561: new           #2                  // class ganymedes01/etfuturum/ModItems
+       564: dup
+       565: ldc_w         #667                // String END_CRYSTAL
+       568: bipush        19
+       570: getstatic     #670                // Field ganymedes01/etfuturum/configuration/configs/ConfigEntities.enableDragonRespawn:Z
+       573: new           #672                // class ganymedes01/etfuturum/items/ItemEndCrystal
+       576: dup
+       577: invokespecial #673                // Method ganymedes01/etfuturum/items/ItemEndCrystal."<init>":()V
+       580: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       583: putstatic     #333                // Field END_CRYSTAL:Lganymedes01/etfuturum/ModItems;
+       586: new           #2                  // class ganymedes01/etfuturum/ModItems
+       589: dup
+       590: ldc_w         #674                // String NUGGET_IRON
+       593: bipush        20
+       595: getstatic     #677                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableIronNugget:Z
+       598: new           #560                // class ganymedes01/etfuturum/items/BaseItem
+       601: dup
+       602: ldc_w         #679                // String iron_nugget
+       605: invokespecial #565                // Method ganymedes01/etfuturum/items/BaseItem."<init>":(Ljava/lang/String;)V
+       608: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       611: putstatic     #335                // Field NUGGET_IRON:Lganymedes01/etfuturum/ModItems;
+       614: new           #2                  // class ganymedes01/etfuturum/ModItems
+       617: dup
+       618: ldc_w         #680                // String RAW_ORE
+       621: bipush        21
+       623: getstatic     #683                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableRawOres:Z
+       626: new           #685                // class ganymedes01/etfuturum/items/BaseSubtypesItem
+       629: dup
+       630: iconst_3
+       631: anewarray     #184                // class java/lang/String
+       634: dup
+       635: iconst_0
+       636: ldc_w         #687                // String raw_copper
+       639: aastore
+       640: dup
+       641: iconst_1
+       642: ldc_w         #689                // String raw_iron
+       645: aastore
+       646: dup
+       647: iconst_2
+       648: ldc_w         #691                // String raw_gold
+       651: aastore
+       652: invokespecial #694                // Method ganymedes01/etfuturum/items/BaseSubtypesItem."<init>":([Ljava/lang/String;)V
+       655: ldc_w         #696                // String raw_ore
+       658: invokevirtual #699                // Method ganymedes01/etfuturum/items/BaseSubtypesItem.setNames:(Ljava/lang/String;)Lganymedes01/etfuturum/items/BaseItem;
+       661: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       664: putstatic     #337                // Field RAW_ORE:Lganymedes01/etfuturum/ModItems;
+       667: new           #2                  // class ganymedes01/etfuturum/ModItems
+       670: dup
+       671: ldc_w         #700                // String NETHERITE_SCRAP
+       674: bipush        22
+       676: getstatic     #703                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNetherite:Z
+       679: new           #560                // class ganymedes01/etfuturum/items/BaseItem
+       682: dup
+       683: ldc_w         #705                // String netherite_scrap
+       686: invokespecial #565                // Method ganymedes01/etfuturum/items/BaseItem."<init>":(Ljava/lang/String;)V
+       689: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       692: putstatic     #339                // Field NETHERITE_SCRAP:Lganymedes01/etfuturum/ModItems;
+       695: new           #2                  // class ganymedes01/etfuturum/ModItems
+       698: dup
+       699: ldc_w         #706                // String NETHERITE_INGOT
+       702: bipush        23
+       704: getstatic     #703                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNetherite:Z
+       707: new           #708                // class ganymedes01/etfuturum/items/ItemNetheriteIngot
+       710: dup
+       711: invokespecial #709                // Method ganymedes01/etfuturum/items/ItemNetheriteIngot."<init>":()V
+       714: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       717: putstatic     #341                // Field NETHERITE_INGOT:Lganymedes01/etfuturum/ModItems;
+       720: new           #2                  // class ganymedes01/etfuturum/ModItems
+       723: dup
+       724: ldc_w         #710                // String NETHERITE_HELMET
+       727: bipush        24
+       729: getstatic     #703                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNetherite:Z
+       732: new           #712                // class ganymedes01/etfuturum/items/equipment/ItemEFRArmour
+       735: dup
+       736: getstatic     #718                // Field ganymedes01/etfuturum/ModMaterials.NETHERITE_ARMOUR:Lnet/minecraft/item/ItemArmor$ArmorMaterial;
+       739: iconst_0
+       740: getstatic     #721                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.netheriteHelmetDurability:I
+       743: invokespecial #724                // Method ganymedes01/etfuturum/items/equipment/ItemEFRArmour."<init>":(Lnet/minecraft/item/ItemArmor$ArmorMaterial;II)V
+       746: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       749: putstatic     #343                // Field NETHERITE_HELMET:Lganymedes01/etfuturum/ModItems;
+       752: new           #2                  // class ganymedes01/etfuturum/ModItems
+       755: dup
+       756: ldc_w         #725                // String NETHERITE_CHESTPLATE
+       759: bipush        25
+       761: getstatic     #703                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNetherite:Z
+       764: new           #712                // class ganymedes01/etfuturum/items/equipment/ItemEFRArmour
+       767: dup
+       768: getstatic     #718                // Field ganymedes01/etfuturum/ModMaterials.NETHERITE_ARMOUR:Lnet/minecraft/item/ItemArmor$ArmorMaterial;
+       771: iconst_1
+       772: getstatic     #728                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.netheriteChestplateDurability:I
+       775: invokespecial #724                // Method ganymedes01/etfuturum/items/equipment/ItemEFRArmour."<init>":(Lnet/minecraft/item/ItemArmor$ArmorMaterial;II)V
+       778: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       781: putstatic     #345                // Field NETHERITE_CHESTPLATE:Lganymedes01/etfuturum/ModItems;
+       784: new           #2                  // class ganymedes01/etfuturum/ModItems
+       787: dup
+       788: ldc_w         #729                // String NETHERITE_LEGGINGS
+       791: bipush        26
+       793: getstatic     #703                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNetherite:Z
+       796: new           #712                // class ganymedes01/etfuturum/items/equipment/ItemEFRArmour
+       799: dup
+       800: getstatic     #718                // Field ganymedes01/etfuturum/ModMaterials.NETHERITE_ARMOUR:Lnet/minecraft/item/ItemArmor$ArmorMaterial;
+       803: iconst_2
+       804: getstatic     #732                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.netheriteLeggingsDurability:I
+       807: invokespecial #724                // Method ganymedes01/etfuturum/items/equipment/ItemEFRArmour."<init>":(Lnet/minecraft/item/ItemArmor$ArmorMaterial;II)V
+       810: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       813: putstatic     #347                // Field NETHERITE_LEGGINGS:Lganymedes01/etfuturum/ModItems;
+       816: new           #2                  // class ganymedes01/etfuturum/ModItems
+       819: dup
+       820: ldc_w         #733                // String NETHERITE_BOOTS
+       823: bipush        27
+       825: getstatic     #703                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNetherite:Z
+       828: new           #712                // class ganymedes01/etfuturum/items/equipment/ItemEFRArmour
+       831: dup
+       832: getstatic     #718                // Field ganymedes01/etfuturum/ModMaterials.NETHERITE_ARMOUR:Lnet/minecraft/item/ItemArmor$ArmorMaterial;
+       835: iconst_3
+       836: getstatic     #736                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.netheriteBootsDurability:I
+       839: invokespecial #724                // Method ganymedes01/etfuturum/items/equipment/ItemEFRArmour."<init>":(Lnet/minecraft/item/ItemArmor$ArmorMaterial;II)V
+       842: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       845: putstatic     #349                // Field NETHERITE_BOOTS:Lganymedes01/etfuturum/ModItems;
+       848: new           #2                  // class ganymedes01/etfuturum/ModItems
+       851: dup
+       852: ldc_w         #737                // String NETHERITE_PICKAXE
+       855: bipush        28
+       857: getstatic     #703                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNetherite:Z
+       860: new           #739                // class ganymedes01/etfuturum/items/equipment/ItemEFRPickaxe
+       863: dup
+       864: getstatic     #743                // Field ganymedes01/etfuturum/ModMaterials.NETHERITE_TOOL:Lnet/minecraft/item/Item$ToolMaterial;
+       867: getstatic     #746                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.netheritePickaxeDurability:I
+       870: invokespecial #749                // Method ganymedes01/etfuturum/items/equipment/ItemEFRPickaxe."<init>":(Lnet/minecraft/item/Item$ToolMaterial;I)V
+       873: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       876: putstatic     #351                // Field NETHERITE_PICKAXE:Lganymedes01/etfuturum/ModItems;
+       879: new           #2                  // class ganymedes01/etfuturum/ModItems
+       882: dup
+       883: ldc_w         #750                // String NETHERITE_SPADE
+       886: bipush        29
+       888: getstatic     #703                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNetherite:Z
+       891: new           #752                // class ganymedes01/etfuturum/items/equipment/ItemEFRSpade
+       894: dup
+       895: getstatic     #743                // Field ganymedes01/etfuturum/ModMaterials.NETHERITE_TOOL:Lnet/minecraft/item/Item$ToolMaterial;
+       898: getstatic     #755                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.netheriteSpadeDurability:I
+       901: invokespecial #756                // Method ganymedes01/etfuturum/items/equipment/ItemEFRSpade."<init>":(Lnet/minecraft/item/Item$ToolMaterial;I)V
+       904: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       907: putstatic     #353                // Field NETHERITE_SPADE:Lganymedes01/etfuturum/ModItems;
+       910: new           #2                  // class ganymedes01/etfuturum/ModItems
+       913: dup
+       914: ldc_w         #757                // String NETHERITE_AXE
+       917: bipush        30
+       919: getstatic     #703                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNetherite:Z
+       922: new           #759                // class ganymedes01/etfuturum/items/equipment/ItemEFRAxe
+       925: dup
+       926: getstatic     #743                // Field ganymedes01/etfuturum/ModMaterials.NETHERITE_TOOL:Lnet/minecraft/item/Item$ToolMaterial;
+       929: getstatic     #762                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.netheriteAxeDurability:I
+       932: invokespecial #763                // Method ganymedes01/etfuturum/items/equipment/ItemEFRAxe."<init>":(Lnet/minecraft/item/Item$ToolMaterial;I)V
+       935: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       938: putstatic     #355                // Field NETHERITE_AXE:Lganymedes01/etfuturum/ModItems;
+       941: new           #2                  // class ganymedes01/etfuturum/ModItems
+       944: dup
+       945: ldc_w         #764                // String NETHERITE_HOE
+       948: bipush        31
+       950: getstatic     #703                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNetherite:Z
+       953: new           #766                // class ganymedes01/etfuturum/items/equipment/ItemEFRHoe
+       956: dup
+       957: getstatic     #743                // Field ganymedes01/etfuturum/ModMaterials.NETHERITE_TOOL:Lnet/minecraft/item/Item$ToolMaterial;
+       960: getstatic     #769                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.netheriteHoeDurability:I
+       963: invokespecial #770                // Method ganymedes01/etfuturum/items/equipment/ItemEFRHoe."<init>":(Lnet/minecraft/item/Item$ToolMaterial;I)V
+       966: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+       969: putstatic     #357                // Field NETHERITE_HOE:Lganymedes01/etfuturum/ModItems;
+       972: new           #2                  // class ganymedes01/etfuturum/ModItems
+       975: dup
+       976: ldc_w         #771                // String NETHERITE_SWORD
+       979: bipush        32
+       981: getstatic     #703                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNetherite:Z
+       984: new           #773                // class ganymedes01/etfuturum/items/equipment/ItemEFRSword
+       987: dup
+       988: getstatic     #743                // Field ganymedes01/etfuturum/ModMaterials.NETHERITE_TOOL:Lnet/minecraft/item/Item$ToolMaterial;
+       991: getstatic     #776                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.netheriteSwordDurability:I
+       994: invokespecial #777                // Method ganymedes01/etfuturum/items/equipment/ItemEFRSword."<init>":(Lnet/minecraft/item/Item$ToolMaterial;I)V
+       997: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1000: putstatic     #359                // Field NETHERITE_SWORD:Lganymedes01/etfuturum/ModItems;
+      1003: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1006: dup
+      1007: ldc_w         #778                // String TOTEM_OF_UNDYING
+      1010: bipush        33
+      1012: getstatic     #781                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableTotemUndying:Z
+      1015: new           #560                // class ganymedes01/etfuturum/items/BaseItem
+      1018: dup
+      1019: ldc_w         #783                // String totem_of_undying
+      1022: invokespecial #565                // Method ganymedes01/etfuturum/items/BaseItem."<init>":(Ljava/lang/String;)V
+      1025: iconst_1
+      1026: invokevirtual #787                // Method ganymedes01/etfuturum/items/BaseItem.func_77625_d:(I)Lnet/minecraft/item/Item;
+      1029: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1032: putstatic     #361                // Field TOTEM_OF_UNDYING:Lganymedes01/etfuturum/ModItems;
+      1035: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1038: dup
+      1039: ldc_w         #788                // String DYE
+      1042: bipush        34
+      1044: getstatic     #791                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewDyes:Z
+      1047: new           #685                // class ganymedes01/etfuturum/items/BaseSubtypesItem
+      1050: dup
+      1051: iconst_4
+      1052: anewarray     #184                // class java/lang/String
+      1055: dup
+      1056: iconst_0
+      1057: ldc_w         #793                // String white_dye
+      1060: aastore
+      1061: dup
+      1062: iconst_1
+      1063: ldc_w         #795                // String blue_dye
+      1066: aastore
+      1067: dup
+      1068: iconst_2
+      1069: ldc_w         #797                // String brown_dye
+      1072: aastore
+      1073: dup
+      1074: iconst_3
+      1075: ldc_w         #799                // String black_dye
+      1078: aastore
+      1079: invokespecial #694                // Method ganymedes01/etfuturum/items/BaseSubtypesItem."<init>":([Ljava/lang/String;)V
+      1082: ldc_w         #801                // String dye
+      1085: invokevirtual #699                // Method ganymedes01/etfuturum/items/BaseSubtypesItem.setNames:(Ljava/lang/String;)Lganymedes01/etfuturum/items/BaseItem;
+      1088: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1091: putstatic     #363                // Field DYE:Lganymedes01/etfuturum/ModItems;
+      1094: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1097: dup
+      1098: ldc_w         #802                // String COPPER_INGOT
+      1101: bipush        35
+      1103: getstatic     #805                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableCopper:Z
+      1106: ifeq          1119
+      1109: getstatic     #810                // Field ganymedes01/etfuturum/configuration/configs/ConfigModCompat.disableCopperOreAndIngotOnly:Z
+      1112: ifne          1119
+      1115: iconst_1
+      1116: goto          1120
+      1119: iconst_0
+      1120: new           #560                // class ganymedes01/etfuturum/items/BaseItem
+      1123: dup
+      1124: ldc_w         #812                // String copper_ingot
+      1127: invokespecial #565                // Method ganymedes01/etfuturum/items/BaseItem."<init>":(Ljava/lang/String;)V
+      1130: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1133: putstatic     #365                // Field COPPER_INGOT:Lganymedes01/etfuturum/ModItems;
+      1136: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1139: dup
+      1140: ldc_w         #813                // String SUSPICIOUS_STEW
+      1143: bipush        36
+      1145: getstatic     #816                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableSuspiciousStew:Z
+      1148: new           #818                // class ganymedes01/etfuturum/items/ItemSuspiciousStew
+      1151: dup
+      1152: invokespecial #819                // Method ganymedes01/etfuturum/items/ItemSuspiciousStew."<init>":()V
+      1155: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1158: putstatic     #367                // Field SUSPICIOUS_STEW:Lganymedes01/etfuturum/ModItems;
+      1161: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1164: dup
+      1165: ldc_w         #820                // String SWEET_BERRIES
+      1168: bipush        37
+      1170: getstatic     #823                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableSweetBerryBushes:Z
+      1173: new           #825                // class ganymedes01/etfuturum/items/ItemSweetBerries
+      1176: dup
+      1177: invokespecial #826                // Method ganymedes01/etfuturum/items/ItemSweetBerries."<init>":()V
+      1180: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1183: putstatic     #369                // Field SWEET_BERRIES:Lganymedes01/etfuturum/ModItems;
+      1186: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1189: dup
+      1190: ldc_w         #827                // String GLOW_BERRIES_ITEM
+      1193: bipush        38
+      1195: getstatic     #830                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableGlowBerries:Z
+      1198: new           #832                // class ganymedes01/etfuturum/items/ItemGlowBerries
+      1201: dup
+      1202: getstatic     #838                // Field ganymedes01/etfuturum/ModBlocks.CAVE_VINE:Lganymedes01/etfuturum/ModBlocks;
+      1205: invokevirtual #841                // Method ganymedes01/etfuturum/ModBlocks.get:()Lnet/minecraft/block/Block;
+      1208: invokespecial #844                // Method ganymedes01/etfuturum/items/ItemGlowBerries."<init>":(Lnet/minecraft/block/Block;)V
+      1211: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1214: putstatic     #371                // Field GLOW_BERRIES_ITEM:Lganymedes01/etfuturum/ModItems;
+      1217: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1220: dup
+      1221: ldc_w         #845                // String SHULKER_SHELL
+      1224: bipush        39
+      1226: getstatic     #848                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableShulkerBoxes:Z
+      1229: new           #560                // class ganymedes01/etfuturum/items/BaseItem
+      1232: dup
+      1233: ldc_w         #850                // String shulker_shell
+      1236: invokespecial #565                // Method ganymedes01/etfuturum/items/BaseItem."<init>":(Ljava/lang/String;)V
+      1239: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1242: putstatic     #373                // Field SHULKER_SHELL:Lganymedes01/etfuturum/ModItems;
+      1245: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1248: dup
+      1249: ldc_w         #851                // String PIGSTEP_RECORD
+      1252: bipush        40
+      1254: getstatic     #854                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enablePigstep:Z
+      1257: new           #856                // class ganymedes01/etfuturum/items/ItemEtFuturumRecord
+      1260: dup
+      1261: ldc_w         #858                // String pigstep
+      1264: invokespecial #859                // Method ganymedes01/etfuturum/items/ItemEtFuturumRecord."<init>":(Ljava/lang/String;)V
+      1267: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1270: putstatic     #375                // Field PIGSTEP_RECORD:Lganymedes01/etfuturum/ModItems;
+      1273: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1276: dup
+      1277: ldc_w         #860                // String OTHERSIDE_RECORD
+      1280: bipush        41
+      1282: getstatic     #863                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableOtherside:Z
+      1285: new           #856                // class ganymedes01/etfuturum/items/ItemEtFuturumRecord
+      1288: dup
+      1289: ldc_w         #865                // String otherside
+      1292: invokespecial #859                // Method ganymedes01/etfuturum/items/ItemEtFuturumRecord."<init>":(Ljava/lang/String;)V
+      1295: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1298: putstatic     #377                // Field OTHERSIDE_RECORD:Lganymedes01/etfuturum/ModItems;
+      1301: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1304: dup
+      1305: ldc_w         #866                // String PRECIPICE_RECORD
+      1308: bipush        42
+      1310: getstatic     #869                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enablePrecipice:Z
+      1313: new           #856                // class ganymedes01/etfuturum/items/ItemEtFuturumRecord
+      1316: dup
+      1317: ldc_w         #871                // String precipice
+      1320: invokespecial #859                // Method ganymedes01/etfuturum/items/ItemEtFuturumRecord."<init>":(Ljava/lang/String;)V
+      1323: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1326: putstatic     #379                // Field PRECIPICE_RECORD:Lganymedes01/etfuturum/ModItems;
+      1329: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1332: dup
+      1333: ldc_w         #872                // String CREATOR_MUSIC_BOX_RECORD
+      1336: bipush        43
+      1338: getstatic     #875                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableCreatorMusicBox:Z
+      1341: new           #856                // class ganymedes01/etfuturum/items/ItemEtFuturumRecord
+      1344: dup
+      1345: ldc_w         #877                // String creator_music_box
+      1348: invokespecial #859                // Method ganymedes01/etfuturum/items/ItemEtFuturumRecord."<init>":(Ljava/lang/String;)V
+      1351: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1354: putstatic     #381                // Field CREATOR_MUSIC_BOX_RECORD:Lganymedes01/etfuturum/ModItems;
+      1357: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1360: dup
+      1361: ldc_w         #878                // String CREATOR_RECORD
+      1364: bipush        44
+      1366: getstatic     #881                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableCreator:Z
+      1369: new           #856                // class ganymedes01/etfuturum/items/ItemEtFuturumRecord
+      1372: dup
+      1373: ldc_w         #883                // String creator
+      1376: invokespecial #859                // Method ganymedes01/etfuturum/items/ItemEtFuturumRecord."<init>":(Ljava/lang/String;)V
+      1379: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1382: putstatic     #383                // Field CREATOR_RECORD:Lganymedes01/etfuturum/ModItems;
+      1385: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1388: dup
+      1389: ldc_w         #884                // String TEARS_RECORD
+      1392: bipush        45
+      1394: getstatic     #887                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableTears:Z
+      1397: new           #856                // class ganymedes01/etfuturum/items/ItemEtFuturumRecord
+      1400: dup
+      1401: ldc_w         #889                // String tears
+      1404: invokespecial #859                // Method ganymedes01/etfuturum/items/ItemEtFuturumRecord."<init>":(Ljava/lang/String;)V
+      1407: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1410: putstatic     #385                // Field TEARS_RECORD:Lganymedes01/etfuturum/ModItems;
+      1413: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1416: dup
+      1417: ldc_w         #890                // String LAVA_CHICKEN_RECORD
+      1420: bipush        46
+      1422: getstatic     #893                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableLavaChicken:Z
+      1425: new           #856                // class ganymedes01/etfuturum/items/ItemEtFuturumRecord
+      1428: dup
+      1429: ldc_w         #895                // String lava_chicken
+      1432: invokespecial #859                // Method ganymedes01/etfuturum/items/ItemEtFuturumRecord."<init>":(Ljava/lang/String;)V
+      1435: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1438: putstatic     #387                // Field LAVA_CHICKEN_RECORD:Lganymedes01/etfuturum/ModItems;
+      1441: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1444: dup
+      1445: ldc_w         #896                // String FIVE_RECORD
+      1448: bipush        47
+      1450: getstatic     #899                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enable5:Z
+      1453: new           #856                // class ganymedes01/etfuturum/items/ItemEtFuturumRecord
+      1456: dup
+      1457: ldc_w         #901                // String 5
+      1460: invokespecial #859                // Method ganymedes01/etfuturum/items/ItemEtFuturumRecord."<init>":(Ljava/lang/String;)V
+      1463: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1466: putstatic     #389                // Field FIVE_RECORD:Lganymedes01/etfuturum/ModItems;
+      1469: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1472: dup
+      1473: ldc_w         #902                // String DISC_FRAGMENT_5
+      1476: bipush        48
+      1478: getstatic     #899                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enable5:Z
+      1481: new           #560                // class ganymedes01/etfuturum/items/BaseItem
+      1484: dup
+      1485: ldc_w         #904                // String disc_fragment_5
+      1488: iconst_1
+      1489: invokespecial #907                // Method ganymedes01/etfuturum/items/BaseItem."<init>":(Ljava/lang/String;Z)V
+      1492: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1495: putstatic     #391                // Field DISC_FRAGMENT_5:Lganymedes01/etfuturum/ModItems;
+      1498: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1501: dup
+      1502: ldc_w         #908                // String AMETHYST_SHARD
+      1505: bipush        49
+      1507: getstatic     #911                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableAmethyst:Z
+      1510: new           #560                // class ganymedes01/etfuturum/items/BaseItem
+      1513: dup
+      1514: ldc_w         #913                // String amethyst_shard
+      1517: invokespecial #565                // Method ganymedes01/etfuturum/items/BaseItem."<init>":(Ljava/lang/String;)V
+      1520: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1523: putstatic     #393                // Field AMETHYST_SHARD:Lganymedes01/etfuturum/ModItems;
+      1526: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1529: dup
+      1530: ldc_w         #914                // String SHULKER_BOX_UPGRADE
+      1533: bipush        50
+      1535: getstatic     #920                // Field ganymedes01/etfuturum/compat/ModsList.IRON_CHEST:Lganymedes01/etfuturum/compat/ModsList;
+      1538: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      1541: ifeq          1554
+      1544: getstatic     #926                // Field ganymedes01/etfuturum/configuration/configs/ConfigModCompat.shulkerBoxesIronChest:Z
+      1547: ifeq          1554
+      1550: iconst_1
+      1551: goto          1555
+      1554: iconst_0
+      1555: new           #928                // class ganymedes01/etfuturum/items/ItemShulkerBoxUpgrade
+      1558: dup
+      1559: invokespecial #929                // Method ganymedes01/etfuturum/items/ItemShulkerBoxUpgrade."<init>":()V
+      1562: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1565: putstatic     #395                // Field SHULKER_BOX_UPGRADE:Lganymedes01/etfuturum/ModItems;
+      1568: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1571: dup
+      1572: ldc_w         #930                // String BARREL_UPGRADE
+      1575: bipush        51
+      1577: getstatic     #920                // Field ganymedes01/etfuturum/compat/ModsList.IRON_CHEST:Lganymedes01/etfuturum/compat/ModsList;
+      1580: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      1583: ifeq          1596
+      1586: getstatic     #933                // Field ganymedes01/etfuturum/configuration/configs/ConfigModCompat.barrelIronChest:Z
+      1589: ifeq          1596
+      1592: iconst_1
+      1593: goto          1597
+      1596: iconst_0
+      1597: new           #935                // class ganymedes01/etfuturum/items/ItemBarrelUpgrade
+      1600: dup
+      1601: invokespecial #936                // Method ganymedes01/etfuturum/items/ItemBarrelUpgrade."<init>":()V
+      1604: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1607: putstatic     #397                // Field BARREL_UPGRADE:Lganymedes01/etfuturum/ModItems;
+      1610: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1613: dup
+      1614: ldc_w         #937                // String COOPERS_MALLET
+      1617: bipush        52
+      1619: getstatic     #940                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableBarrel:Z
+      1622: ifeq          1635
+      1625: getstatic     #943                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableCoopersMallet:Z
+      1628: ifeq          1635
+      1631: iconst_1
+      1632: goto          1636
+      1635: iconst_0
+      1636: new           #945                // class ganymedes01/etfuturum/items/ItemCoopersMallet
+      1639: dup
+      1640: invokespecial #946                // Method ganymedes01/etfuturum/items/ItemCoopersMallet."<init>":()V
+      1643: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1646: putstatic     #399                // Field COOPERS_MALLET:Lganymedes01/etfuturum/ModItems;
+      1649: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1652: dup
+      1653: ldc_w         #947                // String HONEYCOMB
+      1656: bipush        53
+      1658: getstatic     #950                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableHoney:Z
+      1661: new           #560                // class ganymedes01/etfuturum/items/BaseItem
+      1664: dup
+      1665: ldc_w         #952                // String honeycomb
+      1668: invokespecial #565                // Method ganymedes01/etfuturum/items/BaseItem."<init>":(Ljava/lang/String;)V
+      1671: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1674: putstatic     #401                // Field HONEYCOMB:Lganymedes01/etfuturum/ModItems;
+      1677: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1680: dup
+      1681: ldc_w         #953                // String HONEY_BOTTLE
+      1684: bipush        54
+      1686: getstatic     #950                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableHoney:Z
+      1689: new           #955                // class ganymedes01/etfuturum/items/ItemHoneyBottle
+      1692: dup
+      1693: invokespecial #956                // Method ganymedes01/etfuturum/items/ItemHoneyBottle."<init>":()V
+      1696: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1699: putstatic     #403                // Field HONEY_BOTTLE:Lganymedes01/etfuturum/ModItems;
+      1702: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1705: dup
+      1706: ldc_w         #957                // String BAMBOO
+      1709: bipush        55
+      1711: getstatic     #960                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableBambooBlocks:Z
+      1714: new           #962                // class ganymedes01/etfuturum/items/ItemBamboo
+      1717: dup
+      1718: invokespecial #963                // Method ganymedes01/etfuturum/items/ItemBamboo."<init>":()V
+      1721: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1724: putstatic     #405                // Field BAMBOO:Lganymedes01/etfuturum/ModItems;
+      1727: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1730: dup
+      1731: ldc_w         #964                // String OAK_BOAT
+      1734: bipush        56
+      1736: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      1739: ifeq          1752
+      1742: getstatic     #970                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.replaceOldBoats:Z
+      1745: ifne          1752
+      1748: iconst_1
+      1749: goto          1753
+      1752: iconst_0
+      1753: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      1756: dup
+      1757: ldc_w         #974                // String minecraft
+      1760: ldc_w         #976                // String oak
+      1763: invokedynamic #991,  0            // InvokeDynamic #0:get:()Ljava/util/function/Supplier;
+      1768: iconst_0
+      1769: iconst_0
+      1770: iconst_0
+      1771: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      1774: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1777: putstatic     #407                // Field OAK_BOAT:Lganymedes01/etfuturum/ModItems;
+      1780: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1783: dup
+      1784: ldc_w         #995                // String OAK_CHEST_BOAT
+      1787: bipush        57
+      1789: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      1792: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      1795: dup
+      1796: ldc_w         #974                // String minecraft
+      1799: ldc_w         #976                // String oak
+      1802: invokedynamic #999,  0            // InvokeDynamic #1:get:()Ljava/util/function/Supplier;
+      1807: iconst_0
+      1808: iconst_1
+      1809: iconst_0
+      1810: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      1813: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1816: putstatic     #409                // Field OAK_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      1819: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1822: dup
+      1823: ldc_w         #1000               // String SPRUCE_BOAT
+      1826: bipush        58
+      1828: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      1831: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      1834: dup
+      1835: ldc_w         #974                // String minecraft
+      1838: ldc_w         #1002               // String spruce
+      1841: invokedynamic #1006,  0           // InvokeDynamic #2:get:()Ljava/util/function/Supplier;
+      1846: iconst_1
+      1847: iconst_0
+      1848: iconst_0
+      1849: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      1852: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1855: putstatic     #411                // Field SPRUCE_BOAT:Lganymedes01/etfuturum/ModItems;
+      1858: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1861: dup
+      1862: ldc_w         #1007               // String SPRUCE_CHEST_BOAT
+      1865: bipush        59
+      1867: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      1870: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      1873: dup
+      1874: ldc_w         #974                // String minecraft
+      1877: ldc_w         #1002               // String spruce
+      1880: invokedynamic #1011,  0           // InvokeDynamic #3:get:()Ljava/util/function/Supplier;
+      1885: iconst_1
+      1886: iconst_1
+      1887: iconst_0
+      1888: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      1891: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1894: putstatic     #413                // Field SPRUCE_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      1897: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1900: dup
+      1901: ldc_w         #1012               // String BIRCH_BOAT
+      1904: bipush        60
+      1906: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      1909: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      1912: dup
+      1913: ldc_w         #974                // String minecraft
+      1916: ldc_w         #1014               // String birch
+      1919: invokedynamic #1018,  0           // InvokeDynamic #4:get:()Ljava/util/function/Supplier;
+      1924: iconst_2
+      1925: iconst_0
+      1926: iconst_0
+      1927: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      1930: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1933: putstatic     #415                // Field BIRCH_BOAT:Lganymedes01/etfuturum/ModItems;
+      1936: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1939: dup
+      1940: ldc_w         #1019               // String BIRCH_CHEST_BOAT
+      1943: bipush        61
+      1945: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      1948: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      1951: dup
+      1952: ldc_w         #974                // String minecraft
+      1955: ldc_w         #1014               // String birch
+      1958: invokedynamic #1023,  0           // InvokeDynamic #5:get:()Ljava/util/function/Supplier;
+      1963: iconst_2
+      1964: iconst_1
+      1965: iconst_0
+      1966: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      1969: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      1972: putstatic     #417                // Field BIRCH_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      1975: new           #2                  // class ganymedes01/etfuturum/ModItems
+      1978: dup
+      1979: ldc_w         #1024               // String JUNGLE_BOAT
+      1982: bipush        62
+      1984: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      1987: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      1990: dup
+      1991: ldc_w         #974                // String minecraft
+      1994: ldc_w         #1026               // String jungle
+      1997: invokedynamic #1030,  0           // InvokeDynamic #6:get:()Ljava/util/function/Supplier;
+      2002: iconst_3
+      2003: iconst_0
+      2004: iconst_0
+      2005: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2008: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2011: putstatic     #419                // Field JUNGLE_BOAT:Lganymedes01/etfuturum/ModItems;
+      2014: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2017: dup
+      2018: ldc_w         #1031               // String JUNGLE_CHEST_BOAT
+      2021: bipush        63
+      2023: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2026: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2029: dup
+      2030: ldc_w         #974                // String minecraft
+      2033: ldc_w         #1026               // String jungle
+      2036: invokedynamic #1035,  0           // InvokeDynamic #7:get:()Ljava/util/function/Supplier;
+      2041: iconst_3
+      2042: iconst_1
+      2043: iconst_0
+      2044: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2047: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2050: putstatic     #421                // Field JUNGLE_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      2053: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2056: dup
+      2057: ldc_w         #1036               // String ACACIA_BOAT
+      2060: bipush        64
+      2062: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2065: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2068: dup
+      2069: ldc_w         #974                // String minecraft
+      2072: ldc_w         #1038               // String acacia
+      2075: invokedynamic #1042,  0           // InvokeDynamic #8:get:()Ljava/util/function/Supplier;
+      2080: iconst_4
+      2081: iconst_0
+      2082: iconst_0
+      2083: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2086: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2089: putstatic     #423                // Field ACACIA_BOAT:Lganymedes01/etfuturum/ModItems;
+      2092: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2095: dup
+      2096: ldc_w         #1043               // String ACACIA_CHEST_BOAT
+      2099: bipush        65
+      2101: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2104: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2107: dup
+      2108: ldc_w         #974                // String minecraft
+      2111: ldc_w         #1038               // String acacia
+      2114: invokedynamic #1047,  0           // InvokeDynamic #9:get:()Ljava/util/function/Supplier;
+      2119: iconst_4
+      2120: iconst_1
+      2121: iconst_0
+      2122: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2125: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2128: putstatic     #425                // Field ACACIA_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      2131: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2134: dup
+      2135: ldc_w         #1048               // String DARK_OAK_BOAT
+      2138: bipush        66
+      2140: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2143: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2146: dup
+      2147: ldc_w         #974                // String minecraft
+      2150: ldc_w         #1050               // String dark_oak
+      2153: invokedynamic #1054,  0           // InvokeDynamic #10:get:()Ljava/util/function/Supplier;
+      2158: iconst_5
+      2159: iconst_0
+      2160: iconst_0
+      2161: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2164: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2167: putstatic     #427                // Field DARK_OAK_BOAT:Lganymedes01/etfuturum/ModItems;
+      2170: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2173: dup
+      2174: ldc_w         #1055               // String DARK_OAK_CHEST_BOAT
+      2177: bipush        67
+      2179: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2182: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2185: dup
+      2186: ldc_w         #974                // String minecraft
+      2189: ldc_w         #1050               // String dark_oak
+      2192: invokedynamic #1059,  0           // InvokeDynamic #11:get:()Ljava/util/function/Supplier;
+      2197: iconst_5
+      2198: iconst_1
+      2199: iconst_0
+      2200: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2203: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2206: putstatic     #429                // Field DARK_OAK_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      2209: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2212: dup
+      2213: ldc_w         #1060               // String MANGROVE_OAK_BOAT
+      2216: bipush        68
+      2218: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2221: ifeq          2234
+      2224: getstatic     #1065               // Field ganymedes01/etfuturum/configuration/configs/ConfigExperiments.enableMangroveBlocks:Z
+      2227: ifeq          2234
+      2230: iconst_1
+      2231: goto          2235
+      2234: iconst_0
+      2235: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2238: dup
+      2239: ldc_w         #974                // String minecraft
+      2242: ldc_w         #1067               // String mangrove
+      2245: getstatic     #1070               // Field ganymedes01/etfuturum/ModBlocks.WOOD_PLANKS:Lganymedes01/etfuturum/ModBlocks;
+      2248: dup
+      2249: invokestatic  #1076               // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      2252: pop
+      2253: invokedynamic #1083,  0           // InvokeDynamic #12:get:(Lganymedes01/etfuturum/ModBlocks;)Ljava/util/function/Supplier;
+      2258: iconst_2
+      2259: iconst_0
+      2260: iconst_0
+      2261: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2264: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2267: putstatic     #431                // Field MANGROVE_OAK_BOAT:Lganymedes01/etfuturum/ModItems;
+      2270: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2273: dup
+      2274: ldc_w         #1084               // String MANGROVE_CHEST_BOAT
+      2277: bipush        69
+      2279: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2282: ifeq          2295
+      2285: getstatic     #1065               // Field ganymedes01/etfuturum/configuration/configs/ConfigExperiments.enableMangroveBlocks:Z
+      2288: ifeq          2295
+      2291: iconst_1
+      2292: goto          2296
+      2295: iconst_0
+      2296: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2299: dup
+      2300: ldc_w         #974                // String minecraft
+      2303: ldc_w         #1067               // String mangrove
+      2306: getstatic     #1070               // Field ganymedes01/etfuturum/ModBlocks.WOOD_PLANKS:Lganymedes01/etfuturum/ModBlocks;
+      2309: dup
+      2310: invokestatic  #1076               // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      2313: pop
+      2314: invokedynamic #1083,  0           // InvokeDynamic #12:get:(Lganymedes01/etfuturum/ModBlocks;)Ljava/util/function/Supplier;
+      2319: iconst_2
+      2320: iconst_1
+      2321: iconst_0
+      2322: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2325: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2328: putstatic     #433                // Field MANGROVE_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      2331: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2334: dup
+      2335: ldc_w         #1085               // String CHERRY_BOAT
+      2338: bipush        70
+      2340: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2343: ifeq          2356
+      2346: getstatic     #1088               // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableCherryBlocks:Z
+      2349: ifeq          2356
+      2352: iconst_1
+      2353: goto          2357
+      2356: iconst_0
+      2357: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2360: dup
+      2361: ldc_w         #974                // String minecraft
+      2364: ldc_w         #1090               // String cherry
+      2367: getstatic     #1070               // Field ganymedes01/etfuturum/ModBlocks.WOOD_PLANKS:Lganymedes01/etfuturum/ModBlocks;
+      2370: dup
+      2371: invokestatic  #1076               // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      2374: pop
+      2375: invokedynamic #1083,  0           // InvokeDynamic #12:get:(Lganymedes01/etfuturum/ModBlocks;)Ljava/util/function/Supplier;
+      2380: iconst_3
+      2381: iconst_0
+      2382: iconst_0
+      2383: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2386: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2389: putstatic     #435                // Field CHERRY_BOAT:Lganymedes01/etfuturum/ModItems;
+      2392: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2395: dup
+      2396: ldc_w         #1091               // String CHERRY_CHEST_BOAT
+      2399: bipush        71
+      2401: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2404: ifeq          2417
+      2407: getstatic     #1088               // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableCherryBlocks:Z
+      2410: ifeq          2417
+      2413: iconst_1
+      2414: goto          2418
+      2417: iconst_0
+      2418: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2421: dup
+      2422: ldc_w         #974                // String minecraft
+      2425: ldc_w         #1090               // String cherry
+      2428: getstatic     #1070               // Field ganymedes01/etfuturum/ModBlocks.WOOD_PLANKS:Lganymedes01/etfuturum/ModBlocks;
+      2431: dup
+      2432: invokestatic  #1076               // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      2435: pop
+      2436: invokedynamic #1083,  0           // InvokeDynamic #12:get:(Lganymedes01/etfuturum/ModBlocks;)Ljava/util/function/Supplier;
+      2441: iconst_3
+      2442: iconst_1
+      2443: iconst_0
+      2444: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2447: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2450: putstatic     #437                // Field CHERRY_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      2453: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2456: dup
+      2457: ldc_w         #1092               // String BAMBOO_RAFT
+      2460: bipush        72
+      2462: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2465: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2468: dup
+      2469: ldc_w         #974                // String minecraft
+      2472: ldc_w         #1094               // String bamboo
+      2475: getstatic     #1070               // Field ganymedes01/etfuturum/ModBlocks.WOOD_PLANKS:Lganymedes01/etfuturum/ModBlocks;
+      2478: dup
+      2479: invokestatic  #1076               // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      2482: pop
+      2483: invokedynamic #1083,  0           // InvokeDynamic #12:get:(Lganymedes01/etfuturum/ModBlocks;)Ljava/util/function/Supplier;
+      2488: iconst_4
+      2489: iconst_0
+      2490: iconst_1
+      2491: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2494: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2497: putstatic     #439                // Field BAMBOO_RAFT:Lganymedes01/etfuturum/ModItems;
+      2500: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2503: dup
+      2504: ldc_w         #1095               // String BAMBOO_CHEST_RAFT
+      2507: bipush        73
+      2509: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2512: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2515: dup
+      2516: ldc_w         #974                // String minecraft
+      2519: ldc_w         #1094               // String bamboo
+      2522: getstatic     #1070               // Field ganymedes01/etfuturum/ModBlocks.WOOD_PLANKS:Lganymedes01/etfuturum/ModBlocks;
+      2525: dup
+      2526: invokestatic  #1076               // Method java/util/Objects.requireNonNull:(Ljava/lang/Object;)Ljava/lang/Object;
+      2529: pop
+      2530: invokedynamic #1083,  0           // InvokeDynamic #12:get:(Lganymedes01/etfuturum/ModBlocks;)Ljava/util/function/Supplier;
+      2535: iconst_4
+      2536: iconst_1
+      2537: iconst_1
+      2538: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2541: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2544: putstatic     #441                // Field BAMBOO_CHEST_RAFT:Lganymedes01/etfuturum/ModItems;
+      2547: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2550: dup
+      2551: ldc_w         #1096               // String BOP_SACREDOAK_BOAT
+      2554: bipush        74
+      2556: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2559: ifeq          2575
+      2562: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      2565: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      2568: ifeq          2575
+      2571: iconst_1
+      2572: goto          2576
+      2575: iconst_0
+      2576: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2579: dup
+      2580: ldc_w         #1101               // String biomesoplenty
+      2583: ldc_w         #1103               // String sacredoak
+      2586: invokedynamic #1107,  0           // InvokeDynamic #13:get:()Ljava/util/function/Supplier;
+      2591: iconst_0
+      2592: iconst_0
+      2593: iconst_0
+      2594: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2597: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2600: putstatic     #443                // Field BOP_SACREDOAK_BOAT:Lganymedes01/etfuturum/ModItems;
+      2603: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2606: dup
+      2607: ldc_w         #1108               // String BOP_SACREDOAK_CHEST_BOAT
+      2610: bipush        75
+      2612: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2615: ifeq          2631
+      2618: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      2621: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      2624: ifeq          2631
+      2627: iconst_1
+      2628: goto          2632
+      2631: iconst_0
+      2632: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2635: dup
+      2636: ldc_w         #1101               // String biomesoplenty
+      2639: ldc_w         #1103               // String sacredoak
+      2642: invokedynamic #1112,  0           // InvokeDynamic #14:get:()Ljava/util/function/Supplier;
+      2647: iconst_0
+      2648: iconst_1
+      2649: iconst_0
+      2650: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2653: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2656: putstatic     #445                // Field BOP_SACREDOAK_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      2659: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2662: dup
+      2663: ldc_w         #1113               // String BOP_CHERRY_BOAT
+      2666: bipush        76
+      2668: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2671: ifeq          2687
+      2674: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      2677: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      2680: ifeq          2687
+      2683: iconst_1
+      2684: goto          2688
+      2687: iconst_0
+      2688: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2691: dup
+      2692: ldc_w         #1101               // String biomesoplenty
+      2695: ldc_w         #1090               // String cherry
+      2698: invokedynamic #1117,  0           // InvokeDynamic #15:get:()Ljava/util/function/Supplier;
+      2703: iconst_1
+      2704: iconst_0
+      2705: iconst_0
+      2706: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2709: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2712: putstatic     #447                // Field BOP_CHERRY_BOAT:Lganymedes01/etfuturum/ModItems;
+      2715: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2718: dup
+      2719: ldc_w         #1118               // String BOP_CHERRY_CHEST_BOAT
+      2722: bipush        77
+      2724: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2727: ifeq          2743
+      2730: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      2733: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      2736: ifeq          2743
+      2739: iconst_1
+      2740: goto          2744
+      2743: iconst_0
+      2744: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2747: dup
+      2748: ldc_w         #1101               // String biomesoplenty
+      2751: ldc_w         #1090               // String cherry
+      2754: invokedynamic #1122,  0           // InvokeDynamic #16:get:()Ljava/util/function/Supplier;
+      2759: iconst_1
+      2760: iconst_1
+      2761: iconst_0
+      2762: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2765: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2768: putstatic     #449                // Field BOP_CHERRY_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      2771: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2774: dup
+      2775: ldc_w         #1123               // String BOP_DARK_BOAT
+      2778: bipush        78
+      2780: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2783: ifeq          2799
+      2786: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      2789: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      2792: ifeq          2799
+      2795: iconst_1
+      2796: goto          2800
+      2799: iconst_0
+      2800: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2803: dup
+      2804: ldc_w         #1101               // String biomesoplenty
+      2807: ldc_w         #1125               // String dark
+      2810: invokedynamic #1129,  0           // InvokeDynamic #17:get:()Ljava/util/function/Supplier;
+      2815: iconst_2
+      2816: iconst_0
+      2817: iconst_0
+      2818: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2821: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2824: putstatic     #451                // Field BOP_DARK_BOAT:Lganymedes01/etfuturum/ModItems;
+      2827: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2830: dup
+      2831: ldc_w         #1130               // String BOP_DARK_CHEST_BOAT
+      2834: bipush        79
+      2836: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2839: ifeq          2855
+      2842: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      2845: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      2848: ifeq          2855
+      2851: iconst_1
+      2852: goto          2856
+      2855: iconst_0
+      2856: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2859: dup
+      2860: ldc_w         #1101               // String biomesoplenty
+      2863: ldc_w         #1125               // String dark
+      2866: invokedynamic #1134,  0           // InvokeDynamic #18:get:()Ljava/util/function/Supplier;
+      2871: iconst_2
+      2872: iconst_1
+      2873: iconst_0
+      2874: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2877: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2880: putstatic     #453                // Field BOP_DARK_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      2883: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2886: dup
+      2887: ldc_w         #1135               // String BOP_FIR_BOAT
+      2890: bipush        80
+      2892: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2895: ifeq          2911
+      2898: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      2901: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      2904: ifeq          2911
+      2907: iconst_1
+      2908: goto          2912
+      2911: iconst_0
+      2912: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2915: dup
+      2916: ldc_w         #1101               // String biomesoplenty
+      2919: ldc_w         #1137               // String fir
+      2922: invokedynamic #1141,  0           // InvokeDynamic #19:get:()Ljava/util/function/Supplier;
+      2927: iconst_3
+      2928: iconst_0
+      2929: iconst_0
+      2930: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2933: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2936: putstatic     #455                // Field BOP_FIR_BOAT:Lganymedes01/etfuturum/ModItems;
+      2939: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2942: dup
+      2943: ldc_w         #1142               // String BOP_FIR_CHEST_BOAT
+      2946: bipush        81
+      2948: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      2951: ifeq          2967
+      2954: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      2957: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      2960: ifeq          2967
+      2963: iconst_1
+      2964: goto          2968
+      2967: iconst_0
+      2968: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      2971: dup
+      2972: ldc_w         #1101               // String biomesoplenty
+      2975: ldc_w         #1137               // String fir
+      2978: invokedynamic #1146,  0           // InvokeDynamic #20:get:()Ljava/util/function/Supplier;
+      2983: iconst_3
+      2984: iconst_1
+      2985: iconst_0
+      2986: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      2989: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      2992: putstatic     #457                // Field BOP_FIR_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      2995: new           #2                  // class ganymedes01/etfuturum/ModItems
+      2998: dup
+      2999: ldc_w         #1147               // String BOP_ETHEREAL_BOAT
+      3002: bipush        82
+      3004: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3007: ifeq          3023
+      3010: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3013: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3016: ifeq          3023
+      3019: iconst_1
+      3020: goto          3024
+      3023: iconst_0
+      3024: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3027: dup
+      3028: ldc_w         #1101               // String biomesoplenty
+      3031: ldc_w         #1149               // String ethereal
+      3034: invokedynamic #1153,  0           // InvokeDynamic #21:get:()Ljava/util/function/Supplier;
+      3039: iconst_4
+      3040: iconst_0
+      3041: iconst_0
+      3042: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3045: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3048: putstatic     #459                // Field BOP_ETHEREAL_BOAT:Lganymedes01/etfuturum/ModItems;
+      3051: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3054: dup
+      3055: ldc_w         #1154               // String BOP_ETHEREAL_CHEST_BOAT
+      3058: bipush        83
+      3060: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3063: ifeq          3079
+      3066: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3069: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3072: ifeq          3079
+      3075: iconst_1
+      3076: goto          3080
+      3079: iconst_0
+      3080: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3083: dup
+      3084: ldc_w         #1101               // String biomesoplenty
+      3087: ldc_w         #1149               // String ethereal
+      3090: invokedynamic #1158,  0           // InvokeDynamic #22:get:()Ljava/util/function/Supplier;
+      3095: iconst_4
+      3096: iconst_1
+      3097: iconst_0
+      3098: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3101: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3104: putstatic     #461                // Field BOP_ETHEREAL_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      3107: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3110: dup
+      3111: ldc_w         #1159               // String BOP_MAGIC_BOAT
+      3114: bipush        84
+      3116: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3119: ifeq          3135
+      3122: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3125: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3128: ifeq          3135
+      3131: iconst_1
+      3132: goto          3136
+      3135: iconst_0
+      3136: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3139: dup
+      3140: ldc_w         #1101               // String biomesoplenty
+      3143: ldc_w         #1161               // String magic
+      3146: invokedynamic #1165,  0           // InvokeDynamic #23:get:()Ljava/util/function/Supplier;
+      3151: iconst_5
+      3152: iconst_0
+      3153: iconst_0
+      3154: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3157: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3160: putstatic     #463                // Field BOP_MAGIC_BOAT:Lganymedes01/etfuturum/ModItems;
+      3163: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3166: dup
+      3167: ldc_w         #1166               // String BOP_MAGIC_CHEST_BOAT
+      3170: bipush        85
+      3172: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3175: ifeq          3191
+      3178: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3181: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3184: ifeq          3191
+      3187: iconst_1
+      3188: goto          3192
+      3191: iconst_0
+      3192: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3195: dup
+      3196: ldc_w         #1101               // String biomesoplenty
+      3199: ldc_w         #1161               // String magic
+      3202: invokedynamic #1170,  0           // InvokeDynamic #24:get:()Ljava/util/function/Supplier;
+      3207: iconst_5
+      3208: iconst_1
+      3209: iconst_0
+      3210: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3213: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3216: putstatic     #465                // Field BOP_MAGIC_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      3219: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3222: dup
+      3223: ldc_w         #1171               // String BOP_MANGROVE_BOAT
+      3226: bipush        86
+      3228: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3231: ifeq          3247
+      3234: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3237: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3240: ifeq          3247
+      3243: iconst_1
+      3244: goto          3248
+      3247: iconst_0
+      3248: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3251: dup
+      3252: ldc_w         #1101               // String biomesoplenty
+      3255: ldc_w         #1067               // String mangrove
+      3258: invokedynamic #1175,  0           // InvokeDynamic #25:get:()Ljava/util/function/Supplier;
+      3263: bipush        6
+      3265: iconst_0
+      3266: iconst_0
+      3267: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3270: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3273: putstatic     #467                // Field BOP_MANGROVE_BOAT:Lganymedes01/etfuturum/ModItems;
+      3276: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3279: dup
+      3280: ldc_w         #1176               // String BOP_MANGROVE_CHEST_BOAT
+      3283: bipush        87
+      3285: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3288: ifeq          3304
+      3291: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3294: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3297: ifeq          3304
+      3300: iconst_1
+      3301: goto          3305
+      3304: iconst_0
+      3305: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3308: dup
+      3309: ldc_w         #1101               // String biomesoplenty
+      3312: ldc_w         #1067               // String mangrove
+      3315: invokedynamic #1180,  0           // InvokeDynamic #26:get:()Ljava/util/function/Supplier;
+      3320: bipush        6
+      3322: iconst_1
+      3323: iconst_0
+      3324: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3327: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3330: putstatic     #469                // Field BOP_MANGROVE_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      3333: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3336: dup
+      3337: ldc_w         #1181               // String BOP_PALM_BOAT
+      3340: bipush        88
+      3342: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3345: ifeq          3361
+      3348: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3351: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3354: ifeq          3361
+      3357: iconst_1
+      3358: goto          3362
+      3361: iconst_0
+      3362: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3365: dup
+      3366: ldc_w         #1101               // String biomesoplenty
+      3369: ldc_w         #1183               // String palm
+      3372: invokedynamic #1187,  0           // InvokeDynamic #27:get:()Ljava/util/function/Supplier;
+      3377: bipush        7
+      3379: iconst_0
+      3380: iconst_0
+      3381: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3384: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3387: putstatic     #471                // Field BOP_PALM_BOAT:Lganymedes01/etfuturum/ModItems;
+      3390: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3393: dup
+      3394: ldc_w         #1188               // String BOP_PALM_CHEST_BOAT
+      3397: bipush        89
+      3399: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3402: ifeq          3418
+      3405: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3408: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3411: ifeq          3418
+      3414: iconst_1
+      3415: goto          3419
+      3418: iconst_0
+      3419: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3422: dup
+      3423: ldc_w         #1101               // String biomesoplenty
+      3426: ldc_w         #1183               // String palm
+      3429: invokedynamic #1192,  0           // InvokeDynamic #28:get:()Ljava/util/function/Supplier;
+      3434: bipush        7
+      3436: iconst_1
+      3437: iconst_0
+      3438: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3441: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3444: putstatic     #473                // Field BOP_PALM_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      3447: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3450: dup
+      3451: ldc_w         #1193               // String BOP_REDWOOD_BOAT
+      3454: bipush        90
+      3456: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3459: ifeq          3475
+      3462: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3465: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3468: ifeq          3475
+      3471: iconst_1
+      3472: goto          3476
+      3475: iconst_0
+      3476: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3479: dup
+      3480: ldc_w         #1101               // String biomesoplenty
+      3483: ldc_w         #1195               // String redwood
+      3486: invokedynamic #1199,  0           // InvokeDynamic #29:get:()Ljava/util/function/Supplier;
+      3491: bipush        8
+      3493: iconst_0
+      3494: iconst_0
+      3495: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3498: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3501: putstatic     #475                // Field BOP_REDWOOD_BOAT:Lganymedes01/etfuturum/ModItems;
+      3504: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3507: dup
+      3508: ldc_w         #1200               // String BOP_REDWOOD_CHEST_BOAT
+      3511: bipush        91
+      3513: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3516: ifeq          3532
+      3519: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3522: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3525: ifeq          3532
+      3528: iconst_1
+      3529: goto          3533
+      3532: iconst_0
+      3533: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3536: dup
+      3537: ldc_w         #1101               // String biomesoplenty
+      3540: ldc_w         #1195               // String redwood
+      3543: invokedynamic #1204,  0           // InvokeDynamic #30:get:()Ljava/util/function/Supplier;
+      3548: bipush        8
+      3550: iconst_1
+      3551: iconst_0
+      3552: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3555: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3558: putstatic     #477                // Field BOP_REDWOOD_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      3561: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3564: dup
+      3565: ldc_w         #1205               // String BOP_WILLOW_BOAT
+      3568: bipush        92
+      3570: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3573: ifeq          3589
+      3576: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3579: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3582: ifeq          3589
+      3585: iconst_1
+      3586: goto          3590
+      3589: iconst_0
+      3590: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3593: dup
+      3594: ldc_w         #1101               // String biomesoplenty
+      3597: ldc_w         #1207               // String willow
+      3600: invokedynamic #1211,  0           // InvokeDynamic #31:get:()Ljava/util/function/Supplier;
+      3605: bipush        9
+      3607: iconst_0
+      3608: iconst_0
+      3609: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3612: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3615: putstatic     #479                // Field BOP_WILLOW_BOAT:Lganymedes01/etfuturum/ModItems;
+      3618: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3621: dup
+      3622: ldc_w         #1212               // String BOP_WILLOW_CHEST_BOAT
+      3625: bipush        93
+      3627: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3630: ifeq          3646
+      3633: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3636: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3639: ifeq          3646
+      3642: iconst_1
+      3643: goto          3647
+      3646: iconst_0
+      3647: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3650: dup
+      3651: ldc_w         #1101               // String biomesoplenty
+      3654: ldc_w         #1207               // String willow
+      3657: invokedynamic #1216,  0           // InvokeDynamic #32:get:()Ljava/util/function/Supplier;
+      3662: bipush        9
+      3664: iconst_1
+      3665: iconst_0
+      3666: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3669: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3672: putstatic     #481                // Field BOP_WILLOW_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      3675: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3678: dup
+      3679: ldc_w         #1217               // String BOP_BAMBOO_BOAT
+      3682: bipush        94
+      3684: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3687: ifeq          3703
+      3690: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3693: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3696: ifeq          3703
+      3699: iconst_1
+      3700: goto          3704
+      3703: iconst_0
+      3704: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3707: dup
+      3708: ldc_w         #1101               // String biomesoplenty
+      3711: ldc_w         #1094               // String bamboo
+      3714: invokedynamic #1221,  0           // InvokeDynamic #33:get:()Ljava/util/function/Supplier;
+      3719: bipush        10
+      3721: iconst_0
+      3722: iconst_1
+      3723: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3726: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3729: putstatic     #483                // Field BOP_BAMBOO_BOAT:Lganymedes01/etfuturum/ModItems;
+      3732: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3735: dup
+      3736: ldc_w         #1222               // String BOP_BAMBOO_CHEST_BOAT
+      3739: bipush        95
+      3741: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3744: ifeq          3760
+      3747: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3750: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3753: ifeq          3760
+      3756: iconst_1
+      3757: goto          3761
+      3760: iconst_0
+      3761: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3764: dup
+      3765: ldc_w         #1101               // String biomesoplenty
+      3768: ldc_w         #1094               // String bamboo
+      3771: invokedynamic #1226,  0           // InvokeDynamic #34:get:()Ljava/util/function/Supplier;
+      3776: bipush        10
+      3778: iconst_1
+      3779: iconst_1
+      3780: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3783: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3786: putstatic     #485                // Field BOP_BAMBOO_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      3789: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3792: dup
+      3793: ldc_w         #1227               // String BOP_PINE_BOAT
+      3796: bipush        96
+      3798: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3801: ifeq          3817
+      3804: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3807: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3810: ifeq          3817
+      3813: iconst_1
+      3814: goto          3818
+      3817: iconst_0
+      3818: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3821: dup
+      3822: ldc_w         #1101               // String biomesoplenty
+      3825: ldc_w         #1229               // String pine
+      3828: invokedynamic #1233,  0           // InvokeDynamic #35:get:()Ljava/util/function/Supplier;
+      3833: bipush        11
+      3835: iconst_0
+      3836: iconst_0
+      3837: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3840: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3843: putstatic     #487                // Field BOP_PINE_BOAT:Lganymedes01/etfuturum/ModItems;
+      3846: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3849: dup
+      3850: ldc_w         #1234               // String BOP_PINE_CHEST_BOAT
+      3853: bipush        97
+      3855: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3858: ifeq          3874
+      3861: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3864: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3867: ifeq          3874
+      3870: iconst_1
+      3871: goto          3875
+      3874: iconst_0
+      3875: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3878: dup
+      3879: ldc_w         #1101               // String biomesoplenty
+      3882: ldc_w         #1229               // String pine
+      3885: invokedynamic #1238,  0           // InvokeDynamic #36:get:()Ljava/util/function/Supplier;
+      3890: bipush        11
+      3892: iconst_1
+      3893: iconst_0
+      3894: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3897: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3900: putstatic     #489                // Field BOP_PINE_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      3903: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3906: dup
+      3907: ldc_w         #1239               // String BOP_HELLBARK_BOAT
+      3910: bipush        98
+      3912: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3915: ifeq          3931
+      3918: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3921: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3924: ifeq          3931
+      3927: iconst_1
+      3928: goto          3932
+      3931: iconst_0
+      3932: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3935: dup
+      3936: ldc_w         #1101               // String biomesoplenty
+      3939: ldc_w         #1241               // String hellbark
+      3942: invokedynamic #1245,  0           // InvokeDynamic #37:get:()Ljava/util/function/Supplier;
+      3947: bipush        12
+      3949: iconst_0
+      3950: iconst_0
+      3951: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      3954: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      3957: putstatic     #491                // Field BOP_HELLBARK_BOAT:Lganymedes01/etfuturum/ModItems;
+      3960: new           #2                  // class ganymedes01/etfuturum/ModItems
+      3963: dup
+      3964: ldc_w         #1246               // String BOP_HELLBARK_CHEST_BOAT
+      3967: bipush        99
+      3969: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      3972: ifeq          3988
+      3975: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      3978: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      3981: ifeq          3988
+      3984: iconst_1
+      3985: goto          3989
+      3988: iconst_0
+      3989: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      3992: dup
+      3993: ldc_w         #1101               // String biomesoplenty
+      3996: ldc_w         #1241               // String hellbark
+      3999: invokedynamic #1250,  0           // InvokeDynamic #38:get:()Ljava/util/function/Supplier;
+      4004: bipush        12
+      4006: iconst_1
+      4007: iconst_0
+      4008: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      4011: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4014: putstatic     #493                // Field BOP_HELLBARK_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      4017: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4020: dup
+      4021: ldc_w         #1251               // String BOP_JACARANDA_BOAT
+      4024: bipush        100
+      4026: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      4029: ifeq          4045
+      4032: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      4035: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      4038: ifeq          4045
+      4041: iconst_1
+      4042: goto          4046
+      4045: iconst_0
+      4046: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      4049: dup
+      4050: ldc_w         #1101               // String biomesoplenty
+      4053: ldc_w         #1253               // String jacaranda
+      4056: invokedynamic #1257,  0           // InvokeDynamic #39:get:()Ljava/util/function/Supplier;
+      4061: bipush        13
+      4063: iconst_0
+      4064: iconst_0
+      4065: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      4068: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4071: putstatic     #495                // Field BOP_JACARANDA_BOAT:Lganymedes01/etfuturum/ModItems;
+      4074: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4077: dup
+      4078: ldc_w         #1258               // String BOP_JACARANDA_CHEST_BOAT
+      4081: bipush        101
+      4083: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      4086: ifeq          4102
+      4089: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      4092: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      4095: ifeq          4102
+      4098: iconst_1
+      4099: goto          4103
+      4102: iconst_0
+      4103: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      4106: dup
+      4107: ldc_w         #1101               // String biomesoplenty
+      4110: ldc_w         #1253               // String jacaranda
+      4113: invokedynamic #1262,  0           // InvokeDynamic #40:get:()Ljava/util/function/Supplier;
+      4118: bipush        13
+      4120: iconst_1
+      4121: iconst_0
+      4122: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      4125: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4128: putstatic     #497                // Field BOP_JACARANDA_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      4131: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4134: dup
+      4135: ldc_w         #1263               // String BOP_MAHOGANY_BOAT
+      4138: bipush        102
+      4140: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      4143: ifeq          4159
+      4146: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      4149: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      4152: ifeq          4159
+      4155: iconst_1
+      4156: goto          4160
+      4159: iconst_0
+      4160: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      4163: dup
+      4164: ldc_w         #1101               // String biomesoplenty
+      4167: ldc_w         #1265               // String mahogany
+      4170: invokedynamic #1269,  0           // InvokeDynamic #41:get:()Ljava/util/function/Supplier;
+      4175: bipush        14
+      4177: iconst_0
+      4178: iconst_0
+      4179: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      4182: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4185: putstatic     #499                // Field BOP_MAHOGANY_BOAT:Lganymedes01/etfuturum/ModItems;
+      4188: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4191: dup
+      4192: ldc_w         #1270               // String BOP_MAHOGANY_CHEST_BOAT
+      4195: bipush        103
+      4197: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      4200: ifeq          4216
+      4203: getstatic     #1099               // Field ganymedes01/etfuturum/compat/ModsList.BIOMES_O_PLENTY:Lganymedes01/etfuturum/compat/ModsList;
+      4206: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      4209: ifeq          4216
+      4212: iconst_1
+      4213: goto          4217
+      4216: iconst_0
+      4217: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      4220: dup
+      4221: ldc_w         #1101               // String biomesoplenty
+      4224: ldc_w         #1265               // String mahogany
+      4227: invokedynamic #1274,  0           // InvokeDynamic #42:get:()Ljava/util/function/Supplier;
+      4232: bipush        14
+      4234: iconst_1
+      4235: iconst_0
+      4236: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      4239: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4242: putstatic     #501                // Field BOP_MAHOGANY_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      4245: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4248: dup
+      4249: ldc_w         #1275               // String WITCHERY_ROWAN_BOAT
+      4252: bipush        104
+      4254: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      4257: ifeq          4273
+      4260: getstatic     #1278               // Field ganymedes01/etfuturum/compat/ModsList.WITCHERY:Lganymedes01/etfuturum/compat/ModsList;
+      4263: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      4266: ifeq          4273
+      4269: iconst_1
+      4270: goto          4274
+      4273: iconst_0
+      4274: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      4277: dup
+      4278: ldc           #225                // String witchery
+      4280: ldc_w         #1280               // String rowan
+      4283: invokedynamic #1284,  0           // InvokeDynamic #43:get:()Ljava/util/function/Supplier;
+      4288: iconst_0
+      4289: iconst_0
+      4290: iconst_0
+      4291: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      4294: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4297: putstatic     #503                // Field WITCHERY_ROWAN_BOAT:Lganymedes01/etfuturum/ModItems;
+      4300: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4303: dup
+      4304: ldc_w         #1285               // String WITCHERY_ROWAN_CHEST_BOAT
+      4307: bipush        105
+      4309: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      4312: ifeq          4328
+      4315: getstatic     #1278               // Field ganymedes01/etfuturum/compat/ModsList.WITCHERY:Lganymedes01/etfuturum/compat/ModsList;
+      4318: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      4321: ifeq          4328
+      4324: iconst_1
+      4325: goto          4329
+      4328: iconst_0
+      4329: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      4332: dup
+      4333: ldc           #225                // String witchery
+      4335: ldc_w         #1280               // String rowan
+      4338: invokedynamic #1289,  0           // InvokeDynamic #44:get:()Ljava/util/function/Supplier;
+      4343: iconst_0
+      4344: iconst_1
+      4345: iconst_0
+      4346: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      4349: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4352: putstatic     #505                // Field WITCHERY_ROWAN_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      4355: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4358: dup
+      4359: ldc_w         #1290               // String WITCHERY_ALDER_BOAT
+      4362: bipush        106
+      4364: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      4367: ifeq          4383
+      4370: getstatic     #1278               // Field ganymedes01/etfuturum/compat/ModsList.WITCHERY:Lganymedes01/etfuturum/compat/ModsList;
+      4373: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      4376: ifeq          4383
+      4379: iconst_1
+      4380: goto          4384
+      4383: iconst_0
+      4384: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      4387: dup
+      4388: ldc           #225                // String witchery
+      4390: ldc_w         #1292               // String alder
+      4393: invokedynamic #1296,  0           // InvokeDynamic #45:get:()Ljava/util/function/Supplier;
+      4398: iconst_1
+      4399: iconst_0
+      4400: iconst_0
+      4401: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      4404: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4407: putstatic     #507                // Field WITCHERY_ALDER_BOAT:Lganymedes01/etfuturum/ModItems;
+      4410: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4413: dup
+      4414: ldc_w         #1297               // String WITCHERY_ALDER_CHEST_BOAT
+      4417: bipush        107
+      4419: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      4422: ifeq          4438
+      4425: getstatic     #1278               // Field ganymedes01/etfuturum/compat/ModsList.WITCHERY:Lganymedes01/etfuturum/compat/ModsList;
+      4428: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      4431: ifeq          4438
+      4434: iconst_1
+      4435: goto          4439
+      4438: iconst_0
+      4439: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      4442: dup
+      4443: ldc           #225                // String witchery
+      4445: ldc_w         #1292               // String alder
+      4448: invokedynamic #1301,  0           // InvokeDynamic #46:get:()Ljava/util/function/Supplier;
+      4453: iconst_1
+      4454: iconst_1
+      4455: iconst_0
+      4456: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      4459: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4462: putstatic     #509                // Field WITCHERY_ALDER_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      4465: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4468: dup
+      4469: ldc_w         #1302               // String WITCHERY_HAWTHORN_BOAT
+      4472: bipush        108
+      4474: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      4477: ifeq          4493
+      4480: getstatic     #1278               // Field ganymedes01/etfuturum/compat/ModsList.WITCHERY:Lganymedes01/etfuturum/compat/ModsList;
+      4483: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      4486: ifeq          4493
+      4489: iconst_1
+      4490: goto          4494
+      4493: iconst_0
+      4494: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      4497: dup
+      4498: ldc           #225                // String witchery
+      4500: ldc_w         #1304               // String hawthorn
+      4503: invokedynamic #1308,  0           // InvokeDynamic #47:get:()Ljava/util/function/Supplier;
+      4508: iconst_2
+      4509: iconst_0
+      4510: iconst_0
+      4511: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      4514: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4517: putstatic     #511                // Field WITCHERY_HAWTHORN_BOAT:Lganymedes01/etfuturum/ModItems;
+      4520: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4523: dup
+      4524: ldc_w         #1309               // String WITCHERY_HAWTHORN_CHEST_BOAT
+      4527: bipush        109
+      4529: getstatic     #967                // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableNewBoats:Z
+      4532: ifeq          4548
+      4535: getstatic     #1278               // Field ganymedes01/etfuturum/compat/ModsList.WITCHERY:Lganymedes01/etfuturum/compat/ModsList;
+      4538: invokevirtual #923                // Method ganymedes01/etfuturum/compat/ModsList.isLoaded:()Z
+      4541: ifeq          4548
+      4544: iconst_1
+      4545: goto          4549
+      4548: iconst_0
+      4549: new           #972                // class ganymedes01/etfuturum/items/ItemNewBoat
+      4552: dup
+      4553: ldc           #225                // String witchery
+      4555: ldc_w         #1304               // String hawthorn
+      4558: invokedynamic #1313,  0           // InvokeDynamic #48:get:()Ljava/util/function/Supplier;
+      4563: iconst_2
+      4564: iconst_1
+      4565: iconst_0
+      4566: invokespecial #994                // Method ganymedes01/etfuturum/items/ItemNewBoat."<init>":(Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;IZZ)V
+      4569: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4572: putstatic     #513                // Field WITCHERY_HAWTHORN_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      4575: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4578: dup
+      4579: ldc_w         #1314               // String ITEM_SIGN_SPRUCE
+      4582: bipush        110
+      4584: getstatic     #1317               // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableVanillaSigns:Z
+      4587: new           #1319               // class ganymedes01/etfuturum/items/ItemWoodSign
+      4590: dup
+      4591: getstatic     #1322               // Field ganymedes01/etfuturum/ModBlocks.SIGN_SPRUCE:Lganymedes01/etfuturum/ModBlocks;
+      4594: invokevirtual #841                // Method ganymedes01/etfuturum/ModBlocks.get:()Lnet/minecraft/block/Block;
+      4597: checkcast     #1324               // class ganymedes01/etfuturum/blocks/BlockWoodSign
+      4600: invokespecial #1327               // Method ganymedes01/etfuturum/items/ItemWoodSign."<init>":(Lganymedes01/etfuturum/blocks/BlockWoodSign;)V
+      4603: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4606: putstatic     #515                // Field ITEM_SIGN_SPRUCE:Lganymedes01/etfuturum/ModItems;
+      4609: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4612: dup
+      4613: ldc_w         #1328               // String ITEM_SIGN_BIRCH
+      4616: bipush        111
+      4618: getstatic     #1317               // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableVanillaSigns:Z
+      4621: new           #1319               // class ganymedes01/etfuturum/items/ItemWoodSign
+      4624: dup
+      4625: getstatic     #1331               // Field ganymedes01/etfuturum/ModBlocks.SIGN_BIRCH:Lganymedes01/etfuturum/ModBlocks;
+      4628: invokevirtual #841                // Method ganymedes01/etfuturum/ModBlocks.get:()Lnet/minecraft/block/Block;
+      4631: checkcast     #1324               // class ganymedes01/etfuturum/blocks/BlockWoodSign
+      4634: invokespecial #1327               // Method ganymedes01/etfuturum/items/ItemWoodSign."<init>":(Lganymedes01/etfuturum/blocks/BlockWoodSign;)V
+      4637: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4640: putstatic     #517                // Field ITEM_SIGN_BIRCH:Lganymedes01/etfuturum/ModItems;
+      4643: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4646: dup
+      4647: ldc_w         #1332               // String ITEM_SIGN_JUNGLE
+      4650: bipush        112
+      4652: getstatic     #1317               // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableVanillaSigns:Z
+      4655: new           #1319               // class ganymedes01/etfuturum/items/ItemWoodSign
+      4658: dup
+      4659: getstatic     #1335               // Field ganymedes01/etfuturum/ModBlocks.SIGN_JUNGLE:Lganymedes01/etfuturum/ModBlocks;
+      4662: invokevirtual #841                // Method ganymedes01/etfuturum/ModBlocks.get:()Lnet/minecraft/block/Block;
+      4665: checkcast     #1324               // class ganymedes01/etfuturum/blocks/BlockWoodSign
+      4668: invokespecial #1327               // Method ganymedes01/etfuturum/items/ItemWoodSign."<init>":(Lganymedes01/etfuturum/blocks/BlockWoodSign;)V
+      4671: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4674: putstatic     #519                // Field ITEM_SIGN_JUNGLE:Lganymedes01/etfuturum/ModItems;
+      4677: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4680: dup
+      4681: ldc_w         #1336               // String ITEM_SIGN_ACACIA
+      4684: bipush        113
+      4686: getstatic     #1317               // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableVanillaSigns:Z
+      4689: new           #1319               // class ganymedes01/etfuturum/items/ItemWoodSign
+      4692: dup
+      4693: getstatic     #1339               // Field ganymedes01/etfuturum/ModBlocks.SIGN_ACACIA:Lganymedes01/etfuturum/ModBlocks;
+      4696: invokevirtual #841                // Method ganymedes01/etfuturum/ModBlocks.get:()Lnet/minecraft/block/Block;
+      4699: checkcast     #1324               // class ganymedes01/etfuturum/blocks/BlockWoodSign
+      4702: invokespecial #1327               // Method ganymedes01/etfuturum/items/ItemWoodSign."<init>":(Lganymedes01/etfuturum/blocks/BlockWoodSign;)V
+      4705: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4708: putstatic     #521                // Field ITEM_SIGN_ACACIA:Lganymedes01/etfuturum/ModItems;
+      4711: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4714: dup
+      4715: ldc_w         #1340               // String ITEM_SIGN_DARK_OAK
+      4718: bipush        114
+      4720: getstatic     #1317               // Field ganymedes01/etfuturum/configuration/configs/ConfigBlocksItems.enableVanillaSigns:Z
+      4723: new           #1319               // class ganymedes01/etfuturum/items/ItemWoodSign
+      4726: dup
+      4727: getstatic     #1343               // Field ganymedes01/etfuturum/ModBlocks.SIGN_DARK_OAK:Lganymedes01/etfuturum/ModBlocks;
+      4730: invokevirtual #841                // Method ganymedes01/etfuturum/ModBlocks.get:()Lnet/minecraft/block/Block;
+      4733: checkcast     #1324               // class ganymedes01/etfuturum/blocks/BlockWoodSign
+      4736: invokespecial #1327               // Method ganymedes01/etfuturum/items/ItemWoodSign."<init>":(Lganymedes01/etfuturum/blocks/BlockWoodSign;)V
+      4739: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4742: putstatic     #523                // Field ITEM_SIGN_DARK_OAK:Lganymedes01/etfuturum/ModItems;
+      4745: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4748: dup
+      4749: ldc_w         #1344               // String MODDED_RAW_ORE
+      4752: bipush        115
+      4754: invokestatic  #1349               // Method ganymedes01/etfuturum/core/utils/Utils.enableModdedRawOres:()Z
+      4757: new           #1351               // class ganymedes01/etfuturum/items/rawore/modded/ItemGeneralModdedRawOre
+      4760: dup
+      4761: bipush        14
+      4763: anewarray     #184                // class java/lang/String
+      4766: dup
+      4767: iconst_0
+      4768: ldc_w         #1353               // String raw_aluminum
+      4771: aastore
+      4772: dup
+      4773: iconst_1
+      4774: ldc_w         #1355               // String raw_tin
+      4777: aastore
+      4778: dup
+      4779: iconst_2
+      4780: ldc_w         #1357               // String raw_silver
+      4783: aastore
+      4784: dup
+      4785: iconst_3
+      4786: ldc_w         #1359               // String raw_lead
+      4789: aastore
+      4790: dup
+      4791: iconst_4
+      4792: ldc_w         #1361               // String raw_nickel
+      4795: aastore
+      4796: dup
+      4797: iconst_5
+      4798: ldc_w         #1363               // String raw_platinum
+      4801: aastore
+      4802: dup
+      4803: bipush        6
+      4805: ldc_w         #1365               // String raw_mythril
+      4808: aastore
+      4809: dup
+      4810: bipush        7
+      4812: ldc_w         #1367               // String raw_uranium
+      4815: aastore
+      4816: dup
+      4817: bipush        8
+      4819: ldc_w         #1369               // String raw_thorium
+      4822: aastore
+      4823: dup
+      4824: bipush        9
+      4826: ldc_w         #1371               // String raw_tungsten
+      4829: aastore
+      4830: dup
+      4831: bipush        10
+      4833: ldc_w         #1373               // String raw_titanium
+      4836: aastore
+      4837: dup
+      4838: bipush        11
+      4840: ldc_w         #1375               // String raw_zinc
+      4843: aastore
+      4844: dup
+      4845: bipush        12
+      4847: ldc_w         #1377               // String raw_magnesium
+      4850: aastore
+      4851: dup
+      4852: bipush        13
+      4854: ldc_w         #1379               // String raw_boron
+      4857: aastore
+      4858: invokespecial #1380               // Method ganymedes01/etfuturum/items/rawore/modded/ItemGeneralModdedRawOre."<init>":([Ljava/lang/String;)V
+      4861: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4864: putstatic     #525                // Field MODDED_RAW_ORE:Lganymedes01/etfuturum/ModItems;
+      4867: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4870: dup
+      4871: ldc_w         #1381               // String RAW_ADAMANTIUM
+      4874: bipush        116
+      4876: getstatic     #1384               // Field ganymedes01/etfuturum/compat/ModsList.SIMPLEORES:Lganymedes01/etfuturum/compat/ModsList;
+      4879: invokestatic  #1387               // Method ganymedes01/etfuturum/core/utils/Utils.enableModdedRawOres:(Lganymedes01/etfuturum/compat/ModsList;)Z
+      4882: new           #1389               // class ganymedes01/etfuturum/items/rawore/modded/BaseRawOre
+      4885: dup
+      4886: ldc_w         #1391               // String simpleores
+      4889: ldc_w         #1393               // String adamantium
+      4892: invokespecial #1396               // Method ganymedes01/etfuturum/items/rawore/modded/BaseRawOre."<init>":(Ljava/lang/String;Ljava/lang/String;)V
+      4895: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4898: putstatic     #527                // Field RAW_ADAMANTIUM:Lganymedes01/etfuturum/ModItems;
+      4901: new           #2                  // class ganymedes01/etfuturum/ModItems
+      4904: dup
+      4905: ldc_w         #1397               // String DEBUGGING_TOOL
+      4908: bipush        117
+      4910: getstatic     #1402               // Field ganymedes01/etfuturum/lib/Reference.DEV_ENVIRONMENT:Z
+      4913: new           #1404               // class ganymedes01/etfuturum/items/DebugTestItem
+      4916: dup
+      4917: invokespecial #1405               // Method ganymedes01/etfuturum/items/DebugTestItem."<init>":()V
+      4920: invokespecial #550                // Method "<init>":(Ljava/lang/String;IZLnet/minecraft/item/Item;)V
+      4923: putstatic     #529                // Field DEBUGGING_TOOL:Lganymedes01/etfuturum/ModItems;
+      4926: invokestatic  #1407               // Method $values:()[Lganymedes01/etfuturum/ModItems;
+      4929: putstatic     #156                // Field $VALUES:[Lganymedes01/etfuturum/ModItems;
+      4932: bipush        8
+      4934: anewarray     #2                  // class ganymedes01/etfuturum/ModItems
+      4937: dup
+      4938: iconst_0
+      4939: getstatic     #409                // Field OAK_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      4942: aastore
+      4943: dup
+      4944: iconst_1
+      4945: getstatic     #413                // Field SPRUCE_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      4948: aastore
+      4949: dup
+      4950: iconst_2
+      4951: getstatic     #417                // Field BIRCH_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      4954: aastore
+      4955: dup
+      4956: iconst_3
+      4957: getstatic     #421                // Field JUNGLE_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      4960: aastore
+      4961: dup
+      4962: iconst_4
+      4963: getstatic     #425                // Field ACACIA_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      4966: aastore
+      4967: dup
+      4968: iconst_5
+      4969: getstatic     #429                // Field DARK_OAK_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      4972: aastore
+      4973: dup
+      4974: bipush        6
+      4976: getstatic     #437                // Field CHERRY_CHEST_BOAT:Lganymedes01/etfuturum/ModItems;
+      4979: aastore
+      4980: dup
+      4981: bipush        7
+      4983: getstatic     #441                // Field BAMBOO_CHEST_RAFT:Lganymedes01/etfuturum/ModItems;
+      4986: aastore
+      4987: putstatic     #1409               // Field CHEST_BOATS:[Lganymedes01/etfuturum/ModItems;
+      4990: bipush        8
+      4992: anewarray     #2                  // class ganymedes01/etfuturum/ModItems
+      4995: dup
+      4996: iconst_0
+      4997: getstatic     #407                // Field OAK_BOAT:Lganymedes01/etfuturum/ModItems;
+      5000: aastore
+      5001: dup
+      5002: iconst_1
+      5003: getstatic     #411                // Field SPRUCE_BOAT:Lganymedes01/etfuturum/ModItems;
+      5006: aastore
+      5007: dup
+      5008: iconst_2
+      5009: getstatic     #415                // Field BIRCH_BOAT:Lganymedes01/etfuturum/ModItems;
+      5012: aastore
+      5013: dup
+      5014: iconst_3
+      5015: getstatic     #419                // Field JUNGLE_BOAT:Lganymedes01/etfuturum/ModItems;
+      5018: aastore
+      5019: dup
+      5020: iconst_4
+      5021: getstatic     #423                // Field ACACIA_BOAT:Lganymedes01/etfuturum/ModItems;
+      5024: aastore
+      5025: dup
+      5026: iconst_5
+      5027: getstatic     #427                // Field DARK_OAK_BOAT:Lganymedes01/etfuturum/ModItems;
+      5030: aastore
+      5031: dup
+      5032: bipush        6
+      5034: getstatic     #435                // Field CHERRY_BOAT:Lganymedes01/etfuturum/ModItems;
+      5037: aastore
+      5038: dup
+      5039: bipush        7
+      5041: getstatic     #439                // Field BAMBOO_RAFT:Lganymedes01/etfuturum/ModItems;
+      5044: aastore
+      5045: putstatic     #1411               // Field BOATS:[Lganymedes01/etfuturum/ModItems;
+      5048: iconst_5
+      5049: anewarray     #2                  // class ganymedes01/etfuturum/ModItems
+      5052: dup
+      5053: iconst_0
+      5054: getstatic     #515                // Field ITEM_SIGN_SPRUCE:Lganymedes01/etfuturum/ModItems;
+      5057: aastore
+      5058: dup
+      5059: iconst_1
+      5060: getstatic     #517                // Field ITEM_SIGN_BIRCH:Lganymedes01/etfuturum/ModItems;
+      5063: aastore
+      5064: dup
+      5065: iconst_2
+      5066: getstatic     #519                // Field ITEM_SIGN_JUNGLE:Lganymedes01/etfuturum/ModItems;
+      5069: aastore
+      5070: dup
+      5071: iconst_3
+      5072: getstatic     #521                // Field ITEM_SIGN_ACACIA:Lganymedes01/etfuturum/ModItems;
+      5075: aastore
+      5076: dup
+      5077: iconst_4
+      5078: getstatic     #523                // Field ITEM_SIGN_DARK_OAK:Lganymedes01/etfuturum/ModItems;
+      5081: aastore
+      5082: putstatic     #1413               // Field OLD_SIGN_ITEMS:[Lganymedes01/etfuturum/ModItems;
+      5085: getstatic     #369                // Field SWEET_BERRIES:Lganymedes01/etfuturum/ModItems;
+      5088: invokevirtual #179                // Method get:()Lnet/minecraft/item/Item;
+      5091: putstatic     #1415               // Field sweet_berries:Lnet/minecraft/item/Item;
+      5094: invokestatic  #1417               // Method values:()[Lganymedes01/etfuturum/ModItems;
+      5097: putstatic     #172                // Field VALUES:[Lganymedes01/etfuturum/ModItems;
+      5100: return
+}

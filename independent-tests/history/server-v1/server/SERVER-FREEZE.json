@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "version": "server-v1-abi1",
+  "official_commit": "7690eb782e8ca3d652a628c8ef74018722f64b0e",
+  "adapter_abi": 1,
+  "server_cases": 80,
+  "unsupported_client_cases": 7,
+  "cases_total": 87,
+  "game_status": "NOT_EXECUTED_AT_FREEZE",
+  "build_receipt": "Parent reported build-03: 6 Java sources compiled and SRG-reobfuscated successfully; no API errors. Independent author did not read build source or logs.",
+  "files_relative_to_server": {
+    "ADAPTER-ABI.md": "3974497165d3b9b818f967cf30f6a1a1779a364151fc1b9e34f83a6aaad3a402",
+    "README.md": "d0095cb2a8e142c626d279165551b35772f7779b2f395ce5cbfa0cd14eec6b61",
+    "SOURCE-BOUNDARIES.md": "b3b79e7c3da240dcd8320e7c6a72213141b29eb7a0bb94fbd31e1bc9ee91ed1f",
+    "build-with-classpath.sh": "55abcdfbf5fdc48540dd06c3b24b11033a017132ab7f8747ea55c39a69316be0",
+    "src/main/java/ia/independent/server/BackendAdapter.java": "df13b2d8e85d675fca2894f8f1b1736f35d03fd27023182ad5321403bd5bd69c",
+    "src/main/java/ia/independent/server/IndependentAircraftTests.java": "a3550f4a17cb2181852a6b35634667e9da1917550e29b91a19c7450e13a5946c",
+    "src/main/java/ia/independent/server/Json.java": "d44691d5e7c875ae144bcee1c6b088ae247b7e00b8ec3526a1f83dad130b8b0f",
+    "src/main/java/ia/independent/server/SuiteRunner.java": "0cd255e941ea01b40b5e67eadbd3bdd1aeeaf7f39f4849d24303493917f53756",
+    "src/main/java/ia/independent/server/TestPlayer.java": "c426ee8b9647c6bcef08a87f897d72d6c4df155a6f14d84d9a9573d9bc6770b5",
+    "src/main/java/ia/independent/server/TestWorldProvider.java": "87563689fb68cdb46822741837172cef63d04a9ca3460c3ae14218d4c5925d51",
+    "src/main/resources/mcmod.info": "4dd155d70fbecb1f683800cecfd2272aec01cf386a2ebd5613ccf654026be030"
+  },
+  "shared_files_relative_to_output": {
+    "MEMORY.md": "23f70ef28e65106d07fef3820e653907b6077c158e00eb3ceaadff2dad0fd8f7",
+    "CHANGELOG.md": "c62bc969e509e04f7c9eb04d909d1d0e27a3ad01c241a5f7703e16623849b859",
+    "read-log.json": "60fc012686769d9b5e100b2baa8fe426b9a6e681ab52a8a88b4c2751655406cd",
+    "cases.json": "d11c129958e7fb4c3ed5e52f82d9bbc8267cf31a8a813523e85f7af6f7dd21cf"
+  }
+}

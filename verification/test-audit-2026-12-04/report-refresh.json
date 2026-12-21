@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-04",
+  "updated_at_utc": "2026-12-04T03:03:46.413627+00:00",
+  "stage": "independent-contract-awaiting-observations",
+  "target": "GTNH 2.9.1 / Minecraft 1.7.10",
+  "full_build": "passed",
+  "build_log": "build-pass53.log",
+  "artifact": "build/libs/immersive-aircraft-gtnh-0.1.2-dev.jar",
+  "artifact_sha256": "73f0e14b6d98f4850af915fe67ce44b37e3910b27dd45a1df34a1bf87ac87873",
+  "java8_bytecode": true,
+  "offline_tests": {
+    "passed": 16,
+    "failed_or_skipped": 0
+  },
+  "dedicated_server": {
+    "passed": true,
+    "checks": 508,
+    "report": "server-checks.json",
+    "artifact_matches": true,
+    "server_stopped": true,
+    "exit_code": 0,
+    "fake_players_only": true,
+    "network_clients_tested": false,
+    "port": 25581,
+    "active_processors": 2
+  },
+  "current_source_built": true,
+  "current_source_server_verified": true,
+  "runtime_resource_references": 79,
+  "official_resource_comparison": {
+    "identical": 77,
+    "different": 0,
+    "missing": 0
+  },
+  "legacy_resource_comparison": {
+    "identical": 46,
+    "different": 20,
+    "missing": 0
+  },
+  "client_started": false,
+  "visual_validated": false,
+  "parity_complete": false,
+  "published": false,
+  "pushed": false,
+  "parity_tracker": "../docs/development/PARITY.md",
+  "client_feedback": {
+    "reported": "Biplane accelerates on boarding; controls, dismount and GUI unavailable",
+    "reproduced_in_graphical_client": false,
+    "status": "all seven aircraft candidate awaiting client retest"
+  },
+  "test_quality_audit": {
+    "date": "2026-12-04",
+    "report": "../docs/development/TEST-AUDIT-2026-12-04.md",
+    "mutation_result": "test-audit-2026-12-04/mutation-result.json",
+    "missing_client_events_mutant_survived": true,
+    "backend_results_scope": "server logic fixtures; not player input/GUI acceptance"
+  },
+  "independent_tests": {
+    "role": "official_only_tests",
+    "inputs": "../independent-tests/inputs.lock.json",
+    "status": "v1 frozen; no target game observations",
+    "contract": "../independent-tests/contract/CONTRACT.md",
+    "memory": "../independent-tests/MEMORY.md",
+    "freeze": "../independent-tests/freeze-v1.json",
+    "validator_selftests_passed": 20,
+    "game_runs": 0
+  },
+  "client_acceptance": "not-established",
+  "aircraft_control_matrix": "aircraft-control-matrix.json"
+}

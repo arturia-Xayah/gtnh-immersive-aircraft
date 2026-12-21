@@ -1,0 +1,21 @@
+{
+  "status": "completed",
+  "started_at": "2026-12-04T06:38:42.703692+00:00",
+  "tested_jar_sha256": "73f0e14b6d98f4850af915fe67ce44b37e3910b27dd45a1df34a1bf87ac87873",
+  "test_mod_sha256": "02243721122acd50c5a81b2c1b69fa4931ae3509c08b08cd61b16eedc70192d6",
+  "active_processor_count": 2,
+  "command": "ia_independent run all",
+  "graphical_client": false,
+  "server_stopped": true,
+  "pid": 28360,
+  "server_exit_code": 0,
+  "runtime_mods_restored": true,
+  "suite_state": "complete",
+  "case_counts": {
+    "PASS": 73,
+    "UNSUPPORTED": 14
+  },
+  "elapsed_natural_server_ticks": 1819,
+  "completed_without_failures": true,
+  "finished_at": "2026-12-04T06:42:37.536269+00:00"
+}

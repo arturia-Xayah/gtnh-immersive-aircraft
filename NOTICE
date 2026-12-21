@@ -1,0 +1,56 @@
+Immersive Aircraft GTNH — development port for Minecraft 1.7.10 / GTNH 2.9.1
+
+Original Immersive Aircraft: Luke100000 / conczin and contributors.
+https://github.com/Luke100000/ImmersiveAircraft
+Pinned commit 7690eb782e8ca3d652a628c8ef74018722f64b0e (1.21.1 branch).
+
+Immersive Aircraft Legacy: Vendetta1871 / CelestialD and contributors.
+https://github.com/Vendetta1871/ImmersiveAircraft-1.12.2
+Pinned commit 55d34fa36c7031b5105e55565d79836bd220015e (1.12.2 branch).
+
+The port began from the Legacy source/resource snapshot. Both snapshots retain
+upstream LICENSE files declaring GPL version 3. This port retains that license.
+The snapshots are references, not a claim that all their functionality is active.
+Source and asset origins are recorded in upstream/manifest.json and
+verification/resource-audit.json. No upstream license or attribution is removed.
+
+The OBJ parser under immersive_aircraft.util.obj is derived from Sean R. Owens'
+oObjLoader. Original notices remain in those files. Its author states public-domain
+release with alternative GPL/LGPL/Apache/BSD/Unlicense permission:
+https://github.com/seanrowens/oObjLoader
+The README and upstream file headers were checked on 2026-12-02.
+
+Dyeable vehicle logic in the Legacy snapshot credits Cibernet; that attribution
+is preserved here. Additional model, sound and localization contributions are
+covered by the pinned upstream repository notices, which are preserved here.
+A per-contributor asset authorship audit is not complete; publication is not authorized.
+
+Runtime integrations use Minecraft Forge, UniMixins, and GTNH's Et Futurum APIs.
+Their binaries, Minecraft assets and Et Futurum banner textures are not bundled
+into this mod. Banner layers resolve the installed resource pack at runtime;
+tipped arrows are created through the installed Et Futurum API.
+
+Port changes made on 2026-12-02 include 1.7 inventory/registration/render adapters,
+server-authoritative flight input, independent passenger seats, network validation,
+Mixin selectors and model conversion fixes. These are modifications to the upstream
+work and must not be represented as official upstream releases.
+
+Permanent vehicle health, repair, crash/drop policies and health-heart rendering
+are adapted from the pinned official VehicleEntity, InventoryVehicleEntity and
+OverlayRenderer. The six repair_*.ogg files and textures/gui/icons.png are copied
+unchanged from that official snapshot; translation additions retain its text.
+
+Further official-snapshot ports on 2026-12-02 include all 77 PNG/OGG/BBModel
+assets, all 27 recipe definitions, seven aircraft definitions, eleven upgrades,
+translated language resources, HUD indicators, animation expressions and model
+traversal, flight/lift/drag/buoyancy equations, configurable weapon/fuel rules,
+statistics, dye crafting, additional hitboxes and named/equipped aircraft items.
+Java records, modern registry/data-component APIs, renderer APIs and loader hooks
+are implemented through native Forge 1.7 equivalents. The expression evaluator is
+a new arithmetic implementation; mXparser code/binaries are not bundled.
+Dyeable-vehicle color calculations credit Cibernet (preserved from Legacy).
+
+Pinned official README contributor credits:
+Favouriteless (datapack support and exploding vehicle configuration);
+stohun (reworked entity textures); 김작업 (reworked icon textures);
+the Immersive Collection Crowdin translation contributors.

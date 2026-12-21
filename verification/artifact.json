@@ -1,0 +1,66 @@
+{
+  "artifact": "build/libs/immersive-aircraft-gtnh-0.1.3-dev.jar",
+  "sha256": "3f90495af8fcd30737cbe85a693254fbb3a1aaa4a57e61e69290363dafab4d75",
+  "classes": 237,
+  "class_major_versions": [
+    52
+  ],
+  "java8_bytecode": true,
+  "required_entries": {
+    "META-INF/LICENSE": true,
+    "META-INF/NOTICE": true,
+    "mixins.immersive_aircraft.json": true,
+    "mixins.immersive_aircraft.refmap.json": true
+  },
+  "offline_tests": [
+    {
+      "name": "immersive_aircraft.backport.ControlLatchTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "immersive_aircraft.backport.DismountGestureTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "immersive_aircraft.backport.InventoryTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "immersive_aircraft.backport.VectorTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "immersive_aircraft.backport.WatcherTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "immersive_aircraft.resources.ModelTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "immersive_aircraft.resources.OfficialContentTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    }
+  ]
+}

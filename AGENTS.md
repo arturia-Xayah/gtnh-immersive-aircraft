@@ -1,0 +1,4 @@
+# Immersive Aircraft GTNH
+Read docs/development/WINDOWS.md for setup. In the gtnh-dev workspace also read ../../AGENTS.md and ../../knowledge/INDEX.md. This is an independent GPL-3.0 port targeting GTNH 2.9.1 / Minecraft 1.7.10. Do not copy code into HN. Upstream reference snapshots are immutable; edit src/ only. Do not launch a graphical Minecraft client. Limit builds/backend tests to 2 processors. Never describe copied source or successful compilation as complete gameplay parity. Record missing features in docs/development/PARITY.md. Do not publish without instruction.
+
+用户于2026-12-04要求：修补生产功能的角色只能查看独立 subagent 的测试结果，不能读取其测试过程、步骤、断言或源码。实现依据使用官方源码、目标 API 和生产代码；不要搜索 independent-tests/server、contract、history 或 .inputs 中的测试内容。可以将冻结套件作为黑盒编译/运行并计算不展示内容的完整性哈希；只改主角色拥有的 binding 接入，不能修改独立测试预期。独立测试作者仍不得读取移植实现。此前接入时有过源码阅读，不应声称从未看过。

@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-13",
+  "last_verified_build_at_utc": "2026-12-04T07:21:06.865523+00:00",
+  "stage": "static-review-unbuilt",
+  "evidence_scope": "Build and test results below apply only to the previous 0.1.3-dev artifact. The current working tree has not been built or tested.",
+  "target": "GTNH 2.9.1 / Minecraft 1.7.10",
+  "full_build": "passed",
+  "build_log": "seat-change/build-04.log",
+  "artifact": "build/libs/immersive-aircraft-gtnh-0.1.3-dev.jar",
+  "artifact_sha256": "3f90495af8fcd30737cbe85a693254fbb3a1aaa4a57e61e69290363dafab4d75",
+  "java8_bytecode": true,
+  "offline_tests": {
+    "passed": 16,
+    "failed_or_skipped": 0
+  },
+  "dedicated_server": {
+    "passed": true,
+    "checks": 80,
+    "report": "seat-change/run-03/results.json",
+    "artifact_matches": true,
+    "unsupported_server": 0,
+    "unsupported_client": 7,
+    "server_stopped": true,
+    "exit_code": 0,
+    "fake_players_only": true,
+    "network_clients_tested": false,
+    "port": 25581,
+    "active_processors": 2
+  },
+  "current_source_built": false,
+  "current_source_server_verified": false,
+  "runtime_resource_references": 79,
+  "official_resource_comparison": {
+    "identical": 77,
+    "different": 0,
+    "missing": 0
+  },
+  "legacy_resource_comparison": {
+    "identical": 46,
+    "different": 20,
+    "missing": 0
+  },
+  "client_started": false,
+  "visual_validated": false,
+  "parity_complete": false,
+  "published": false,
+  "pushed": false,
+  "parity_tracker": "../docs/development/PARITY.md",
+  "client_feedback": {
+    "reported": "Biplane accelerates on boarding; controls, dismount and GUI unavailable",
+    "reproduced_in_graphical_client": false,
+    "status": "0.1.3-dev includes seat change; original client blocker awaits real client retest"
+  },
+  "test_quality_audit": {
+    "date": "2026-12-04",
+    "report": "../docs/development/TEST-AUDIT-2026-12-04.md",
+    "mutation_result": "test-audit-2026-12-04/mutation-result.json",
+    "missing_client_events_mutant_survived": true,
+    "backend_results_scope": "server logic fixtures; not player input/GUI acceptance"
+  },
+  "independent_tests": {
+    "role": "official_only_tests",
+    "inputs": "../independent-tests/inputs.lock.json",
+    "status": "Seat change implemented; all 80 server cases pass; 7 client-only cases unsupported",
+    "contract": "../independent-tests/contract/CONTRACT.md",
+    "memory": "../independent-tests/MEMORY.md",
+    "freeze": "../independent-tests/freeze-v1.json",
+    "validator_selftests_passed": 20,
+    "game_runs": 5,
+    "server_suite": "../independent-tests/server/README.md",
+    "server_freeze": "../independent-tests/server/SERVER-FREEZE.json",
+    "server_freeze_sha256": "83c6cdac54ae1c9fadef48d1ea4f9248837e8d3e2f56cc63a2ea5e17d89f2611",
+    "backend": {
+      "report": "seat-change/run-03/results.json",
+      "supervisor": "seat-change/run-03/supervisor.json",
+      "pass": 80,
+      "fail": 0,
+      "error": 0,
+      "unsupported_seat_ingress": 0,
+      "unsupported_client": 7,
+      "natural_ticks": 1916,
+      "server_stopped": true,
+      "exit_code": 0,
+      "player_artifact_matches": true
+    },
+    "first_fixture_failure": "independent-backend/run-01/interpretation.json",
+    "mutation_sensitivity": {
+      "report": "independent-backend/control-mutation.json",
+      "detected": true,
+      "new_failure_cases": 19,
+      "same_test_jar": true
+    },
+    "frozen_test_integrity": "seat-change/frozen-test-integrity.json"
+  },
+  "client_acceptance": "not-established",
+  "aircraft_control_matrix": "aircraft-control-matrix.json",
+  "seat_change": {
+    "implementation": "../docs/development/SEAT-CHANGE-2026-12-04.md",
+    "all_seven_cases_passed": true,
+    "shortcut_graphically_verified": false
+  }
+}

@@ -1,0 +1,25 @@
+test_accepts_physical_left_turn (test_verify_trace.ValidatorTests) ... ok
+test_cli_unknown_case_and_schema (test_verify_trace.ValidatorTests) ... ok
+test_game_needs_capture_boundaries (test_verify_trace.ValidatorTests) ... ok
+test_game_requires_provenance (test_verify_trace.ValidatorTests) ... ok
+test_input_axis_root_cannot_be_used (test_verify_trace.ValidatorTests) ... ok
+test_literal_rider_dictionary (test_verify_trace.ValidatorTests) ... ok
+test_missing_asserted_observation (test_verify_trace.ValidatorTests) ... ok
+test_rejects_case_change (test_verify_trace.ValidatorTests) ... ok
+test_rejects_duplicate_ticks (test_verify_trace.ValidatorTests) ... ok
+test_rejects_missing_baseline (test_verify_trace.ValidatorTests) ... ok
+test_rejects_missing_ticks (test_verify_trace.ValidatorTests) ... ok
+test_rejects_nan (test_verify_trace.ValidatorTests) ... ok
+test_rejects_no_motion_despite_axis_echo (test_verify_trace.ValidatorTests) ... ok
+test_rejects_wrong_action (test_verify_trace.ValidatorTests) ... ok
+test_rejects_wrong_direction (test_verify_trace.ValidatorTests) ... ok
+test_rejects_wrong_initial_state (test_verify_trace.ValidatorTests) ... ok
+test_rejects_wrong_model (test_verify_trace.ValidatorTests) ... ok
+test_requires_physical_vectors (test_verify_trace.ValidatorTests) ... ok
+test_spec_citations_and_coverage (test_verify_trace.ValidatorTests) ... ok
+test_wrong_schema (test_verify_trace.ValidatorTests) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.070s
+
+OK

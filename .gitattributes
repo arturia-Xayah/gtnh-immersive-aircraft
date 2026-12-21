@@ -1,0 +1,9 @@
+* text=auto eol=lf
+gradlew.bat text eol=crlf
+*.jar binary
+*.png binary
+*.ogg binary
+# Preserve upstream, frozen suite and resource hashes across platforms.
+upstream/** -text
+independent-tests/** -text
+src/main/resources/** -text

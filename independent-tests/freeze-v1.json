@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "date": "2026-12-04",
+  "author_role": "official_only_tests",
+  "context": "fork_turns=none; official source plus native target API only",
+  "case_sha256": "d11c129958e7fb4c3ed5e52f82d9bbc8267cf31a8a813523e85f7af6f7dd21cf",
+  "manifest_sha256": "e18a2579a07b229a7341890a44ff3be6ce7daa3f451d5bfa023f7f11a1e08dd3",
+  "source_read_entries_checked": 211,
+  "validator_selftests": 20,
+  "game_runs": 0,
+  "game_status": "NOT_EXECUTED",
+  "runtime_dependency_transformations_reviewed": false
+}

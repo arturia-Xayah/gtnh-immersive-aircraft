@@ -1,0 +1,17 @@
+{
+  "build_log": "independent-backend-build-04.log",
+  "test_mod_sha256": "02243721122acd50c5a81b2c1b69fa4931ae3509c08b08cd61b16eedc70192d6",
+  "sources": {
+    "independent-tests/server/src/main/resources/mcmod.info": "4dd155d70fbecb1f683800cecfd2272aec01cf386a2ebd5613ccf654026be030",
+    "independent-tests/server/src/main/java/ia/independent/server/BackendAdapter.java": "df13b2d8e85d675fca2894f8f1b1736f35d03fd27023182ad5321403bd5bd69c",
+    "independent-tests/server/src/main/java/ia/independent/server/TestWorldProvider.java": "87563689fb68cdb46822741837172cef63d04a9ca3460c3ae14218d4c5925d51",
+    "independent-tests/server/src/main/java/ia/independent/server/Json.java": "d44691d5e7c875ae144bcee1c6b088ae247b7e00b8ec3526a1f83dad130b8b0f",
+    "independent-tests/server/src/main/java/ia/independent/server/IndependentAircraftTests.java": "13261441e9cf65480cb75120143d06cedd25aa5a278cb553ed54fb88291f553e",
+    "independent-tests/server/src/main/java/ia/independent/server/TestPlayer.java": "a9a7983ba83cdc60f4ac70bdfcfa4f5a7f33c213f383d2cadec05fe13bd76246",
+    "independent-tests/server/src/main/java/ia/independent/server/SuiteRunner.java": "4b5bdeec4d5de73705e1d3bd1a830e3906bab30d3fb3db0429d1878e641da05c",
+    "independent-tests/binding/src/main/java/ia/binding/GtnhPortAdapter.java": "be07fe18813cbec515b15e5358f987813fef2f1f4275df8678da9cd02724872a"
+  },
+  "class_major_versions": [
+    52
+  ]
+}

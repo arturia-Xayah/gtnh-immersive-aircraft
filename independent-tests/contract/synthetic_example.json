@@ -1,0 +1,522 @@
+{
+  "schema": 1,
+  "case_id": "biplane.control_left",
+  "model": "biplane",
+  "case_sha256": "6ddcc54e05eca128f9143e960ca0b927ba4a22abd55e00b6f7a27a8a4f59d0c7",
+  "evidence": "synthetic",
+  "runs": {
+    "test": {
+      "fixture": {
+        "world": "empty_overworld",
+        "seed": 17,
+        "weather": "clear",
+        "windClearWeather": 0,
+        "windRainWeather": 0,
+        "windThunderWeather": 0,
+        "collisionDamage": false,
+        "mouse_control": false,
+        "controller": "absent",
+        "window_active": true,
+        "screen": null,
+        "health": 1.0,
+        "position": [
+          0,
+          256,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "player_food": 20,
+        "fuel": "sufficient",
+        "upgrades": [],
+        "tick_semantics": "sample t immediately BEFORE actions at t; advance one simulation tick then sample t+1",
+        "latency_ticks": 0,
+        "riders": {
+          "p1": 0
+        },
+        "on_ground": false,
+        "entity_age": 100,
+        "engine_ready": true,
+        "fuelConsumption": 0
+      },
+      "actions": [
+        {
+          "tick": 0,
+          "action": "hold_keys",
+          "player": "p1",
+          "keys": [
+            "left"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "tick": 0,
+          "position": [
+            0,
+            256,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "yaw": 0,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 1,
+          "position": [
+            0,
+            256,
+            0.01
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": -1,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 2,
+          "position": [
+            0,
+            256,
+            0.02
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": -2,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 3,
+          "position": [
+            0,
+            256,
+            0.03
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": -3,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 4,
+          "position": [
+            0,
+            256,
+            0.04
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": -4,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 5,
+          "position": [
+            0,
+            256,
+            0.05
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": -5,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 6,
+          "position": [
+            0,
+            256,
+            0.06
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": -6,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 7,
+          "position": [
+            0,
+            256,
+            0.07
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": -7,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 8,
+          "position": [
+            0,
+            256,
+            0.08
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": -8,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 9,
+          "position": [
+            0,
+            256,
+            0.09
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": -9,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 10,
+          "position": [
+            0,
+            256,
+            0.1
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": -10,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        }
+      ]
+    },
+    "baseline": {
+      "fixture": {
+        "world": "empty_overworld",
+        "seed": 17,
+        "weather": "clear",
+        "windClearWeather": 0,
+        "windRainWeather": 0,
+        "windThunderWeather": 0,
+        "collisionDamage": false,
+        "mouse_control": false,
+        "controller": "absent",
+        "window_active": true,
+        "screen": null,
+        "health": 1.0,
+        "position": [
+          0,
+          256,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "pitch": 0,
+        "player_food": 20,
+        "fuel": "sufficient",
+        "upgrades": [],
+        "tick_semantics": "sample t immediately BEFORE actions at t; advance one simulation tick then sample t+1",
+        "latency_ticks": 0,
+        "riders": {
+          "p1": 0
+        },
+        "on_ground": false,
+        "entity_age": 100,
+        "engine_ready": true,
+        "fuelConsumption": 0
+      },
+      "actions": [],
+      "samples": [
+        {
+          "tick": 0,
+          "position": [
+            0,
+            256,
+            0
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "yaw": 0,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 1,
+          "position": [
+            0,
+            256,
+            0.01
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": 0,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 2,
+          "position": [
+            0,
+            256,
+            0.02
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": 0,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 3,
+          "position": [
+            0,
+            256,
+            0.03
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": 0,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 4,
+          "position": [
+            0,
+            256,
+            0.04
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": 0,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 5,
+          "position": [
+            0,
+            256,
+            0.05
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": 0,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 6,
+          "position": [
+            0,
+            256,
+            0.06
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": 0,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 7,
+          "position": [
+            0,
+            256,
+            0.07
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": 0,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 8,
+          "position": [
+            0,
+            256,
+            0.08
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": 0,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 9,
+          "position": [
+            0,
+            256,
+            0.09
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": 0,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        },
+        {
+          "tick": 10,
+          "position": [
+            0,
+            256,
+            0.1
+          ],
+          "velocity": [
+            0,
+            0,
+            0.01
+          ],
+          "yaw": 0,
+          "pitch": 0,
+          "health": 1.0,
+          "riders": {
+            "p1": 0
+          }
+        }
+      ]
+    }
+  }
+}

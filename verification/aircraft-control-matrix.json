@@ -1,0 +1,90 @@
+{
+  "artifact_sha256": "73f0e14b6d98f4850af915fe67ce44b37e3910b27dd45a1df34a1bf87ac87873",
+  "scope": "FML embedded channels and FakePlayer server containers; no graphical/network client",
+  "profiles": [
+    {
+      "aircraft": "AirshipEntity",
+      "mode": "creative",
+      "passed": true,
+      "checks": 27
+    },
+    {
+      "aircraft": "AirshipEntity",
+      "mode": "survival",
+      "passed": true,
+      "checks": 27
+    },
+    {
+      "aircraft": "CargoAirshipEntity",
+      "mode": "creative",
+      "passed": true,
+      "checks": 27
+    },
+    {
+      "aircraft": "CargoAirshipEntity",
+      "mode": "survival",
+      "passed": true,
+      "checks": 27
+    },
+    {
+      "aircraft": "BiplaneEntity",
+      "mode": "creative",
+      "passed": true,
+      "checks": 23
+    },
+    {
+      "aircraft": "BiplaneEntity",
+      "mode": "survival",
+      "passed": true,
+      "checks": 23
+    },
+    {
+      "aircraft": "GyrodyneEntity",
+      "mode": "creative",
+      "passed": true,
+      "checks": 28
+    },
+    {
+      "aircraft": "GyrodyneEntity",
+      "mode": "survival",
+      "passed": true,
+      "checks": 28
+    },
+    {
+      "aircraft": "QuadrocopterEntity",
+      "mode": "creative",
+      "passed": true,
+      "checks": 24
+    },
+    {
+      "aircraft": "QuadrocopterEntity",
+      "mode": "survival",
+      "passed": true,
+      "checks": 24
+    },
+    {
+      "aircraft": "WarshipEntity",
+      "mode": "creative",
+      "passed": true,
+      "checks": 37
+    },
+    {
+      "aircraft": "WarshipEntity",
+      "mode": "survival",
+      "passed": true,
+      "checks": 37
+    },
+    {
+      "aircraft": "BambooHopperEntity",
+      "mode": "creative",
+      "passed": true,
+      "checks": 33
+    },
+    {
+      "aircraft": "BambooHopperEntity",
+      "mode": "survival",
+      "passed": true,
+      "checks": 33
+    }
+  ]
+}

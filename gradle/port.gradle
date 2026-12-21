@@ -1,0 +1,25 @@
+version = providers.gradleProperty('modVersion').get()
+ext.modVersion = version
+tasks.withType(JavaCompile).configureEach {
+ options.encoding = 'UTF-8'
+ options.compilerArgs += ['-Xmaxerrs', '2000']
+}
+repositories.all { repo ->
+ if (repo instanceof org.gradle.api.artifacts.repositories.MavenArtifactRepository) {
+  if (repo.url.host in ['maven.minecraftforge.net', 'files.minecraftforge.net']) repo.url = uri('https://maven.cleanroommc.com/')
+  if (repo.url.host == 'libraries.minecraft.net') repo.url = uri('https://bmclapi2.bangbang93.com/maven/')
+ }
+}
+dependencies {
+ compileOnly('io.github.legacymoddingmc:unimixins:0.3.1:dev') { transitive = false }
+ testImplementation('junit:junit:4.13.2')
+}
+
+['compileJava', 'compileTestJava', 'compileInjectedTagsJava'].each { name -> tasks.named(name, JavaCompile) { options.release = 8 } }
+
+// Keep the licenses and provenance with every development artifact.
+tasks.named('jar', Jar) {
+ from(project.files('LICENSE', 'NOTICE')) { into('META-INF') }
+}
+
+if (project.hasProperty('independentBackend')) apply from: 'gradle/independent-backend.gradle'

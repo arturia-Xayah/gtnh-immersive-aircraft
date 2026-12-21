@@ -1,0 +1,6 @@
+{
+  "classification": "cancelled before suite execution",
+  "reason": "Correct internal mod version to generated build version before final artifact validation",
+  "behavior_verdict": "NOT_EXECUTED",
+  "not_a_test_failure": true
+}

@@ -1,0 +1,9 @@
+# v1.1 后台夹具修订记录
+
+外部事实回执来自主对话，独立角色未读取生产源码、旧测试或原始运行报告：冻结v1首轮完整运行并退出0；4个ERROR为TestPlayer构造调用FoodStats缺失方法；随后76个FAIL全部为aircraft spawn rejected；7个客户端UNSUPPORTED；共88自然tick。原始JSON/日志由主对话原样保留，本修订不覆盖、不重新解释为通过。
+
+原生原因已独立核对：FoodStats.setFoodLevel为CLIENT-only，NBT持久化方法可用于服务端；World.spawnEntityInWorld会拒绝未加载区块，ChunkProviderServer只对persistent ticket区块移除卸载请求。一次装载49格缺少会话票据，不能保证其后仍loaded。
+
+只修改：TestPlayer食物准备；Mod票据回调；Runner的有限49格NORMAL票据持有/核验/释放、夹具异常分类与会话缺失场景NOT_RUN记录。BackendAdapter ABI1未变；没有改飞机forceSpawn、控制器、运动断言、窗口、阈值、预期座位、物品数或NBT标记。首次源码完整保存在output/archive/server-v1-abi1/，原server冻结SHA为c3fa4da0500479ec0b57c77f999baacafadc9e4a2219368d3f15487310bed4d6。
+
+构建回执：主对话build-04确认v1.1当前6个Java文件编译及SRG重混淆成功，编译输入与隔离src逐字节一致。新冻结时尚未收到v1.1运行结果。首轮不是有效的行为通过/失败覆盖；新轮必须另存原始结果。以上只是夹具修订，不按未知移植实现调整任何期望。

@@ -1,0 +1,31 @@
+{
+  "passed": false,
+  "failure": "java.lang.NullPointerException: Cannot invoke \"net.minecraft.network.NetHandlerPlayServer.func_147359_a(net.minecraft.network.Packet)\" because \"this.field_71135_a\" is null",
+  "checks": [
+    "all 27 Legacy recipes registered",
+    "AirshipEntity inventory/NBT round trip",
+    "AirshipEntity DataWatcher types",
+    "AirshipEntity empty inventory tick",
+    "BiplaneEntity inventory/NBT round trip",
+    "BiplaneEntity DataWatcher types",
+    "BiplaneEntity empty inventory tick",
+    "CargoAirshipEntity inventory/NBT round trip",
+    "CargoAirshipEntity DataWatcher types",
+    "CargoAirshipEntity empty inventory tick",
+    "GyrodyneEntity inventory/NBT round trip",
+    "GyrodyneEntity DataWatcher types",
+    "GyrodyneEntity empty inventory tick",
+    "QuadrocopterEntity inventory/NBT round trip",
+    "QuadrocopterEntity DataWatcher types",
+    "QuadrocopterEntity empty inventory tick",
+    "WarshipEntity inventory/NBT round trip",
+    "WarshipEntity DataWatcher types",
+    "WarshipEntity empty inventory tick",
+    "BambooHopperEntity inventory/NBT round trip",
+    "BambooHopperEntity DataWatcher types",
+    "BambooHopperEntity empty inventory tick",
+    "aircraft spawn"
+  ],
+  "graphical_client_started": false,
+  "scope": "GTNH 2.9.1 dedicated-server command; fake players, not networked clients"
+}

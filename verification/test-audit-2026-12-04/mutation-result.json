@@ -1,0 +1,15 @@
+{
+  "baseline_sha256": "73f0e14b6d98f4850af915fe67ce44b37e3910b27dd45a1df34a1bf87ac87873",
+  "mutant_sha256": "af02af6aff074323b861766df832a65384f7b89e14be60f4a034ea6f4e6a50af",
+  "removed": "immersive_aircraft/client/ClientEvents.class",
+  "purpose": "Does the unchanged backend suite reject missing client input/event code?",
+  "graphical_client_started": false,
+  "client_failure": "Static: ClientProxy.preInit constructs the removed class",
+  "backend_exit_code": 0,
+  "backend_passed": true,
+  "backend_assertions": 508,
+  "server_stopped": true,
+  "mutant_survived": true,
+  "runtime_restored": true,
+  "baseline_unchanged": true
+}

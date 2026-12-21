@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "checked_references": 79,
+  "missing": [],
+  "scope": "Literal runtime paths, all registered item icons, BBModel textures and sounds.json entries; not visual validation"
+}
