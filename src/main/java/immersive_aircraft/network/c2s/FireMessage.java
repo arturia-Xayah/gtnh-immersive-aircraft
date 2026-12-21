@@ -9,6 +9,13 @@ import immersive_aircraft.entity.InventoryVehicleEntity;
 
 public class FireMessage extends Message {
 
+    private SeatContext context;
+
+    public FireMessage from(immersive_aircraft.entity.VehicleEntity vehicle, net.minecraft.entity.Entity operator) {
+        context = new SeatContext(vehicle, operator);
+        return this;
+    }
+
     private int slot;
     private int index;
     public Vec3d direction;
@@ -34,6 +41,7 @@ public class FireMessage extends Message {
         slot = b.readInt();
         index = b.readInt();
         direction = new Vec3d(b.readFloat(), b.readFloat(), b.readFloat());
+        context = SeatContext.read(b);
     }
 
     @Override
@@ -43,18 +51,20 @@ public class FireMessage extends Message {
         b.writeFloat((float) direction.x);
         b.writeFloat((float) direction.y);
         b.writeFloat((float) direction.z);
+        if (context != null) context.write(b);
     }
 
     @Override
     public void receive(EntityPlayer e) {
+        if (context != null && !context.matches(e)) return;
         // the direction comes straight from the client
         double length = direction.length();
         if (!Double.isFinite(length) || length < 1.0e-4) {
             return;
         }
-        if (immersive_aircraft.entity.VehicleEntity.rootVehicle(e) instanceof InventoryVehicleEntity) {
-            ((InventoryVehicleEntity) immersive_aircraft.entity.VehicleEntity.rootVehicle(e))
-                .fireWeapon(e, slot, index, direction.scale(1.0 / length));
+        net.minecraft.entity.Entity root = immersive_aircraft.entity.VehicleEntity.rootVehicle(e);
+        if (root instanceof InventoryVehicleEntity && ((InventoryVehicleEntity) root).isPassenger(e)) {
+            ((InventoryVehicleEntity) root).fireWeapon(e, slot, index, direction.scale(1.0 / length));
         }
     }
 }

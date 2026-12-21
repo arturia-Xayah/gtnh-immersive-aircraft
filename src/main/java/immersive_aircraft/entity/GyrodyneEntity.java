@@ -165,16 +165,14 @@ public class GyrodyneEntity extends Rotorcraft {
                 if (getControllingPassenger() instanceof EntityPlayerMP) {
                     EntityPlayerMP player = (EntityPlayerMP) getControllingPassenger();
                     player.addChatMessage(new ChatComponentTranslation("immersive_aircraft.gyrodyne_target_reached"));
-                    if (onGround) {
-                        setVelocity(getVelocity().add(0, 0.25f, 0));
-                    }
                 }
+                if (onGround) setVelocity(getVelocity().add(0, 0.25f, 0));
             }
         }
 
         // up and down
         float power = getEnginePower() * properties.getVerticalSpeed() * pressingInterpolatedY.getSmooth();
-        setVelocity(getVelocity().add(getTopDirection().scale(power)));
+        accelerate(getTopDirection(), power);
 
         // get direction
         Vec3d direction = getDirection();
@@ -191,7 +189,7 @@ public class GyrodyneEntity extends Rotorcraft {
         }
 
         // accelerate
-        setVelocity(getVelocity().add(direction.scale(thrust)));
+        accelerate(direction, thrust);
     }
 
     @Override

@@ -69,8 +69,8 @@ public abstract class VehicleEntity extends Entity {
         .createKey(VehicleEntity.class, DataSerializers.BOOLEAN);
 
     protected int interpolationSteps;
-    private int biplaneRotationSteps;
-    private float biplanePitchRate;
+    private int rotationIncrements;
+    private float pitchRate;
 
     protected double x;
     protected double y;
@@ -325,7 +325,7 @@ public abstract class VehicleEntity extends Entity {
         if (isDead || entity.isDead) return;
         // The rider's own collision scan calls us too. Vanilla only excludes direct mounts,
         // but here the player rides a SeatEntity behind the aircraft's centre.
-        if (this instanceof BiplaneEntity && rootVehicle(entity) == this) return;
+        if (rootVehicle(entity) == this) return;
         if (entity instanceof AircraftEntity) {
             if (entity.boundingBox.minY < boundingBox.maxY) {
                 super.applyEntityCollision(entity);
@@ -349,18 +349,16 @@ public abstract class VehicleEntity extends Entity {
     @Override
     public void setPositionAndRotation2(double x, double y, double z, float yaw, float pitch,
         int posRotationIncrements) {
-        if (isLocalBiplanePilot()) return;
+        if (isLocalPilot()) return;
         this.x = x;
         this.y = y;
         this.z = z;
         // Leave two ticks of headroom for uneven delivery of the normal three-tick updates.
-        this.interpolationSteps = this instanceof BiplaneEntity ? Math.max(5, Math.min(10, posRotationIncrements)) : 10;
-        if (this instanceof BiplaneEntity) {
-            // 1.7 sends the current render angles back into this method on position-only
-            // packets. Do not let those echoes cancel or restart an unfinished turn.
-            if (biplaneRotationSteps > 0 && yaw == getYaw() && pitch == getPitch()) return;
-            biplaneRotationSteps = interpolationSteps;
-        }
+        this.interpolationSteps = Math.max(5, Math.min(10, posRotationIncrements));
+        // 1.7 sends the current render angles back into this method on position-only
+        // packets. Do not let those echoes cancel or restart an unfinished turn.
+        if (rotationIncrements > 0 && yaw == getYaw() && pitch == getPitch()) return;
+        rotationIncrements = interpolationSteps;
         clientYaw = yaw;
         clientPitch = pitch;
     }
@@ -425,7 +423,7 @@ public abstract class VehicleEntity extends Entity {
                 0.02,
                 0);
         }
-        boolean localPilot = isLocalBiplanePilot();
+        boolean localPilot = isLocalPilot();
         if (worldObj.isRemote && !localPilot) {
             onGround = dataManager.get(GROUNDED);
             movementX = dataManager.get(INPUT_X);
@@ -435,7 +433,6 @@ public abstract class VehicleEntity extends Entity {
         } else if (!localPilot && !hasPilotControl()) {
             resetPilotControls();
         }
-        if (!(this instanceof BiplaneEntity)) updateAxes();
 
         // wobble
         if (getDamageWobbleTicks() > 0) {
@@ -466,7 +463,7 @@ public abstract class VehicleEntity extends Entity {
                 dataManager.set(INPUT_Z, movementZ);
             }
         }
-        if (this instanceof BiplaneEntity && !localPilot && worldObj.isRemote) updateAxes();
+        if (!localPilot && worldObj.isRemote) updateAxes();
 
         // auto enter
         List<Entity> list = worldObj.getEntitiesWithinAABBExcludingEntity(this, boundingBox.expand(0.2f, -0.01f, 0.2f));
@@ -503,9 +500,9 @@ public abstract class VehicleEntity extends Entity {
         updateVelocity();
         if (boost > 0) applyBoost();
         if (localPilot || hasPilotControl()) updateController();
-        if (localPilot) ((BiplaneEntity) this).flight.move();
+        if (localPilot) ((EngineAircraft) this).flight.move();
         else moveEntity(motionX, motionY, motionZ);
-        if (this instanceof BiplaneEntity) updateAxes();
+        updateAxes();
     }
 
     private void handleClientSync() {
@@ -518,50 +515,44 @@ public abstract class VehicleEntity extends Entity {
         double interpolatedX = posX + (x - posX) / (double) interpolationSteps;
         double interpolatedY = posY + (y - posY) / (double) interpolationSteps;
         double interpolatedZ = posZ + (z - posZ) / (double) interpolationSteps;
-        int rotationSteps = this instanceof BiplaneEntity ? biplaneRotationSteps : interpolationSteps;
+        int rotationSteps = rotationIncrements;
         if (rotationSteps > 0) {
             double interpolatedYaw = MathHelper.wrapDegrees(clientYaw - getYaw());
             setYaw(getYaw() + (float) interpolatedYaw / rotationSteps);
             float pitchDelta = (float) (clientPitch - getPitch());
-            if (this instanceof BiplaneEntity) {
-                float rate = MathHelper.wrapDegrees(pitchDelta) / rotationSteps;
-                // Soften small changes from byte-quantized pitch packets. Never extrapolate
-                // beyond the target, delay a reversal, or leave a residual when updates stop.
-                if (rotationSteps > 1 && rate * biplanePitchRate > 0) {
-                    float correction = MathHelper.clamp((biplanePitchRate - rate) * 0.75f, -0.35f, 0.35f);
-                    rate += MathHelper.clamp(correction, -Math.abs(rate), Math.abs(rate));
-                }
-                setPitch(getPitch() + rate);
-                biplanePitchRate = --biplaneRotationSteps == 0 ? 0 : rate;
-            } else {
-                setPitch(getPitch() + pitchDelta / rotationSteps);
+            float rate = MathHelper.wrapDegrees(pitchDelta) / rotationSteps;
+            // Soften small changes from byte-quantized pitch packets. Never extrapolate
+            // beyond the target, delay a reversal, or leave a residual when updates stop.
+            if (rotationSteps > 1 && rate * pitchRate > 0) {
+                float correction = MathHelper.clamp((pitchRate - rate) * 0.75f, -0.35f, 0.35f);
+                rate += MathHelper.clamp(correction, -Math.abs(rate), Math.abs(rate));
             }
+            setPitch(getPitch() + rate);
+            pitchRate = --rotationIncrements == 0 ? 0 : rate;
         }
 
         setPosition(interpolatedX, interpolatedY, interpolatedZ);
         setRotation(getYaw(), getPitch());
-        if (this instanceof BiplaneEntity) {
-            prevRotationYaw = getYaw() - MathHelper.wrapDegrees(getYaw() - prevRotationYaw);
-            prevRotationPitch = getPitch() - MathHelper.wrapDegrees(getPitch() - prevRotationPitch);
-        }
+        prevRotationYaw = getYaw() - MathHelper.wrapDegrees(getYaw() - prevRotationYaw);
+        prevRotationPitch = getPitch() - MathHelper.wrapDegrees(getPitch() - prevRotationPitch);
 
         --interpolationSteps;
     }
 
-    public final boolean isLocalBiplanePilot() {
-        return worldObj.isRemote && this instanceof BiplaneEntity && ((BiplaneEntity) this).flight.local();
+    public final boolean isLocalPilot() {
+        return worldObj.isRemote && this instanceof EngineAircraft && ((EngineAircraft) this).flight.local();
     }
 
     void beginLocalFlight() {
         if (interpolationSteps > 0) {
             setPosition(x, y, z);
-            if (biplaneRotationSteps > 0) {
+            if (rotationIncrements > 0) {
                 setYaw((float) clientYaw);
                 setPitch((float) clientPitch);
             }
         }
-        interpolationSteps = biplaneRotationSteps = 0;
-        biplanePitchRate = 0;
+        interpolationSteps = rotationIncrements = 0;
+        pitchRate = 0;
         onGround = dataManager.get(GROUNDED);
         resetFlightAxes();
     }
@@ -582,7 +573,7 @@ public abstract class VehicleEntity extends Entity {
 
     /** The pilot simulates locally, observers interpolate, the server independently resolves collisions. */
     public boolean isLogicalSideForUpdatingMovement() {
-        return !worldObj.isRemote || isLocalBiplanePilot();
+        return !worldObj.isRemote || isLocalPilot();
     }
 
     protected abstract void updateVelocity();
@@ -846,17 +837,7 @@ public abstract class VehicleEntity extends Entity {
                     position = position.add(0.0f, 0.0f, 0.2f);
                 }
 
-                if (this instanceof BiplaneEntity) {
-                    BiplaneSeat.place(this, passenger, position, worldObj.isRemote);
-                } else {
-                    position = position.add(0, passenger.getYOffset(), 0);
-                    Vector4f worldPosition = transformPosition(
-                        getVehicleTransform(),
-                        (float) position.x,
-                        (float) position.y,
-                        (float) position.z);
-                    passenger.setPosition(worldPosition.getX(), worldPosition.getY(), worldPosition.getZ());
-                }
+                AircraftSeat.place(this, passenger, position, worldObj.isRemote);
 
                 float turn = ((SeatEntity) passenger.ridingEntity).consumeYawDelta(getYaw());
                 if (!adaptsPassengerRotation()
@@ -892,24 +873,18 @@ public abstract class VehicleEntity extends Entity {
         if (entity instanceof EntityLivingBase) {
             ((EntityLivingBase) entity).renderYawOffset = getYaw();
         }
-        if (this instanceof BiplaneEntity && entity instanceof EntityPlayer && getControllingPassenger() == entity) {
+        if (entity instanceof EntityPlayer && getControllingPassenger() == entity) {
             // Limit the head model only. The player can look all the way back over the tail.
             setHeadYaw(
                 entity,
                 getYaw() + MathHelper.clamp(MathHelper.wrapDegrees(entity.rotationYaw - getYaw()), -85, 85));
-            if (worldObj.isRemote && entity == immersive_aircraft.Main.proxy.getClientPlayer()
+            if (adaptsPassengerRotation() && worldObj.isRemote
+                && entity == immersive_aircraft.Main.proxy.getClientPlayer()
                 && !immersive_aircraft.Main.proxy.isMouseFlightEnabled(this)) {
                 // Vanilla may snapshot the rider after the seat turned. Rebuild the same yaw
                 // interval as the aircraft, preserving the player's mouse offset on both ends.
                 entity.prevRotationYaw = entity.rotationYaw - MathHelper.wrapDegrees(getYaw() - prevRotationYaw);
             }
-            return;
-        }
-        if (worldObj.isRemote && immersive_aircraft.Main.proxy.isMouseFlightEnabled(this)
-            && getControllingPassenger() == entity) {
-            setHeadYaw(
-                entity,
-                getYaw() + MathHelper.clamp(MathHelper.wrapDegrees(entity.rotationYaw - getYaw()), -85, 85));
             return;
         }
         float f = MathHelper.wrapDegrees(entity.rotationYaw - getYaw());
@@ -1082,17 +1057,28 @@ public abstract class VehicleEntity extends Entity {
         if (this instanceof EngineAircraft) ((EngineAircraft) this).setEngineTarget(0);
     }
 
+    private int inputTimeout = 30;
+
     private boolean hasPilotControl() {
         return inputPilot instanceof EntityPlayer && inputPilot == getControllingPassenger()
-            && (!(this instanceof BiplaneEntity) || inputPilot.isEntityAlive())
-            && ticksExisted - lastInputTick < (this instanceof BiplaneEntity ? 30 : 21);
+            && inputPilot.isEntityAlive()
+            && ticksExisted - lastInputTick < inputTimeout;
     }
 
     public boolean isOnGroundForControls() {
-        return worldObj.isRemote && !isLocalBiplanePilot() ? dataManager.get(GROUNDED) : onGround;
+        return worldObj.isRemote && !isLocalPilot() ? dataManager.get(GROUNDED) : onGround;
     }
 
     public void acceptInputs(EntityPlayer player, float x, float y, float z) {
+        acceptInputs(player, x, y, z, 30);
+    }
+
+    /** The unnumbered 1.7 protocol sent a sample every tick and expired after 20 ticks. */
+    public void acceptLegacyInputs(EntityPlayer player, float x, float y, float z) {
+        acceptInputs(player, x, y, z, 21);
+    }
+
+    private void acceptInputs(EntityPlayer player, float x, float y, float z, int timeout) {
         if (worldObj.isRemote || getControllingPassenger() != player
             || !Float.isFinite(x)
             || !Float.isFinite(y)
@@ -1101,6 +1087,7 @@ public abstract class VehicleEntity extends Entity {
             .info("[IA control] Server accepted pilot for {} id={}", getClass().getSimpleName(), getEntityId());
         inputPilot = player;
         lastInputTick = ticksExisted;
+        inputTimeout = timeout;
         setInputs(MathHelper.clamp(x, -1, 1), MathHelper.clamp(y, -1, 1), MathHelper.clamp(z, -1, 1));
     }
 

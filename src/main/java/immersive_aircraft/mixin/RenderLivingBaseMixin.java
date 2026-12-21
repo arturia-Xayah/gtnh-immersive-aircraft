@@ -10,7 +10,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import immersive_aircraft.backport.client.GlStateManager;
 import immersive_aircraft.entity.AircraftEntity;
-import immersive_aircraft.entity.BiplaneEntity;
 import immersive_aircraft.entity.VehicleEntity;
 
 /**
@@ -29,9 +28,8 @@ public abstract class RenderLivingBaseMixin<T extends EntityLivingBase> {
             AircraftEntity aircraft = (AircraftEntity) root;
             // Vanilla has already rotated into the rider's body axes. Tilt in the plane's
             // axes even when the player looks sideways or the body yaw is a frame behind.
-            float relativeYaw = aircraft instanceof BiplaneEntity
-                ? immersive_aircraft.backport.MathHelper.wrapDegrees(rotationYaw - aircraft.getYaw(partialTicks))
-                : 0;
+            float relativeYaw = immersive_aircraft.backport.MathHelper
+                .wrapDegrees(rotationYaw - aircraft.getYaw(partialTicks));
             if (relativeYaw != 0) GlStateManager.rotate(relativeYaw, 0, 1, 0);
             GlStateManager.rotate(-aircraft.getPitch(partialTicks), 1.0f, 0.0f, 0.0f);
             GlStateManager.rotate(-aircraft.getRoll(partialTicks), 0.0f, 0.0f, 1.0f);

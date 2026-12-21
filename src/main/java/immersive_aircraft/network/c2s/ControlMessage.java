@@ -11,6 +11,13 @@ public class ControlMessage extends Message {
 
     private float x, y, z;
     private int planeId, seatId, sequence;
+    private boolean hasView;
+    private float viewYaw;
+
+    public void withViewYaw(float yaw) {
+        hasView = true;
+        viewYaw = yaw;
+    }
 
     public ControlMessage(float x, float y, float z, int planeId, int seatId, int sequence) {
         this(x, y, z);
@@ -33,10 +40,12 @@ public class ControlMessage extends Message {
         y = b.readFloat();
         z = b.readFloat();
         if (b.readableBytes() != 0) {
-            if (b.readableBytes() != 12) throw new IllegalArgumentException("Invalid input length");
+            if (b.readableBytes() != 12 && b.readableBytes() != 16)
+                throw new IllegalArgumentException("Invalid input length");
             planeId = b.readInt();
             seatId = b.readInt();
             sequence = b.readInt();
+            if (b.readableBytes() == 4) withViewYaw(b.readFloat());
             if (sequence <= 0) throw new IllegalArgumentException("Invalid input frame");
         }
     }
@@ -50,6 +59,7 @@ public class ControlMessage extends Message {
             b.writeInt(planeId);
             b.writeInt(seatId);
             b.writeInt(sequence);
+            if (hasView) b.writeFloat(viewYaw);
         }
     }
 
@@ -57,10 +67,11 @@ public class ControlMessage extends Message {
     public void receive(EntityPlayer player) {
         Entity root = VehicleEntity.rootVehicle(player);
         if (sequence > 0) {
-            if (root instanceof immersive_aircraft.entity.BiplaneEntity && root.getEntityId() == planeId)
-                ((immersive_aircraft.entity.BiplaneEntity) root).flight.accept(player, seatId, sequence, x, y, z);
+            if (root instanceof immersive_aircraft.entity.EngineAircraft && root.getEntityId() == planeId)
+                ((immersive_aircraft.entity.EngineAircraft) root).flight
+                    .accept(player, seatId, sequence, x, y, z, hasView ? viewYaw : player.rotationYaw);
         } else if (root instanceof VehicleEntity) {
-            ((VehicleEntity) root).acceptInputs(player, x, y, z);
+            ((VehicleEntity) root).acceptLegacyInputs(player, x, y, z);
         }
     }
 }

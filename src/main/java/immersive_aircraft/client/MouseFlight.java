@@ -12,7 +12,6 @@ import immersive_aircraft.backport.MathHelper;
 import immersive_aircraft.backport.Vec3d;
 import immersive_aircraft.entity.AircraftEntity;
 import immersive_aircraft.entity.AirplaneEntity;
-import immersive_aircraft.entity.BiplaneEntity;
 import immersive_aircraft.entity.VehicleEntity;
 import immersive_aircraft.item.upgrade.AircraftStat;
 
@@ -54,8 +53,7 @@ public final class MouseFlight {
         }
         if (aircraft == null) return;
         if (!KeyBindings.flightInputFocused()) return;
-        boolean toggle = aircraft instanceof BiplaneEntity ? BiplaneKeys.takeToggle(aircraft)
-            : KeyBindings.mouseControl.wasPressed();
+        boolean toggle = AircraftKeys.takeToggle(aircraft);
         if (toggle) {
             enabled = !enabled;
             freeLooking = false;
@@ -104,7 +102,7 @@ public final class MouseFlight {
         float speed = aircraft.getProperties()
             .get(AircraftStat.PITCH_SPEED);
         float error = targetPitch - entity.getPitch();
-        if (entity instanceof BiplaneEntity) error = MathHelper.wrapDegrees(error);
+        error = MathHelper.wrapDegrees(error);
         return steering(error, speed, entity.pressingInterpolatedZ.getSmooth());
     }
 

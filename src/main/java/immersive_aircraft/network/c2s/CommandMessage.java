@@ -11,10 +11,12 @@ import immersive_aircraft.entity.VehicleEntity;
 
 public class CommandMessage extends Message {
 
-    /**
-     * Blocks per tick; vanilla rejects vehicle moves above 10 blocks per tick as well.
-     */
-    private static final double MAX_DISMOUNT_SPEED = 10.0;
+    private SeatContext context;
+
+    public CommandMessage from(immersive_aircraft.entity.VehicleEntity vehicle, net.minecraft.entity.Entity operator) {
+        context = new SeatContext(vehicle, operator);
+        return this;
+    }
 
     private Key key;
     private double fx;
@@ -37,6 +39,7 @@ public class CommandMessage extends Message {
         fx = b.readDouble();
         fy = b.readDouble();
         fz = b.readDouble();
+        context = SeatContext.read(b);
     }
 
     @Override
@@ -45,10 +48,12 @@ public class CommandMessage extends Message {
         b.writeDouble(fx);
         b.writeDouble(fy);
         b.writeDouble(fz);
+        if (context != null) context.write(b);
     }
 
     @Override
     public void receive(EntityPlayer e) {
+        if (context != null && !context.matches(e)) return;
         immersive_aircraft.Main.LOGGER.info(
             "[IA control] Server command {} mount={}",
             key,

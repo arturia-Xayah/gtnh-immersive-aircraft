@@ -257,14 +257,14 @@ public class AirshipEntity extends Rotorcraft {
 
     @Override
     protected float getGravity() {
-        return inWater ? -0.04f : (1.0f - getEnginePower()) * super.getGravity();
+        return inWater ? 0.04f : (1.0f - getEnginePower()) * super.getGravity();
     }
 
     @Override
     protected void updateController() {
         super.updateController();
 
-        setEngineTarget(1.0f);
+        if (canTurnOnEngine()) setEngineTarget(1.0f);
 
         // up and down
         setVelocity(
@@ -277,7 +277,7 @@ public class AirshipEntity extends Rotorcraft {
         // accelerate
         float thrust = (float) (Math.pow(getEnginePower(), 5.0) * properties.getEngineSpeed())
             * pressingInterpolatedZ.getSmooth();
-        setVelocity(getVelocity().add(direction.scale(thrust)));
+        accelerate(direction, thrust);
     }
 
     @Override

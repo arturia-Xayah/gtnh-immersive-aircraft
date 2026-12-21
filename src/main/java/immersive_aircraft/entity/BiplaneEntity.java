@@ -62,34 +62,6 @@ public class BiplaneEntity extends AirplaneEntity {
         return immersive_aircraft.resources.AircraftData.of(this).mounts;
     }
 
-    public final BiplaneFlight flight = new BiplaneFlight(this);
-
-    @cpw.mods.fml.relauncher.SideOnly(cpw.mods.fml.relauncher.Side.CLIENT)
-    @Override
-    public void setVelocity(double x, double y, double z) {
-        // Vanilla tracker velocity belongs to an older position. The pilot receives paired corrections instead.
-        if (!flight.local()) setMotion(x, y, z);
-    }
-
-    float syncedThrottle() {
-        return super.getEngineTarget();
-    }
-
-    @Override
-    public float getEngineTarget() {
-        return flight != null && flight.local() ? flight.throttle : super.getEngineTarget();
-    }
-
-    @Override
-    public void setEngineTarget(float target) {
-        if (flight != null && flight.local()) {
-            if (Float.isFinite(target) && (target <= 0 || getFuelUtilization() > 0))
-                flight.throttle = Math.max(0, Math.min(1, target));
-            return;
-        }
-        super.setEngineTarget(target);
-    }
-
     public BiplaneEntity(World worldObj) {
         super(worldObj);
         // 1.16 EntityType dimensions: 1.75 x 0.85, fire immune
@@ -117,7 +89,6 @@ public class BiplaneEntity extends AirplaneEntity {
     @Override
     public void onUpdate() {
         super.onUpdate();
-        flight.finishTick();
 
         if (worldObj.isRemote) {
             if (isWithinParticleRange()) {

@@ -10,10 +10,10 @@ import cpw.mods.fml.common.event.FMLPreInitializationEvent;
 import immersive_aircraft.ItemsClient;
 import immersive_aircraft.Main;
 import immersive_aircraft.Renderer;
-import immersive_aircraft.backport.BiplaneInput;
-import immersive_aircraft.client.BiplaneKeys;
+import immersive_aircraft.backport.AircraftInput;
+import immersive_aircraft.client.AircraftKeys;
 import immersive_aircraft.client.KeyBindings;
-import immersive_aircraft.entity.BiplaneEntity;
+import immersive_aircraft.entity.EngineAircraft;
 import immersive_aircraft.network.ClientNetworkManager;
 import immersive_aircraft.resources.ObjectLoader;
 
@@ -82,7 +82,7 @@ public class ClientProxy extends CommonProxy {
     private final immersive_aircraft.backport.DismountGesture dismountGesture = new immersive_aircraft.backport.DismountGesture();
     private immersive_aircraft.entity.VehicleEntity controlVehicle;
     private int controlSeat = -1;
-    private final BiplaneInput biplaneInput = new BiplaneInput();
+    private final AircraftInput aircraftInput = new AircraftInput();
     private final immersive_aircraft.backport.ControlLatch controlLatch = new immersive_aircraft.backport.ControlLatch();
 
     private static float axis(boolean positive, boolean negative) {
@@ -93,10 +93,10 @@ public class ClientProxy extends CommonProxy {
     public void pollVehicleControls(immersive_aircraft.entity.VehicleEntity vehicle) {
         Minecraft client = Minecraft.getMinecraft();
         EntityPlayer player = client.thePlayer;
-        boolean biplane = vehicle instanceof BiplaneEntity;
-        if (!biplane || client.isGamePaused() || !KeyBindings.flightInputFocused() || !vehicle.isPassenger(player)) {
-            biplaneInput.reset();
-            BiplaneKeys.clear();
+        boolean aircraft = vehicle instanceof EngineAircraft;
+        if (!aircraft || client.isGamePaused() || !KeyBindings.flightInputFocused() || !vehicle.isPassenger(player)) {
+            aircraftInput.reset();
+            AircraftKeys.clear();
         }
         if (client.isGamePaused()) {
             controlLatch.update(vehicle, false, 0, 0, 0);
@@ -118,7 +118,7 @@ public class ClientProxy extends CommonProxy {
         }
         int seat = vehicle.getPassengerSeat(player);
         if (controlVehicle != vehicle || controlSeat != seat) {
-            biplaneInput.reset();
+            aircraftInput.reset();
             controlVehicle = vehicle;
             controlSeat = seat;
             controlLatch.update(null, false, 0, 0, 0);
@@ -138,12 +138,12 @@ public class ClientProxy extends CommonProxy {
             KeyBindings.boost.wasPressed();
             if (player == vehicle.getControllingPassenger()) {
                 // Brake on the runway, but retain thrust when a screen opens in flight.
-                float throttle = biplane && vehicle.isOnGroundForControls() ? -1 : 0;
+                float throttle = vehicle.useAirplaneControls() && vehicle.isOnGroundForControls() ? -1 : 0;
                 sendControls(vehicle, player, 0, throttle, 0);
             }
             return;
         }
-        int exits = biplane ? BiplaneKeys.takeExits(vehicle) : (KeyBindings.dismount.wasPressed() ? 1 : 0);
+        int exits = aircraft ? AircraftKeys.takeExits(vehicle) : (KeyBindings.dismount.wasPressed() ? 1 : 0);
         if (exits > 0) {
             boolean exit = dismountGesture.press(vehicle, vehicle.isOnGroundForControls(), player.ticksExisted);
             if (!exit && exits == 2) exit = dismountGesture.press(vehicle, false, player.ticksExisted);
@@ -151,18 +151,21 @@ public class ClientProxy extends CommonProxy {
                 immersive_aircraft.cobalt.network.NetworkHandler.sendToServer(
                     new immersive_aircraft.network.c2s.CommandMessage(
                         immersive_aircraft.network.c2s.CommandMessage.Key.DISMOUNT,
-                        vehicle.getVelocity()));
+                        vehicle.getVelocity()).from(vehicle, player));
             } else {
                 player.addChatMessage(
                     new net.minecraft.util.ChatComponentTranslation("immersive_aircraft.tried_dismount"));
             }
         }
-        if (player != vehicle.getControllingPassenger()) return;
-        if (biplane ? BiplaneKeys.takeBoost(vehicle) : KeyBindings.boost.wasPressed())
+        if (player != vehicle.getControllingPassenger()) {
+            AircraftKeys.clear();
+            return;
+        }
+        if (aircraft ? AircraftKeys.takeBoost(vehicle) : KeyBindings.boost.wasPressed())
             immersive_aircraft.cobalt.network.NetworkHandler.sendToServer(
                 new immersive_aircraft.network.c2s.CommandMessage(
                     immersive_aircraft.network.c2s.CommandMessage.Key.BOOST,
-                    vehicle.getVelocity()));
+                    vehicle.getVelocity()).from(vehicle, player));
         float x = 0, y = 0, z = 0;
         boolean left = KeyBindings.left.isPressed(), right = KeyBindings.right.isPressed();
         boolean up = KeyBindings.up.isPressed(), down = KeyBindings.down.isPressed();
@@ -171,19 +174,21 @@ public class ClientProxy extends CommonProxy {
         boolean backward = (airplane ? KeyBindings.pull : KeyBindings.backward).isPressed();
         // Opposing held keys cancel numerically but do not count as released.
         boolean released = !(left || right || up || down || forward || backward);
-        if (biplane) {
+        if (aircraft) {
             // Retain short steering taps without synthesizing throttle or repeating held inputs.
-            int keys = biplaneInput.sample(
-                left || BiplaneKeys.tapped(KeyBindings.left),
-                right || BiplaneKeys.tapped(KeyBindings.right),
+            int keys = aircraftInput.sample(
+                left || AircraftKeys.tapped(KeyBindings.left),
+                right || AircraftKeys.tapped(KeyBindings.right),
                 up,
-                forward || BiplaneKeys.tapped(KeyBindings.push),
-                backward || BiplaneKeys.tapped(KeyBindings.pull));
+                forward || AircraftKeys.tapped(airplane ? KeyBindings.push : KeyBindings.forward),
+                backward || AircraftKeys.tapped(airplane ? KeyBindings.pull : KeyBindings.backward),
+                !airplane && down);
             x = immersive_aircraft.client.MouseFlight
-                .yawInput(vehicle, axis((keys & BiplaneInput.LEFT) != 0, (keys & BiplaneInput.RIGHT) != 0));
-            y = down ? -1 : (keys & BiplaneInput.UP) != 0 ? 1 : 0;
+                .yawInput(vehicle, axis((keys & AircraftInput.LEFT) != 0, (keys & AircraftInput.RIGHT) != 0));
+            boolean climb = (keys & AircraftInput.UP) != 0;
+            y = airplane ? (down ? -1 : climb ? 1 : 0) : axis(climb, (keys & AircraftInput.DOWN) != 0);
             z = immersive_aircraft.client.MouseFlight
-                .pitchInput(vehicle, axis((keys & BiplaneInput.PUSH) != 0, (keys & BiplaneInput.PULL) != 0));
+                .pitchInput(vehicle, axis((keys & AircraftInput.PUSH) != 0, (keys & AircraftInput.PULL) != 0));
         } else if (controlLatch.update(vehicle, true, released)) {
             x = immersive_aircraft.client.MouseFlight.yawInput(vehicle, axis(left, right));
             y = axis(up, down);
@@ -194,8 +199,8 @@ public class ClientProxy extends CommonProxy {
 
     private static void sendControls(immersive_aircraft.entity.VehicleEntity vehicle, EntityPlayer pilot, float x,
         float y, float z) {
-        if (vehicle instanceof BiplaneEntity) {
-            ((BiplaneEntity) vehicle).flight.input(pilot, x, y, z);
+        if (vehicle instanceof EngineAircraft) {
+            ((EngineAircraft) vehicle).flight.input(pilot, x, y, z);
         } else {
             immersive_aircraft.cobalt.network.NetworkHandler
                 .sendToServer(new immersive_aircraft.network.c2s.ControlMessage(x, y, z));

@@ -6,33 +6,34 @@ import net.minecraft.entity.player.EntityPlayer;
 
 import org.lwjgl.input.Keyboard;
 
-import immersive_aircraft.entity.BiplaneEntity;
+import immersive_aircraft.entity.EngineAircraft;
 import immersive_aircraft.entity.VehicleEntity;
 
 /** Capture discrete presses before vanilla dispatches the key to a competing binding. */
-public final class BiplaneKeys {
+public final class AircraftKeys {
 
     private static Entity owner;
     private static int exits;
     private static boolean boost;
     private static boolean toggle;
 
-    private BiplaneKeys() {}
+    private AircraftKeys() {}
 
     public static boolean press(int code) {
         if (code == 0 || !KeyBindings.flightInputFocused()) return false;
         EntityPlayer player = Minecraft.getMinecraft().thePlayer;
         Entity root = VehicleEntity.rootVehicle(player);
-        if (!(root instanceof BiplaneEntity) || ((BiplaneEntity) root).getControllingPassenger() != player)
-            return false;
+        if (!(root instanceof EngineAircraft) || !((EngineAircraft) root).isPassenger(player)) return false;
         boolean exitKey = code == KeyBindings.dismount.getKeyCode();
+        if (!exitKey && ((EngineAircraft) root).getControllingPassenger() != player) return false;
         boolean boostKey = code == KeyBindings.boost.getKeyCode();
         if (!exitKey && !boostKey && code != KeyBindings.mouseControl.getKeyCode()) {
             if (code < 0 || !Keyboard.isRepeatEvent()) {
                 queueDirection(KeyBindings.left, code);
                 queueDirection(KeyBindings.right, code);
-                queueDirection(KeyBindings.push, code);
-                queueDirection(KeyBindings.pull, code);
+                boolean airplane = ((EngineAircraft) root).useAirplaneControls();
+                queueDirection(airplane ? KeyBindings.push : KeyBindings.forward, code);
+                queueDirection(airplane ? KeyBindings.pull : KeyBindings.backward, code);
             }
             return false;
         }

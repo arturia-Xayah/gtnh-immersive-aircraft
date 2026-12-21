@@ -17,17 +17,32 @@ import immersive_aircraft.backport.SoundEvent;
 import immersive_aircraft.backport.sync.DataParameter;
 import immersive_aircraft.backport.sync.DataSerializers;
 import immersive_aircraft.backport.sync.EntityDataManager;
-import immersive_aircraft.cobalt.network.NetworkHandler;
 import immersive_aircraft.config.Config;
 import immersive_aircraft.entity.misc.VehicleInventoryDescription;
 import immersive_aircraft.item.upgrade.AircraftStat;
-import immersive_aircraft.network.c2s.EnginePowerMessage;
 import immersive_aircraft.util.InterpolatedFloat;
 
 /**
  * Simulated engine behavior
  */
 public abstract class EngineAircraft extends AircraftEntity {
+
+    public final AircraftFlight flight = new AircraftFlight(this);
+
+    @cpw.mods.fml.relauncher.SideOnly(cpw.mods.fml.relauncher.Side.CLIENT)
+    @Override
+    public void setVelocity(double x, double y, double z) {
+        // Vanilla tracker velocity belongs to an older position. The pilot receives paired corrections instead.
+        if (!flight.local()) setMotion(x, y, z);
+    }
+
+    float syncedThrottle() {
+        return dataManager.get(ENGINE);
+    }
+
+    protected boolean canTurnOnEngine() {
+        return getControllingPassenger() instanceof EntityPlayer;
+    }
 
     protected static final DataParameter<Float> ENGINE = EntityDataManager
         .createKey(EngineAircraft.class, DataSerializers.FLOAT);
@@ -168,9 +183,7 @@ public abstract class EngineAircraft extends AircraftEntity {
         }
 
         // adapt engine reaction time
-        enginePower.setSteps(
-            getEngineReactionSpeed() / (this instanceof BiplaneEntity ? getProperties().get(AircraftStat.ACCELERATION)
-                : getTotalUpgrade(AircraftStat.ACCELERATION)));
+        enginePower.setSteps(getEngineReactionSpeed() / getProperties().get(AircraftStat.ACCELERATION));
 
         // spin up the engine
         enginePower.update(getEngineTarget() * (inWater && !worksUnderWater() ? 0.1f : 1.0f));
@@ -257,6 +270,7 @@ public abstract class EngineAircraft extends AircraftEntity {
         } else {
             lastFuelState = FuelState.NEVER;
         }
+        flight.finishTick();
     }
 
     @Override
@@ -346,16 +360,6 @@ public abstract class EngineAircraft extends AircraftEntity {
         setPitch(getPitch() * (1.0f - getStabilizer()));
     }
 
-    @Override
-    protected void updateVelocity() {
-        super.updateVelocity();
-
-        // AircraftEntity already applies the biplane landing pitch once.
-        if (onGround && !(this instanceof BiplaneEntity)) {
-            setPitch((getPitch() + getProperties().getGroundPitch()) * 0.9f - getProperties().getGroundPitch());
-        }
-    }
-
     public boolean worksUnderWater() {
         return false;
     }
@@ -365,33 +369,27 @@ public abstract class EngineAircraft extends AircraftEntity {
     }
 
     public float getEngineTarget() {
-        return dataManager.get(ENGINE);
+        return flight != null && flight.local() ? flight.throttle : syncedThrottle();
     }
 
     public void setEngineTarget(float engineTarget) {
         if (!Float.isFinite(engineTarget)) return;
         engineTarget = Math.max(0, Math.min(1, engineTarget));
-        if (!worldObj.isRemote && getEngineTarget() == 0 && engineTarget > 0 && getFuelUtilization() > 0)
-            worldObj.playSoundEffect(
-                posX,
-                posY,
-                posZ,
-                getEngineStartSound().getSoundName()
-                    .toString(),
-                1,
-                getEnginePitch());
-        if (getFuelUtilization() > 0 || engineTarget == 0) {
-            if (worldObj.isRemote) {
-                if (getEngineTarget() != engineTarget) {
-                    NetworkHandler.sendToServer(new EnginePowerMessage(engineTarget));
-                }
-                if (getFuelUtilization() > 0 && getEngineTarget() == 0.0 && engineTarget > 0) {
-                    immersive_aircraft.backport.SoundEvent
-                        .play(worldObj, getX(), getY(), getZ(), getEngineStartSound(), 1.0f, getEnginePitch(), false);
-                }
-            }
-            dataManager.set(ENGINE, engineTarget);
+        if (worldObj.isRemote) {
+            // Only the local pilot owns a predicted target. Observer power comes from the tracker.
+            if (flight != null && flight.local() && (engineTarget == 0 || getFuelUtilization() > 0))
+                flight.throttle = engineTarget;
+            return;
         }
+        if (getEngineTarget() == 0 && engineTarget > 0 && getFuelUtilization() > 0) worldObj.playSoundEffect(
+            posX,
+            posY,
+            posZ,
+            getEngineStartSound().getSoundName()
+                .toString(),
+            1,
+            getEnginePitch());
+        if (getFuelUtilization() > 0 || engineTarget == 0) dataManager.set(ENGINE, engineTarget);
     }
 
     public static int getFuelTime(ItemStack fuel) {

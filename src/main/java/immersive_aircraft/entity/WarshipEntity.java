@@ -20,7 +20,6 @@ import immersive_aircraft.backport.Vec3d;
 import immersive_aircraft.compat.Matrix3f;
 import immersive_aircraft.compat.Matrix4f;
 import immersive_aircraft.compat.Vec3f;
-import immersive_aircraft.compat.Vector4f;
 import immersive_aircraft.entity.misc.AircraftProperties;
 import immersive_aircraft.entity.misc.VehicleInventoryDescription;
 import immersive_aircraft.entity.misc.WeaponMount;
@@ -225,12 +224,13 @@ public class WarshipEntity extends DyeableVehicleEntity {
         }
 
         // Rotate turret mount
-        float[] gunnerPosition = getGunnerPosition();
-        float deg = (float) (180.0 / Math.PI);
+        Vec3d gunnerPosition = getGunnerPosition(1);
+        if (gunner != null) positionGunner(gunner, gunnerPosition);
         Matrix4f mountTransform = turret.getMount()
             .transform();
         mountTransform.loadIdentity();
-        mountTransform.multiplyByTranslation(gunnerPosition[0], gunnerPosition[1], gunnerPosition[2]);
+        mountTransform
+            .multiplyByTranslation((float) gunnerPosition.x, (float) gunnerPosition.y, (float) gunnerPosition.z);
         mountTransform.multiply(Vec3f.POSITIVE_Y.getDegreesQuaternion(-turretYaw.get(1.0f)));
         mountTransform.multiply(Vec3f.POSITIVE_X.getDegreesQuaternion(turretPitch.get(1.0f)));
 
@@ -248,7 +248,7 @@ public class WarshipEntity extends DyeableVehicleEntity {
     @Override
     public void fireWeapon(net.minecraft.entity.player.EntityPlayer player, int slot, int index, Vec3d direction) {
         if (slot == -1) {
-            if (getTurretGunner() == player) turret.serverFire(direction);
+            if (!worldObj.isRemote && index == -1 && getTurretGunner() == player) turret.serverFire(direction);
         } else {
             super.fireWeapon(player, slot, index, direction);
         }
@@ -265,32 +265,28 @@ public class WarshipEntity extends DyeableVehicleEntity {
     @Override
     public void updatePassenger(Entity passenger) {
         if (isTurretGunner(passenger)) {
-            Matrix4f transform = getVehicleTransform();
-
-            float[] position = getGunnerPosition();
-
-            Vector4f worldPosition = transformPosition(
-                transform,
-                position[0],
-                (float) (position[1] + passenger.getYOffset()),
-                position[2]);
-            passenger.setPosition(worldPosition.getX(), worldPosition.getY(), worldPosition.getZ());
-
+            positionGunner(passenger, getGunnerPosition(1));
             copyEntityData(passenger);
         } else {
             super.updatePassenger(passenger);
         }
     }
 
-    private float[] getGunnerPosition() {
-        float pitch = turretPitch.getSmooth(1.0f) / 180.0f * (float) Math.PI;
-        float yaw = turretYaw.getSmooth(1.0f) / 180.0f * (float) Math.PI;
+    private void positionGunner(Entity passenger, Vec3d current) {
+        // The turret moves relative to the hull. Keep both local offsets for the rider's render interval.
+        AircraftSeat
+            .place(this, passenger, worldObj.isRemote ? getGunnerPosition(0) : current, current, worldObj.isRemote);
+    }
+
+    private Vec3d getGunnerPosition(float delta) {
+        float pitch = turretPitch.getSmooth(delta) / 180.0f * (float) Math.PI;
+        float yaw = turretYaw.getSmooth(delta) / 180.0f * (float) Math.PI;
 
         float[] position = new float[] { 0.0f, 0.5f, 2.5f };
         boneOffset(position, new float[] { 0.0f, -yaw, 0.0f }, new float[] { 0.0f, 0.5f, 2.0f });
         boneOffset(position, new float[] { pitch, 0.0f, 0.0f }, new float[] { 0.0f, 0.5f, 0.9f });
 
-        return position;
+        return new Vec3d(position[0], position[1], position[2]);
     }
 
     private void boneOffset(float[] position, float[] rotation, float[] origin) {

@@ -75,7 +75,8 @@ public class BombBay extends BulletWeapon {
     public void clientFire(int index) {
         if (cooldown <= 0.0f) {
             cooldown = MAX_COOLDOWN;
-            NetworkHandler.sendToServer(new FireMessage(getSlot(), index, getDirection()));
+            NetworkHandler
+                .sendToServer(new FireMessage(getSlot(), index, getDirection()).from(getEntity(), getOperator()));
         }
     }
 

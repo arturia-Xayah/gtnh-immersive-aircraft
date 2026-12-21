@@ -105,9 +105,7 @@ public abstract class EntityRendererMixin {
         VehicleEntity vehicle = (VehicleEntity) root;
         // orientCamera places the vanilla camera 1.62 blocks above the player's model origin.
         // Pitch that height once, independently of the unrotated 1.7 player yOffset.
-        float eye = vehicle instanceof immersive_aircraft.entity.BiplaneEntity && mc.renderViewEntity == mc.thePlayer
-            ? 1.62f
-            : mc.renderViewEntity.getEyeHeight();
+        float eye = mc.renderViewEntity == mc.thePlayer ? 1.62f : mc.renderViewEntity.getEyeHeight();
         immersive_aircraft.compat.Matrix3f rotation = immersive_aircraft.compat.Matrix3f.scale(1, 1, 1);
         rotation
             .multiply(immersive_aircraft.compat.Vec3f.POSITIVE_Y.getDegreesQuaternion(-vehicle.getYaw(partialTicks)));

@@ -116,12 +116,12 @@ public class QuadrocopterEntity extends Rotorcraft {
 
     @Override
     protected float getGravity() {
-        return inWater ? -0.04f : (1.0f - getEnginePower()) * super.getGravity();
+        return inWater ? 0.04f : (1.0f - getEnginePower()) * super.getGravity();
     }
 
     @Override
     protected void updateController() {
-        setEngineTarget(1.0f);
+        if (canTurnOnEngine()) setEngineTarget(1.0f);
 
         if (!onGround) setPitch(getPitch() + properties.getPitchSpeed() * pressingInterpolatedZ.getSmooth());
         setPitch(getPitch() * (1.0f - getStabilizer()));
@@ -134,9 +134,7 @@ public class QuadrocopterEntity extends Rotorcraft {
         // The official quadrocopter follows the pilot's view; A/D strafe instead of yawing.
         net.minecraft.entity.Entity pilot = getControllingPassenger();
         if (pilot != null) {
-            float headYaw = pilot instanceof net.minecraft.entity.EntityLivingBase
-                ? ((net.minecraft.entity.EntityLivingBase) pilot).rotationYawHead
-                : pilot.rotationYaw;
+            float headYaw = flight.viewYaw(pilot);
             float turn = immersive_aircraft.backport.MathHelper.wrapDegrees(headYaw - getYaw())
                 * properties.getYawSpeed();
             if (Math.abs(turn) < 60) setYaw(getYaw() + turn);
@@ -144,9 +142,8 @@ public class QuadrocopterEntity extends Rotorcraft {
         float thrust = (float) (Math.pow(getEnginePower(), 5.0) * properties.getEngineSpeed());
         double yaw = Math.toRadians(getYaw());
         Vec3d right = new Vec3d(Math.cos(yaw), 0, Math.sin(yaw));
-        setVelocity(
-            getVelocity().add(right.scale(thrust * pressingInterpolatedX.getSmooth()))
-                .add(getDirection().scale(thrust * pressingInterpolatedZ.getSmooth())));
+        accelerate(right, thrust * pressingInterpolatedX.getSmooth());
+        accelerate(getDirection(), thrust * pressingInterpolatedZ.getSmooth());
     }
 
     @Override

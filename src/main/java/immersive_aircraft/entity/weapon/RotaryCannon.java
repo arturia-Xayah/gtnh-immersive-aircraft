@@ -92,7 +92,8 @@ public class RotaryCannon extends BulletWeapon {
         rotationalManager.roll += 0.25f;
 
         if (Math.floor(old) != Math.floor(rotationalManager.roll)) {
-            NetworkHandler.sendToServer(new FireMessage(getSlot(), index, getDirection()));
+            NetworkHandler
+                .sendToServer(new FireMessage(getSlot(), index, getDirection()).from(getEntity(), getOperator()));
         }
     }
 

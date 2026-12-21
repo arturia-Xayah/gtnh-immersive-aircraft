@@ -15,9 +15,9 @@ import immersive_aircraft.network.c2s.ControlMessage;
  * Local vehicle authority for the 1.7 seat adapter. Only controls travel upstream.
  * The server runs the same step and acknowledges the pilot frame it actually simulated.
  */
-public final class BiplaneFlight {
+public final class AircraftFlight {
 
-    private final BiplaneEntity plane;
+    private final EngineAircraft plane;
     private static final int HEARTBEAT = 10;
     private static final int ACK_TIMEOUT = 40;
     private static final int HISTORY = 64;
@@ -26,12 +26,12 @@ public final class BiplaneFlight {
     private int lastReply, correctedThrough, windOffset, simulated;
     private State pending;
     private int frame, lastSent, accepted, acknowledged, correctionTicks;
-    private float sentX, sentY, sentZ;
+    private float sentX, sentY, sentZ, lookYaw;
     private double dx, dy, dz;
     private float yawError, pitchError;
     float throttle;
 
-    BiplaneFlight(BiplaneEntity plane) {
+    AircraftFlight(EngineAircraft plane) {
         this.plane = plane;
     }
 
@@ -58,6 +58,11 @@ public final class BiplaneFlight {
         return mounted() && frame - lastReply <= ACK_TIMEOUT;
     }
 
+    // The quadrotor follows the view, independent of the clamped head model.
+    float viewYaw(Entity pilot) {
+        return pilot == driver ? lookYaw : pilot.rotationYaw;
+    }
+
     public void input(EntityPlayer player, float x, float y, float z) {
         if (player.ridingEntity == null || player != plane.getControllingPassenger()) return;
         if (seat != player.ridingEntity || player != driver) {
@@ -67,8 +72,17 @@ public final class BiplaneFlight {
         }
         plane.setInputs(x, y, z);
         ++frame;
-        if (lastSent == 0 || x != sentX || y != sentY || z != sentZ || frame - lastSent >= HEARTBEAT) {
-            NetworkHandler.sendToServer(new ControlMessage(x, y, z, plane.getEntityId(), seat.getEntityId(), frame));
+        boolean followsView = plane instanceof QuadrocopterEntity;
+        float yaw = followsView ? MathHelper.wrapDegrees(player.rotationYaw) : 0;
+        if (lastSent == 0 || yaw != lookYaw
+            || x != sentX
+            || y != sentY
+            || z != sentZ
+            || frame - lastSent >= HEARTBEAT) {
+            ControlMessage message = new ControlMessage(x, y, z, plane.getEntityId(), seat.getEntityId(), frame);
+            lookYaw = yaw;
+            if (followsView) message.withViewYaw(yaw);
+            NetworkHandler.sendToServer(message);
             lastSent = frame;
             sentX = x;
             sentY = y;
@@ -76,7 +90,7 @@ public final class BiplaneFlight {
         }
     }
 
-    public void accept(EntityPlayer player, int seatId, int sequence, float x, float y, float z) {
+    public void accept(EntityPlayer player, int seatId, int sequence, float x, float y, float z, float yaw) {
         if (plane.worldObj.isRemote || player.ridingEntity == null
             || player.ridingEntity.getEntityId() != seatId
             || player != plane.getControllingPassenger()
@@ -84,13 +98,15 @@ public final class BiplaneFlight {
             || sequence <= 0
             || !Float.isFinite(x)
             || !Float.isFinite(y)
-            || !Float.isFinite(z)) return;
+            || !Float.isFinite(z)
+            || !Float.isFinite(yaw)) return;
         if (seat != player.ridingEntity || player != driver) {
             bind(player.ridingEntity);
             plane.resetFlightAxes();
         }
         if (sequence <= accepted) return;
         accepted = sequence;
+        lookYaw = MathHelper.wrapDegrees(yaw);
         plane.acceptInputs(player, x, y, z);
     }
 
@@ -214,7 +230,7 @@ public final class BiplaneFlight {
 
         public State() {}
 
-        State(BiplaneEntity p, Entity mount, int number) {
+        State(EngineAircraft p, Entity mount, int number) {
             planeId = p.getEntityId();
             seatId = mount.getEntityId();
             sequence = number;
@@ -273,8 +289,8 @@ public final class BiplaneFlight {
         @Override
         public void receive(EntityPlayer player) {
             Entity root = VehicleEntity.rootVehicle(player);
-            if (root instanceof BiplaneEntity && root.getEntityId() == planeId && root.worldObj.isRemote)
-                ((BiplaneEntity) root).flight.reconcile(this);
+            if (root instanceof EngineAircraft && root.getEntityId() == planeId && root.worldObj.isRemote)
+                ((EngineAircraft) root).flight.reconcile(this);
         }
     }
 }
