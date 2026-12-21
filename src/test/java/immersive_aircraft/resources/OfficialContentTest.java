@@ -53,6 +53,7 @@ public class OfficialContentTest {
                 Path actual = ASSETS.resolve(
                     upstream.relativize(p)
                         .toString()
+                        .replace('\\', '/')
                         .replace("textures/item/", "textures/items/"));
                 assertArrayEquals(p.toString(), Files.readAllBytes(p), Files.readAllBytes(actual));
                 count++;
