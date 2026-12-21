@@ -69,6 +69,8 @@ public abstract class VehicleEntity extends Entity {
         .createKey(VehicleEntity.class, DataSerializers.BOOLEAN);
 
     protected int interpolationSteps;
+    private int biplaneRotationSteps;
+    private float biplanePitchRate;
 
     protected double x;
     protected double y;
@@ -350,10 +352,16 @@ public abstract class VehicleEntity extends Entity {
         this.x = x;
         this.y = y;
         this.z = z;
-        clientYaw = yaw;
-        clientPitch = pitch;
         // Leave two ticks of headroom for uneven delivery of the normal three-tick updates.
         this.interpolationSteps = this instanceof BiplaneEntity ? Math.max(5, Math.min(10, posRotationIncrements)) : 10;
+        if (this instanceof BiplaneEntity) {
+            // 1.7 sends the current render angles back into this method on position-only
+            // packets. Do not let those echoes cancel or restart an unfinished turn.
+            if (biplaneRotationSteps > 0 && yaw == getYaw() && pitch == getPitch()) return;
+            biplaneRotationSteps = interpolationSteps;
+        }
+        clientYaw = yaw;
+        clientPitch = pitch;
     }
 
     private static float getMovementMultiplier(boolean positive, boolean negative) {
@@ -512,11 +520,25 @@ public abstract class VehicleEntity extends Entity {
         double interpolatedX = posX + (x - posX) / (double) interpolationSteps;
         double interpolatedY = posY + (y - posY) / (double) interpolationSteps;
         double interpolatedZ = posZ + (z - posZ) / (double) interpolationSteps;
-        double interpolatedYaw = MathHelper.wrapDegrees(clientYaw - getYaw());
-        setYaw(getYaw() + (float) interpolatedYaw / (float) interpolationSteps);
-        double pitchDelta = clientPitch - (double) getPitch();
-        if (this instanceof BiplaneEntity) pitchDelta = MathHelper.wrapDegrees(pitchDelta);
-        setPitch(getPitch() + (float) pitchDelta / (float) interpolationSteps);
+        int rotationSteps = this instanceof BiplaneEntity ? biplaneRotationSteps : interpolationSteps;
+        if (rotationSteps > 0) {
+            double interpolatedYaw = MathHelper.wrapDegrees(clientYaw - getYaw());
+            setYaw(getYaw() + (float) interpolatedYaw / rotationSteps);
+            float pitchDelta = (float) (clientPitch - getPitch());
+            if (this instanceof BiplaneEntity) {
+                float rate = MathHelper.wrapDegrees(pitchDelta) / rotationSteps;
+                // Soften small changes from byte-quantized pitch packets. Never extrapolate
+                // beyond the target, delay a reversal, or leave a residual when updates stop.
+                if (rotationSteps > 1 && rate * biplanePitchRate > 0) {
+                    float correction = MathHelper.clamp((biplanePitchRate - rate) * 0.75f, -0.35f, 0.35f);
+                    rate += MathHelper.clamp(correction, -Math.abs(rate), Math.abs(rate));
+                }
+                setPitch(getPitch() + rate);
+                biplanePitchRate = --biplaneRotationSteps == 0 ? 0 : rate;
+            } else {
+                setPitch(getPitch() + pitchDelta / rotationSteps);
+            }
+        }
 
         setPosition(interpolatedX, interpolatedY, interpolatedZ);
         setRotation(getYaw(), getPitch());

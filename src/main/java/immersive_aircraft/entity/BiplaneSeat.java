@@ -23,14 +23,18 @@ final class BiplaneSeat {
 
     static void place(VehicleEntity plane, Entity rider, Vec3d local, boolean client) {
         // Only the small seat offset belongs in the float matrix. Keep world coordinates as doubles.
-        Vec3f now = offset(local, plane.getYaw(), plane.getPitch(), plane.getRoll());
-        rider.setPosition(plane.posX + now.getX(), plane.posY + now.getY(), plane.posZ + now.getZ());
+        // RenderPlayer subtracts yOffset in world space before rotating the rider model.
+        // Rotate only the seat-to-feet offset, then restore the vanilla entity origin vertically.
+        double height = rider.yOffset;
+        Vec3d base = local.add(0, -height, 0);
+        Vec3f now = offset(base, plane.getYaw(), plane.getPitch(), plane.getRoll());
+        rider.setPosition(plane.posX + now.getX(), plane.posY + now.getY() + height, plane.posZ + now.getZ());
         if (!client || plane.ticksExisted == 0) return;
 
         // In 1.7.10 updateRidden may snapshot the rider after the plane already moved its seat.
-        Vec3f before = offset(local, plane.prevRotationYaw, plane.prevRotationPitch, plane.prevRoll);
+        Vec3f before = offset(base, plane.prevRotationYaw, plane.prevRotationPitch, plane.prevRoll);
         rider.prevPosX = rider.lastTickPosX = plane.lastTickPosX + before.getX();
-        rider.prevPosY = rider.lastTickPosY = plane.lastTickPosY + before.getY();
+        rider.prevPosY = rider.lastTickPosY = plane.lastTickPosY + before.getY() + height;
         rider.prevPosZ = rider.lastTickPosZ = plane.lastTickPosZ + before.getZ();
     }
 }
