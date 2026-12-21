@@ -33,7 +33,8 @@ public final class PendingSeatMounts {
         pending.remove(rider);
         if (mount < 0) return;
         // A newer assignment supersedes an earlier retry for the same single-rider mount.
-        pending.values().removeIf(request -> request[0] == mount);
+        pending.values()
+            .removeIf(request -> request[0] == mount);
         if (world.getEntityByID(rider) == null || world.getEntityByID(mount) == null) {
             if (pending.size() < 128) pending.put(rider, new int[] { mount, 100 });
         }
@@ -51,8 +52,10 @@ public final class PendingSeatMounts {
             Map.Entry<Integer, int[]> entry = iterator.next();
             Entity rider = world.getEntityByID(entry.getKey()), mount = world.getEntityByID(entry.getValue()[0]);
             if (rider != null && mount != null) {
-                if (mount instanceof SeatEntity && !mount.isDead && !rider.isDead
-                    && rider.ridingEntity == null && mount.riddenByEntity == null) rider.mountEntity(mount);
+                if (mount instanceof SeatEntity && !mount.isDead
+                    && !rider.isDead
+                    && rider.ridingEntity == null
+                    && mount.riddenByEntity == null) rider.mountEntity(mount);
                 iterator.remove();
             } else if (--entry.getValue()[1] <= 0) iterator.remove();
         }

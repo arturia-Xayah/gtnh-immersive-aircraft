@@ -56,9 +56,13 @@ public class SeatEntity extends Entity {
     /** Read without registering the seat again while the owner iterates its seat list. */
     Entity getRider(VehicleEntity owner) {
         Entity rider = riddenByEntity;
-        if (isDead || vehicle != owner || owner.worldObj != worldObj
+        if (isDead || vehicle != owner
+            || owner.worldObj != worldObj
             || dataWatcher.getWatchableObjectInt(10) != owner.getEntityId()
-            || rider == null || rider.isDead || rider.worldObj != worldObj || rider.ridingEntity != this) return null;
+            || rider == null
+            || rider.isDead
+            || rider.worldObj != worldObj
+            || rider.ridingEntity != this) return null;
         return rider;
     }
 

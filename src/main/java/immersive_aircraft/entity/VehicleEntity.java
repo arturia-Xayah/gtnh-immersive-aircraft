@@ -627,7 +627,9 @@ public abstract class VehicleEntity extends Entity {
     }
 
     public boolean boardAtSeat(Entity passenger, int order) {
-        if (worldObj.isRemote || isDead || passenger == null || !passenger.isEntityAlive()
+        if (worldObj.isRemote || isDead
+            || passenger == null
+            || !passenger.isEntityAlive()
             || passenger.worldObj != worldObj
             || passenger.ridingEntity != null
             || !canFitPassenger(passenger)
