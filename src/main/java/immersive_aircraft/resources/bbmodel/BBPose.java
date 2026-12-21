@@ -24,6 +24,22 @@ public final class BBPose {
         return vars;
     }
 
+    /** Blockbench leaf visibility is editor state. Upstream only gates bones and explicit variants. */
+    public static Predicate<BBObject> aircraftParts(BBModel model, boolean near, boolean dyed, int engineFrame) {
+        // Cargo uses lod2 for the detailed sails, while the regular airship uses lod0.
+        String detail = model.objectsByName.containsKey("lod0") ? "lod0" : "lod2";
+        return object -> {
+            String name = object.name;
+            if (name.equals(detail)) return near;
+            if (name.equals("lod1")) return !near;
+            if (name.equals("engine_0")) return engineFrame == 0;
+            if (name.equals("engine_1")) return engineFrame == 1;
+            if (name.endsWith("_uncolored") || name.equals("uncolored")) return !dyed;
+            if (name.endsWith("_colored") || name.equals("colored")) return dyed;
+            return !(object instanceof BBBone) || object.visibility;
+        };
+    }
+
     public static void walk(BBModel model, Map<String, Float> vars, Predicate<BBObject> visible, Visitor visitor) {
         for (BBObject object : model.root)
             visit(model, object, vars, Matrix4f.scale(1, 1, 1), Matrix3f.scale(1, 1, 1), "", visible, visitor);

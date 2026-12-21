@@ -9,15 +9,17 @@ import net.minecraft.util.DamageSource;
 import net.minecraft.util.MovingObjectPosition;
 import net.minecraft.world.World;
 
+import cpw.mods.fml.common.registry.IEntityAdditionalSpawnData;
 import immersive_aircraft.backport.MathHelper;
 import immersive_aircraft.backport.Vec3d;
+import io.netty.buffer.ByteBuf;
 
 /**
  * 1.20.1 BulletEntity port: gravity-less straight-flying projectile that damages the
  * first entity hit and dies on any impact. 1.12.2 has no AbstractHurtingProjectile
  * equivalent with this behavior, so the tick is hand-rolled (arrow-style hit scan).
  */
-public class BulletEntity extends Entity {
+public class BulletEntity extends Entity implements IEntityAdditionalSpawnData {
 
     private float damage = 1.0f;
     private Entity owner;
@@ -37,6 +39,23 @@ public class BulletEntity extends Entity {
 
     @Override
     protected void entityInit() {}
+
+    // FML's normal spawn packet omits motion for non-throwables. Its throwable encoding
+    // also clips velocity at 3.9, below the cannon's 4 blocks/tick even before aircraft motion.
+    @Override
+    public void writeSpawnData(ByteBuf data) {
+        data.writeDouble(motionX)
+            .writeDouble(motionY)
+            .writeDouble(motionZ);
+    }
+
+    @Override
+    public void readSpawnData(ByteBuf data) {
+        if (data.readableBytes() < 24) return; // Older servers send velocity separately.
+        motionX = data.readDouble();
+        motionY = data.readDouble();
+        motionZ = data.readDouble();
+    }
 
     public float getScale() {
         return 0.25f;
@@ -175,8 +194,8 @@ public class BulletEntity extends Entity {
         if (Double.isNaN(d)) {
             d = 10.0;
         }
-        d = d * 64.0 * getScale();
-        return distance < d * d;
+        d *= 64.0;
+        return distance < d * d * getScale();
     }
 
     @Override

@@ -44,74 +44,69 @@ public final class ModernModelRenderer {
             GL11.glColorMaterial(GL11.GL_FRONT_AND_BACK, GL11.GL_AMBIENT_AND_DIFFUSE);
             GL11.glEnable(GL11.GL_ALPHA_TEST);
             GL11.glAlphaFunc(GL11.GL_GREATER, 0.1f);
-            BBPose.walk(model, vars, object -> {
-                String name = object.name;
-                if (entity != null) {
-                    if (name.equals("lod0")) return entity.isWithinParticleRange();
-                    if (name.equals("lod1")) return !entity.isWithinParticleRange();
-                    if (name.equals("engine_0") || name.equals("engine_1")) {
-                        int frame = entity instanceof EngineAircraft
-                            && ((EngineAircraft) entity).enginePower.getSmooth() > 0.01 ? entity.ticksExisted % 2 : 0;
-                        return name.equals("engine_" + frame);
-                    }
-                    if (name.endsWith("_uncolored") || name.equals("uncolored"))
-                        return !(entity instanceof AirshipEntity) || ((AirshipEntity) entity).getDyeColor() < 0;
-                    if (name.endsWith("_colored") || name.equals("colored"))
-                        return entity instanceof AirshipEntity && ((AirshipEntity) entity).getDyeColor() >= 0;
-                }
-                return object.visibility;
-            }, (object, faces, position, normal, path) -> {
-                float health = entity == null ? 1 : entity.getHealth();
-                float[] color = { health * 0.6f + 0.4f, health * 0.4f + 0.6f, health * 0.4f + 0.6f };
-                if (entity != null && path.contains("/banners/")) {
-                    int index = Integer.parseInt(object.name.substring(object.name.lastIndexOf('_') + 1));
-                    List<ItemStack> banners = entity.getSlots(VehicleInventoryDescription.SlotType.BANNER);
-                    List<ItemStack> installed = new ArrayList<>();
-                    for (ItemStack s : banners) if (BannerData.isBanner(s)) installed.add(s);
-                    if (index < installed.size()) {
-                        GL11.glEnable(GL11.GL_POLYGON_OFFSET_FILL);
-                        GL11.glEnable(GL11.GL_BLEND);
-                        GL11.glBlendFunc(770, 771);
-                        int layerIndex = 0;
-                        for (BannerData.Layer layer : BannerData.parse(installed.get(index))) {
-                            GL11.glPolygonOffset(-1, -1 - layerIndex++);
-                            draw(
-                                faces,
-                                position,
-                                normal,
-                                layer.color.getColorComponentValues(),
-                                new ResourceLocation("minecraft", "textures/entity/banner/" + layer.texture + ".png"),
-                                vars.get("time"),
-                                0,
-                                0);
+            boolean near = entity == null || entity.isWithinParticleRange();
+            boolean dyed = entity instanceof AirshipEntity && ((AirshipEntity) entity).getDyeColor() >= 0;
+            int frame = entity instanceof EngineAircraft && ((EngineAircraft) entity).enginePower.getSmooth() > 0.01
+                ? entity.ticksExisted % 2
+                : 0;
+            BBPose.walk(
+                model,
+                vars,
+                BBPose.aircraftParts(model, near, dyed, frame),
+                (object, faces, position, normal, path) -> {
+                    float health = entity == null ? 1 : entity.getHealth();
+                    float[] color = { health * 0.6f + 0.4f, health * 0.4f + 0.6f, health * 0.4f + 0.6f };
+                    if (entity != null && path.contains("/banners/")) {
+                        int index = Integer.parseInt(object.name.substring(object.name.lastIndexOf('_') + 1));
+                        List<ItemStack> banners = entity.getSlots(VehicleInventoryDescription.SlotType.BANNER);
+                        List<ItemStack> installed = new ArrayList<>();
+                        for (ItemStack s : banners) if (BannerData.isBanner(s)) installed.add(s);
+                        if (index < installed.size()) {
+                            GL11.glEnable(GL11.GL_POLYGON_OFFSET_FILL);
+                            GL11.glEnable(GL11.GL_BLEND);
+                            GL11.glBlendFunc(770, 771);
+                            int layerIndex = 0;
+                            for (BannerData.Layer layer : BannerData.parse(installed.get(index))) {
+                                GL11.glPolygonOffset(-1, -1 - layerIndex++);
+                                draw(
+                                    faces,
+                                    position,
+                                    normal,
+                                    layer.color.getColorComponentValues(),
+                                    new ResourceLocation(
+                                        "minecraft",
+                                        "textures/entity/banner/" + layer.texture + ".png"),
+                                    vars.get("time"),
+                                    0,
+                                    0);
+                            }
+                            GL11.glDisable(GL11.GL_POLYGON_OFFSET_FILL);
+                            GL11.glDisable(GL11.GL_BLEND);
                         }
-                        GL11.glDisable(GL11.GL_POLYGON_OFFSET_FILL);
-                        GL11.glDisable(GL11.GL_BLEND);
+                        return;
                     }
-                    return;
-                }
-                if (entity instanceof AirshipEntity && (path.contains("_colored") || path.contains("/colored")))
-                    color = AirshipEntity.hexToDecimalRGB(((AirshipEntity) entity).getBodyColor());
-                boolean sail = object.name.equals("flag") || object.name.startsWith("flag_")
-                    || object.name.endsWith("_flag");
-                float distanceScale = 0, baseScale = 0;
-                if (sail && entity != null) {
-                    List<ItemStack> dyes = entity.getSlots(VehicleInventoryDescription.SlotType.DYE);
-                    if (!dyes.isEmpty() && dyes.get(0) != null
-                        && dyes.get(0)
-                            .getItem() instanceof ItemDye)
-                        color = immersive_aircraft.backport.DyeColor.byDyeDamage(
-                            dyes.get(0)
-                                .getItemDamage())
-                            .getColorComponentValues();
-                    else color = new float[] { 1, 1, 1 };
-                    if (Config.getInstance().enableAnimatedSails) distanceScale = 0.025f;
-                }
-                if (object.name.equals("net") && entity != null && Config.getInstance().enableAnimatedSails)
-                    baseScale = (float) (0.005 + entity.getVelocity()
-                        .length() * 0.05);
-                draw(faces, position, normal, color, null, vars.get("time"), distanceScale, baseScale);
-            });
+                    if (entity instanceof AirshipEntity && (path.contains("_colored") || path.contains("/colored")))
+                        color = AirshipEntity.hexToDecimalRGB(((AirshipEntity) entity).getBodyColor());
+                    boolean sail = object.name.equals("flag") || object.name.startsWith("flag_")
+                        || object.name.endsWith("_flag");
+                    float distanceScale = 0, baseScale = 0;
+                    if (sail && entity != null) {
+                        List<ItemStack> dyes = entity.getSlots(VehicleInventoryDescription.SlotType.DYE);
+                        if (!dyes.isEmpty() && dyes.get(0) != null
+                            && dyes.get(0)
+                                .getItem() instanceof ItemDye)
+                            color = immersive_aircraft.backport.DyeColor.byDyeDamage(
+                                dyes.get(0)
+                                    .getItemDamage())
+                                .getColorComponentValues();
+                        else color = new float[] { 1, 1, 1 };
+                        if (Config.getInstance().enableAnimatedSails) distanceScale = 0.025f;
+                    }
+                    if (object.name.equals("net") && entity != null && Config.getInstance().enableAnimatedSails)
+                        baseScale = (float) (0.005 + entity.getVelocity()
+                            .length() * 0.05);
+                    draw(faces, position, normal, color, null, vars.get("time"), distanceScale, baseScale);
+                });
         } finally {
             GL11.glPopAttrib();
         }

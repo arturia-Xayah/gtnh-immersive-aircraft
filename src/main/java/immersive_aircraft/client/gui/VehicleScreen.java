@@ -30,17 +30,34 @@ public class VehicleScreen extends GuiContainer {
     private final int containerSize;
 
     private final VehicleScreenHandler handler;
+    private final int[] originalX;
+    private VehicleLayout layout;
 
     public VehicleScreen(VehicleScreenHandler handler) {
         super(handler);
 
         this.handler = handler;
+        originalX = new int[handler.inventorySlots.size()];
+        for (int i = 0; i < originalX.length; i++)
+            originalX[i] = ((Slot) handler.inventorySlots.get(i)).xDisplayPosition;
 
         containerSize = handler.getVehicle()
             .getInventoryDescription()
             .getHeight();
 
         ySize = baseHeight + containerSize + titleHeight * 2;
+    }
+
+    @Override
+    public void initGui() {
+        layout = new VehicleLayout(
+            handler.getVehicle()
+                .getInventoryDescription(),
+            width);
+        xSize = layout.width;
+        for (int i = 0; i < originalX.length; i++)
+            ((Slot) handler.inventorySlots.get(i)).xDisplayPosition = layout.slotX(originalX[i]);
+        super.initGui();
     }
 
     @Override
@@ -70,13 +87,21 @@ public class VehicleScreen extends GuiContainer {
         mc.getTextureManager()
             .bindTexture(TEXTURE);
 
-        drawModalRectWithCustomSizedTexture(guiLeft, guiTop, 0, 0, xSize, containerSize + titleHeight * 2, 512, 256);
         drawModalRectWithCustomSizedTexture(
-            guiLeft,
+            guiLeft + layout.margin,
+            guiTop,
+            0,
+            0,
+            VehicleLayout.CENTER,
+            containerSize + titleHeight * 2,
+            512,
+            256);
+        drawModalRectWithCustomSizedTexture(
+            guiLeft + layout.margin,
             guiTop + containerSize + titleHeight * 2 - 4,
             0,
             222 - baseHeight,
-            xSize,
+            VehicleLayout.CENTER,
             baseHeight,
             512,
             256);
@@ -84,7 +109,11 @@ public class VehicleScreen extends GuiContainer {
         for (VehicleInventoryDescription.Rectangle rectangle : handler.getVehicle()
             .getInventoryDescription()
             .getRectangles()) {
-            drawRectangle(guiLeft + rectangle.x(), guiTop + rectangle.y(), rectangle.w(), rectangle.h());
+            drawRectangle(
+                guiLeft + layout.boxX(rectangle),
+                guiTop + rectangle.y(),
+                layout.boxWidth(rectangle),
+                rectangle.h());
         }
     }
 
@@ -106,13 +135,19 @@ public class VehicleScreen extends GuiContainer {
             .getSlots()) {
             switch (slot.type) {
                 case INVENTORY:
-                    drawImage(guiLeft + slot.x - 1, guiTop + titleHeight + slot.y - 1, 284, 0, 18, 18);
+                    drawImage(guiLeft + layout.slotX(slot.x) - 1, guiTop + titleHeight + slot.y - 1, 284, 0, 18, 18);
                     break;
                 case BOILER: {
-                    drawImage(guiLeft + slot.x - 4, guiTop + titleHeight + slot.y - 18, 318, 0, 24, 39);
+                    drawImage(guiLeft + layout.slotX(slot.x) - 4, guiTop + titleHeight + slot.y - 18, 318, 0, 24, 39);
                     if (handler.getVehicle() instanceof EngineAircraft
                         && ((EngineAircraft) handler.getVehicle()).getFuelUtilization() > 0.0) {
-                        drawImage(guiLeft + slot.x - 4, guiTop + titleHeight + slot.y - 18, 318 + 30, 0, 24, 39);
+                        drawImage(
+                            guiLeft + layout.slotX(slot.x) - 4,
+                            guiTop + titleHeight + slot.y - 18,
+                            318 + 30,
+                            0,
+                            24,
+                            39);
                     }
                     break;
                 }
@@ -123,23 +158,59 @@ public class VehicleScreen extends GuiContainer {
                             .getStack(slot.index))) {
                         switch (slot.type) {
                             case WEAPON:
-                                drawImage(guiLeft + slot.x - 3, guiTop + titleHeight + slot.y - 3, 262, 22, 22, 22);
+                                drawImage(
+                                    guiLeft + layout.slotX(slot.x) - 3,
+                                    guiTop + titleHeight + slot.y - 3,
+                                    262,
+                                    22,
+                                    22,
+                                    22);
                                 break;
                             case UPGRADE:
-                                drawImage(guiLeft + slot.x - 3, guiTop + titleHeight + slot.y - 3, 262, 22 * 2, 22, 22);
+                                drawImage(
+                                    guiLeft + layout.slotX(slot.x) - 3,
+                                    guiTop + titleHeight + slot.y - 3,
+                                    262,
+                                    22 * 2,
+                                    22,
+                                    22);
                                 break;
                             case BANNER:
-                                drawImage(guiLeft + slot.x - 3, guiTop + titleHeight + slot.y - 3, 262, 22 * 3, 22, 22);
+                                drawImage(
+                                    guiLeft + layout.slotX(slot.x) - 3,
+                                    guiTop + titleHeight + slot.y - 3,
+                                    262,
+                                    22 * 3,
+                                    22,
+                                    22);
                                 break;
                             case DYE:
-                                drawImage(guiLeft + slot.x - 3, guiTop + titleHeight + slot.y - 3, 262, 22 * 4, 22, 22);
+                                drawImage(
+                                    guiLeft + layout.slotX(slot.x) - 3,
+                                    guiTop + titleHeight + slot.y - 3,
+                                    262,
+                                    22 * 4,
+                                    22,
+                                    22);
                                 break;
                             case BOOSTER:
-                                drawImage(guiLeft + slot.x - 3, guiTop + titleHeight + slot.y - 3, 262, 22 * 5, 22, 22);
+                                drawImage(
+                                    guiLeft + layout.slotX(slot.x) - 3,
+                                    guiTop + titleHeight + slot.y - 3,
+                                    262,
+                                    22 * 5,
+                                    22,
+                                    22);
                                 break;
                         }
                     } else {
-                        drawImage(guiLeft + slot.x - 3, guiTop + titleHeight + slot.y - 3, 262, 0, 22, 22);
+                        drawImage(
+                            guiLeft + layout.slotX(slot.x) - 3,
+                            guiTop + titleHeight + slot.y - 3,
+                            262,
+                            0,
+                            22,
+                            22);
                     }
                 }
             }
@@ -190,24 +261,11 @@ public class VehicleScreen extends GuiContainer {
         String title = handler.getVehicle()
             .getCommandSenderName();
         fontRendererObj.drawString(title, (xSize - fontRendererObj.getStringWidth(title)) / 2, 6, 4210752);
-        fontRendererObj
-            .drawString(net.minecraft.client.resources.I18n.format("container.inventory"), 8, ySize - 96 + 2, 4210752);
+        fontRendererObj.drawString(
+            net.minecraft.client.resources.I18n.format("container.inventory"),
+            layout.margin + 8,
+            ySize - 96 + 2,
+            4210752);
     }
 
-    public boolean hasClickedOutside(int mouseX, int mouseY, int guiLeftIn, int guiTopIn) {
-        if ((mouseX < guiLeftIn || mouseY < guiTopIn || mouseX >= guiLeftIn + xSize || mouseY >= guiTopIn + ySize)) {
-            for (VehicleInventoryDescription.Rectangle rectangle : handler.getVehicle()
-                .getInventoryDescription()
-                .getRectangles()) {
-                if (mouseX >= rectangle.x() + guiLeftIn && mouseX < rectangle.x() + rectangle.w() + guiLeftIn
-                    && mouseY >= rectangle.y() + guiTopIn
-                    && mouseY < rectangle.y() + rectangle.h() + guiTopIn) {
-                    return false;
-                }
-            }
-            return true;
-        } else {
-            return false;
-        }
-    }
 }

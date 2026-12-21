@@ -137,4 +137,74 @@ public class OfficialContentTest {
                 .get(AircraftStat.ENGINE_SPEED),
             0);
     }
+
+    @Test
+    public void cargoRendersHullStoragePropellersAndOneSetOfSails() throws Exception {
+        BBModel cargo = model(ASSETS.resolve("objects/cargo_airship.bbmodel"));
+        for (boolean near : new boolean[] { false, true }) for (boolean dyed : new boolean[] { false, true }) {
+            java.util.List<String> paths = new java.util.ArrayList<>();
+            BBPose.walk(
+                cargo,
+                BBPose.variables(),
+                BBPose.aircraftParts(cargo, near, dyed, 0),
+                (part, faces, p, n, path) -> {
+                    assertTrue(
+                        path,
+                        faces.getFaces()
+                            .iterator()
+                            .hasNext());
+                    paths.add(path);
+                });
+            assertTrue(paths.toString(), paths.contains("/frame"));
+            assertTrue(paths.contains("/storage"));
+            assertTrue(paths.contains("/propeller/cube"));
+            assertTrue(paths.contains("/small_propeller_left/cube"));
+            assertTrue(paths.contains("/small_propeller_right/cube"));
+            assertEquals(dyed, paths.contains("/colored"));
+            assertEquals(!dyed, paths.contains("/uncolored"));
+            assertEquals(
+                near ? 3 : 0,
+                paths.stream()
+                    .filter(v -> v.startsWith("/lod2/"))
+                    .count());
+            assertEquals(
+                near ? 0 : 3,
+                paths.stream()
+                    .filter(v -> v.startsWith("/lod1/"))
+                    .count());
+        }
+    }
+
+    @Test
+    public void gyrodyneSheetsPresentOneFaceFromEachSide() throws Exception {
+        BBModel gyro = model(ASSETS.resolve("objects/gyrodyne.bbmodel"));
+        Map<String, Float> vars = BBPose.variables();
+        for (int step = 0; step < 72; step++) {
+            vars.put("engine_rotation", step * .05f);
+            vars.put("wing_noise_x", (float) Math.sin(step * .1));
+            int[] sheets = { 0 };
+            BBPose.walk(gyro, vars, BBPose.aircraftParts(gyro, true, false, 0), (part, faces, p, n, path) -> {
+                if (!path.startsWith("/wings/") && !path.startsWith("/propeller/")) return;
+                assertTrue(path, faces.enableCulling());
+                int up = 0, down = 0;
+                for (BBFace face : faces.getFaces()) {
+                    Vector4f[] v = new Vector4f[3];
+                    for (int i = 0; i < 3; i++) {
+                        BBFace.BBVertex point = face.vertices[i];
+                        v[i] = new Vector4f(point.x, point.y, point.z, 1);
+                        v[i].transform(p);
+                    }
+                    float winding = (v[1].getZ() - v[0].getZ()) * (v[2].getX() - v[0].getX())
+                        - (v[1].getX() - v[0].getX()) * (v[2].getZ() - v[0].getZ());
+                    assertTrue(winding * face.vertices[0].ny > 0);
+                    if (winding > 0) up++;
+                    else down++;
+                }
+                assertEquals(1, up);
+                assertEquals(1, down);
+                sheets[0]++;
+            });
+            assertEquals(3, sheets[0]);
+        }
+    }
 }

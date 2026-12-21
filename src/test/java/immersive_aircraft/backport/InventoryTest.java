@@ -96,4 +96,32 @@ public class InventoryTest {
         assertEquals(3, source.stackSize);
         assertEquals(64, inv.getStack(0).stackSize);
     }
+
+    @Test
+    public void cargoStorageSurvivesSaveAndReloadIncludingSidePanels() throws Exception {
+        net.minecraft.item.Item item = new net.minecraft.item.Item();
+        // In the headless JVM there is no LaunchClassLoader or active mod container.
+        Object registry = net.minecraft.item.Item.itemRegistry;
+        java.lang.reflect.Method register = registry.getClass()
+            .getDeclaredMethod("addObjectRaw", int.class, String.class, Object.class);
+        register.setAccessible(true);
+        register.invoke(registry, 24561, "immersive_aircraft:test_cargo", item);
+        immersive_aircraft.entity.misc.VehicleInventoryDescription layout = immersive_aircraft.resources.AircraftData
+            .get("cargo_airship").inventory;
+        java.util.List<immersive_aircraft.entity.misc.VehicleInventoryDescription.Slot> storage = layout
+            .getSlots(immersive_aircraft.entity.misc.VehicleInventoryDescription.SlotType.INVENTORY);
+        assertEquals(80, storage.size());
+        SparseSimpleInventory original = new SparseSimpleInventory(layout.getInventorySize());
+        for (immersive_aircraft.entity.misc.VehicleInventoryDescription.Slot slot : storage) {
+            ItemStack stack = new ItemStack(item, 1 + slot.index % 64, slot.index);
+            stack.setTagCompound(new NBTTagCompound());
+            stack.getTagCompound()
+                .setInteger("id", slot.index);
+            original.setStack(slot.index, stack);
+        }
+        SparseSimpleInventory restored = new SparseSimpleInventory(layout.getInventorySize());
+        restored.readNbt(original.writeNbt(new net.minecraft.nbt.NBTTagList()));
+        for (immersive_aircraft.entity.misc.VehicleInventoryDescription.Slot slot : storage)
+            assertTrue(ItemStack.areItemStacksEqual(original.getStack(slot.index), restored.getStack(slot.index)));
+    }
 }

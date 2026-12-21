@@ -139,6 +139,13 @@ public class BBCube extends BBObject implements BBFaceContainer {
     }
 
     @Override
+    public boolean enableCulling() {
+        // Flat wings and rotors carry distinct, coincident front/back quads. Draw only the facing
+        // one, keeping its own UVs and normal. Single-face sheets still need two-sided rendering.
+        return faces.size() == 2 && (from[0] == to[0] || from[1] == to[1] || from[2] == to[2]) && inflate == 0;
+    }
+
+    @Override
     public Iterable<BBFace> getFaces() {
         return faces;
     }
